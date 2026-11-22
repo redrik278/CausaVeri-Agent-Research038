@@ -1,0 +1,19 @@
+env_id,seed,policy,success,steps,total_reward,vlm_calls,invalid_model_actions,repeated_observations,runtime_seconds,perception,causal_planner_transferred
+BabyAI-GoToRedBallGrey-v0,51000,random,0,35,0.0,0,0,21,0.109,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-GoToRedBallGrey-v0,51000,vlm_direct,0,35,0.0,35,0,33,10.609,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-GoToRedBallGrey-v0,51000,vlm_heuristic_verifier,0,35,0.0,35,0,8,26.813,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-GoToRedBallGrey-v0,51001,random,0,35,0.0,0,0,18,0.063,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-GoToRedBallGrey-v0,51001,vlm_direct,0,35,0.0,35,0,31,15.797,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-GoToRedBallGrey-v0,51001,vlm_heuristic_verifier,0,35,0.0,35,0,8,18.266,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51000,random,0,35,0.0,0,0,20,0.078,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51000,vlm_direct,0,35,0.0,35,0,31,11.328,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51000,vlm_heuristic_verifier,0,35,0.0,35,0,31,12.656,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51001,random,0,35,0.0,0,0,20,0.203,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51001,vlm_direct,0,35,0.0,35,0,34,4.485,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-Unlock-v0,51001,vlm_heuristic_verifier,0,35,0.0,35,0,30,8.859,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51000,random,0,35,0.0,0,0,18,0.078,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51000,vlm_direct,0,35,0.0,35,0,34,3.609,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51000,vlm_heuristic_verifier,0,35,0.0,35,0,19,10.234,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51001,random,0,35,0.0,0,0,20,0.094,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51001,vlm_direct,0,35,0.0,35,0,31,7.891,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False
+BabyAI-UnlockPickup-v0,51001,vlm_heuristic_verifier,0,35,0.0,35,0,18,17.437,genuine_RGBImgPartialObsWrapper local view; LLM gets no global map,False

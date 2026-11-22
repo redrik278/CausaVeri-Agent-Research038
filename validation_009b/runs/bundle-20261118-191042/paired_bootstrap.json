@@ -1,0 +1,117 @@
+[
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "policy": "symbolic_inventory",
+    "baseline": "symbolic_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": -0.0155,
+    "delta_runtime_ci95": [
+      -0.016,
+      -0.015
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "policy": "symbolic_inventory",
+    "baseline": "symbolic_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": -0.014999999999999958,
+    "delta_runtime_ci95": [
+      -0.015000000000000013,
+      -0.014999999999999902
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "policy": "symbolic_inventory",
+    "baseline": "symbolic_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.024499999999999994,
+    "delta_runtime_ci95": [
+      -0.015000000000000013,
+      0.064
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "policy": "symbolic_inventory",
+    "baseline": "symbolic_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": -0.0075,
+    "delta_runtime_ci95": [
+      -0.016,
+      0.0010000000000000009
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "policy": "symbolic_inventory",
+    "baseline": "symbolic_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.006999999999999999,
+    "delta_runtime_ci95": [
+      -0.0010000000000000009,
+      0.015
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  }
+]

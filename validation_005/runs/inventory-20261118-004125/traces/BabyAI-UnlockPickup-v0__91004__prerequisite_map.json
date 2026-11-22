@@ -1,0 +1,1395 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 91004,
+    "policy": "prerequisite_map",
+    "success": 0,
+    "steps": 72,
+    "decisions": 72,
+    "blocked_forward": 0,
+    "unchanged_views": 59,
+    "turns": 3,
+    "interactions": 62,
+    "deadlock": 0,
+    "terminated": 0,
+    "truncated": 1,
+    "native_step_cap": 72,
+    "requested_step_cap": 140,
+    "real_model_calls": 0,
+    "source": "MiniGrid standard partial symbolic observation",
+    "uses_hidden_state_for_actions": false,
+    "uses_ensemble_causal_world_model": false,
+    "intervention_conditioned_forward_cost": 0,
+    "runtime_seconds": 0.047
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        3
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 2,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        3
+      ],
+      "oracle_pos_after": [
+        4,
+        3
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 3,
+      "action": 0,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        3
+      ],
+      "oracle_pos_after": [
+        4,
+        3
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 4,
+      "action": 0,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        3
+      ],
+      "oracle_pos_after": [
+        4,
+        3
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        3
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 6,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 7,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        5,
+        2
+      ],
+      "belief_pos": [
+        1,
+        1
+      ]
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        2
+      ],
+      "oracle_pos_after": [
+        6,
+        2
+      ],
+      "belief_pos": [
+        2,
+        1
+      ]
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        6,
+        2
+      ],
+      "oracle_pos_after": [
+        7,
+        2
+      ],
+      "belief_pos": [
+        3,
+        1
+      ]
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        7,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 12,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 13,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 14,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 15,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 16,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 17,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 18,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 19,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 20,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 21,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 22,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 23,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 24,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 25,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 26,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 27,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 28,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 29,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 30,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 31,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 32,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 33,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 34,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 35,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 36,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 37,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 38,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 39,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 40,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 41,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 42,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 43,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 44,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 45,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 46,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 47,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 48,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 49,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 50,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 51,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 52,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 53,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 54,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 55,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 56,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 57,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 58,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 59,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 60,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 61,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 62,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 63,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 64,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 65,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 66,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 67,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 68,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 69,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 70,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    },
+    {
+      "step": 71,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        2
+      ],
+      "oracle_pos_after": [
+        8,
+        2
+      ],
+      "belief_pos": [
+        4,
+        1
+      ]
+    }
+  ]
+}

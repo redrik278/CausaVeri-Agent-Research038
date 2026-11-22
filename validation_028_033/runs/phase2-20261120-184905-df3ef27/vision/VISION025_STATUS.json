@@ -1,0 +1,94 @@
+{
+  "completed": true,
+  "qwen_completed": true,
+  "template_completed": true,
+  "qwen_model": "G:\\CausaVeri-Agent\\models\\Qwen3-VL-4B-Q4\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "qwen_server_error": null,
+  "train_seed_start": 76100000,
+  "test_seed_start": 92900000,
+  "train_eval_disjoint": true,
+  "original_qwen_weights_modified": false,
+  "vision_mission_and_action_history_only": true,
+  "privileged_truth_only_in_training_or_scoring": true,
+  "qwen_multimodal_autonomy_demonstrated": false,
+  "sprite_decoder_general_vision_demonstrated": false,
+  "renderer_variants": [
+    "original",
+    "lighting_shift",
+    "palette_shift"
+  ],
+  "template_details": {
+    "training_frames": 707,
+    "supervised_tiles": 34643,
+    "unique_templates": 38,
+    "ambiguous_sprite_hashes": 0,
+    "image_resolution": "fixed per MiniGrid renderer"
+  },
+  "n_template_policy_episodes": 18,
+  "template_successes": 11,
+  "n_grounding_pairs": 9,
+  "n_qwen_grounding_calls": 54,
+  "n_qwen_valid_grounding_replies": 54,
+  "n_hybrid_policy_episodes": 8,
+  "hybrid_policy_successes": 4,
+  "hybrid_accepted_qwen_actions": 0,
+  "n_qwen_action_calls": 200,
+  "n_qwen_policy_episodes": 8,
+  "qwen_policy_successes": 0,
+  "grounding_summary": [
+    {
+      "variant": "lighting_shift",
+      "classifier": "qwen_crop",
+      "n": 9,
+      "accuracy": 0.55556
+    },
+    {
+      "variant": "lighting_shift",
+      "classifier": "qwen_full",
+      "n": 9,
+      "accuracy": 0.22222
+    },
+    {
+      "variant": "lighting_shift",
+      "classifier": "template",
+      "n": 9,
+      "accuracy": 1.0
+    },
+    {
+      "variant": "original",
+      "classifier": "qwen_crop",
+      "n": 9,
+      "accuracy": 0.66667
+    },
+    {
+      "variant": "original",
+      "classifier": "qwen_full",
+      "n": 9,
+      "accuracy": 0.33333
+    },
+    {
+      "variant": "original",
+      "classifier": "template",
+      "n": 9,
+      "accuracy": 1.0
+    },
+    {
+      "variant": "palette_shift",
+      "classifier": "qwen_crop",
+      "n": 9,
+      "accuracy": 0.55556
+    },
+    {
+      "variant": "palette_shift",
+      "classifier": "qwen_full",
+      "n": 9,
+      "accuracy": 0.11111
+    },
+    {
+      "variant": "palette_shift",
+      "classifier": "template",
+      "n": 9,
+      "accuracy": 0.88889
+    }
+  ]
+}

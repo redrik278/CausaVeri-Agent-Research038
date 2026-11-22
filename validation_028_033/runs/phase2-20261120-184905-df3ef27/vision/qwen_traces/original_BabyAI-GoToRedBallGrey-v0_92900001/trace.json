@@ -1,0 +1,625 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 92900001,
+    "policy": "rgb_only_vlm",
+    "success": 0,
+    "steps": 25,
+    "reward": 0.0,
+    "vlm_calls": 25,
+    "vlm_invalid": 0,
+    "vlm_transport_errors": 0,
+    "blocked_forward": 16,
+    "rescue_turns": 5,
+    "native_step_cap": 64,
+    "truncated": false,
+    "terminated": false,
+    "call_budget_exhausted": false,
+    "runtime_seconds": 7.359,
+    "observation_used_for_decision": "rendered_public_RGB + mission + own action history",
+    "symbolic_input_to_decision": false,
+    "privileged_pose_input_to_decision": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 0,
+      "reason": "look for red ball",
+      "raw_response": "{\"action\":\"left\",\"reason\":\"look for red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "a62da0723f81759c",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        1,
+        2
+      ],
+      "scoring_only_new_pos": [
+        1,
+        2
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "d520205bb8507a8b",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        1,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        2
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "69c0363880859282",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        2
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move closer to the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move closer to the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "69c0363880859282",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        2
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move closer to the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move closer to the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "69c0363880859282",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        2
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 2,
+      "reason": "move closer to the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move closer to the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "69c0363880859282",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        2,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        2
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "01fc9b91ae9406fd",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        2
+      ],
+      "scoring_only_new_pos": [
+        2,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "4d4bc8fa96c14f74",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        1
+      ],
+      "scoring_only_new_pos": [
+        2,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "4d4bc8fa96c14f74",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        1
+      ],
+      "scoring_only_new_pos": [
+        2,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "4d4bc8fa96c14f74",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        1
+      ],
+      "scoring_only_new_pos": [
+        2,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 1,
+      "action_name": "right",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "4d4bc8fa96c14f74",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        2,
+        1
+      ],
+      "scoring_only_new_pos": [
+        2,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "daec8b84f3d104a5",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        2,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "344d3b56604687b3",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "344d3b56604687b3",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "344d3b56604687b3",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 19,
+      "action": 1,
+      "action_name": "right",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "344d3b56604687b3",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 21,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 23,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "5474496a8bf92b0f",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 24,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red ball",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red ball\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "344d3b56604687b3",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        3,
+        1
+      ],
+      "scoring_only_new_pos": [
+        3,
+        1
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    }
+  ]
+}

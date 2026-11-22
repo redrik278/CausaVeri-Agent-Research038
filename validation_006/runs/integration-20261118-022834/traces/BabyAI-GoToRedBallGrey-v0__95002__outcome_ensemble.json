@@ -1,0 +1,161 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 95002,
+    "policy": "outcome_ensemble",
+    "success": 1,
+    "steps": 6,
+    "deadlock": 0,
+    "truncated": 0,
+    "terminated": 1,
+    "blocked_forward": 0,
+    "unchanged_views": 0,
+    "reward": 0.915625,
+    "vlm_calls": 0,
+    "vlm_valid": 0,
+    "vlm_transport_errors": 0,
+    "vlm_evaluable": 0,
+    "vlm_front_matches_symbolic": 0,
+    "vlm_action_vetoes": 0,
+    "native_step_cap": 64,
+    "runtime_seconds": 0.031,
+    "public_symbolic_map": true,
+    "real_local_vlm_in_policy": false,
+    "learned_outcome_model": true,
+    "identified_structural_causal_model": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "explore_frontier",
+      "vetoed": false,
+      "model_forward_prob": 0.9967783020153762,
+      "model_disagreement": 0.00037552422344692407,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        3,
+        5
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        3,
+        5
+      ]
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.9967783020153762,
+      "model_disagreement": 0.00037552422344692407,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        3,
+        5
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 2,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.07242063492063493,
+      "model_disagreement": 0.01045203745322692,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        3,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.9967783020153762,
+      "model_disagreement": 0.00037552422344692407,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        3,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        2,
+        4
+      ]
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.9967783020153762,
+      "model_disagreement": 0.00037552422344692407,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        2,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        1,
+        4
+      ]
+    },
+    {
+      "step": 5,
+      "action": 1,
+      "planned_action": 1,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.004593293259892224,
+      "model_disagreement": 0.00020380429268402315,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.915625,
+      "oracle_pos_before_for_scoring_only": [
+        1,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        1,
+        4
+      ]
+    }
+  ]
+}

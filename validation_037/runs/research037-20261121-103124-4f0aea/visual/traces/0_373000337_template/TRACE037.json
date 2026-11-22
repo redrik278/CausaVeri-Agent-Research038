@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "controller": "renderer_rgb_template_only",
+    "env": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 373000337,
+    "success": 1,
+    "steps": 2,
+    "qwen_semantic_calls": 0,
+    "qwen_changed_actions": 0,
+    "qwen_errors": 0,
+    "test_time_symbolic_input": false,
+    "template_uses_training_symbolic_labels": true,
+    "raw_qwen_only": false
+  },
+  "sample_trace": [
+    {
+      "step": 0,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 1,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    }
+  ]
+}

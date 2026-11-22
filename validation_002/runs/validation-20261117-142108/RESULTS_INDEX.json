@@ -1,0 +1,12 @@
+{
+  "run_folder": "G:\\CausaVeri-Agent\\validation_002\\runs\\validation-20261117-142108",
+  "files": [
+    "dynamics/dynamics_validation.json",
+    "dynamics/dynamics_results.csv",
+    "synthetic/synthetic_summary.json",
+    "external/minigrid_summary.json",
+    "paper/LITERATURE_STARTER.md",
+    "paper/VALIDATION_MANUSCRIPT_DRAFT.md",
+    "VALIDATION_STATUS.json"
+  ]
+}

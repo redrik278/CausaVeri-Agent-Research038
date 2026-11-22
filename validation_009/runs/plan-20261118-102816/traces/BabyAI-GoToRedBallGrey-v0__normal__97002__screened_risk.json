@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 97002,
+    "policy": "screened_risk",
+    "regime": "normal",
+    "success": 1,
+    "steps": 2,
+    "terminated": 1,
+    "truncated": 0,
+    "native_cap": 64,
+    "requested_cap": 140,
+    "blocked_forward": 0,
+    "deliberate_deviations": 0,
+    "scans": 0,
+    "deadlock": 0,
+    "episode_reward": 0.971875,
+    "runtime_seconds": 3.656,
+    "predictions": 1,
+    "model_brier": 0.0,
+    "ood_count": 1,
+    "ood_flags": "out_of_support_tile_color",
+    "observation": "public MiniGrid symbolic partial observations",
+    "vlm_used": false,
+    "identified_scm": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.971875,
+      "predicted_event": "moved",
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "alternative_outcome_probabilities": {
+        "2": 1.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0
+      },
+      "input_ood_flags": [
+        "out_of_support_tile_color"
+      ]
+    }
+  ]
+}

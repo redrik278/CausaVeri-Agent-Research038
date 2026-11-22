@@ -1,0 +1,39 @@
+{
+  "completed": true,
+  "qwen_requested": true,
+  "real_qwen_connected": true,
+  "qwen_runtime_error": null,
+  "policy_summary": {
+    "qwen_rgb_only": {
+      "episodes": 4,
+      "successes": 2,
+      "success_rate": 0.5,
+      "mean_steps": 57
+    },
+    "qwen_rgb_with_guard": {
+      "episodes": 4,
+      "successes": 1,
+      "success_rate": 0.25,
+      "mean_steps": 71.5
+    },
+    "qwen_semantic_rgb_template": {
+      "episodes": 4,
+      "successes": 2,
+      "success_rate": 0.5,
+      "mean_steps": 56
+    },
+    "renderer_rgb_template_only": {
+      "episodes": 4,
+      "successes": 2,
+      "success_rate": 0.5,
+      "mean_steps": 56
+    }
+  },
+  "qwen_only_successes": 2,
+  "qwen_only_action_calls": 514,
+  "qwen_semantic_action_changes": 0,
+  "qwen_guard_overrides": 89,
+  "template_supervised_on_renderer_labels": true,
+  "external_camera_generalization_tested": false,
+  "qwen_alone_not_credited_for_hybrid_successes": true
+}

@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "source_training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+  "source_035_status_sha256": "3dc43bf7e49e621e3ff16bf9eedef8dc7099cd24dab8c2d933bd3118d07a27a5",
+  "source_035_raw_pairs_sha256": "c38c4e27f2c2aaab2b21771dfb96c7dc16f62b7b247c50814dbb0a978ef1d0dc",
+  "previous035_run": "research035-20261121-052910-d4710c",
+  "previous035_computations_rerun": false,
+  "previous_PPO_weights_retrained": false,
+  "source_035_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "previous_ppo_observation_matched_to_known_map_planner": false,
+  "strong_published_neural_baseline_fairness_verified": false,
+  "prior_success_cannot_replace_new_independent_results": true
+}

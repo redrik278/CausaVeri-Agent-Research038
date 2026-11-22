@@ -1,0 +1,87 @@
+{
+  "application": "CausaVeri Mission Cockpit",
+  "version": "040",
+  "type": "additive local application",
+  "research_freeze": "research038-20261121-120250-32b79e",
+  "predefined_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "simulator_only": true,
+  "real_robot_connected": false,
+  "real_slam_connected": false,
+  "no_new_experiments": true,
+  "no_manuscript_writing": true,
+  "installer_sha256": "2ce66c0c3473d1829d59e780f07799532e40b796c36cd8954c98ff02856d8bd8",
+  "stop_sha256": "7efd96c5951b6b9091b80256b8f17922d3f6d588e327d1306d3956b2daa3fd92",
+  "frozen_evidence_sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+  "files": [
+    {
+      "path": "payload/agentstudio/__init__.py",
+      "sha256": "39fc29194a448ff04ee82aaebc3c24ecf326fc8b9acb54816a008586d8589207",
+      "bytes": 105
+    },
+    {
+      "path": "payload/agentstudio/core.py",
+      "sha256": "9bb9eaf053f2570c54e888802c5aa45a3e5f74b35f668db7fa094c6ab5eae9fc",
+      "bytes": 9593
+    },
+    {
+      "path": "payload/agentstudio/server.py",
+      "sha256": "c79199b1433753139af85a40f2e875b64594a17a96592564eb887f09d8669ea3",
+      "bytes": 11839
+    },
+    {
+      "path": "payload/cockpit/__init__.py",
+      "sha256": "b7b740a6ad7f9dbd9bbe2c14b15797cae8548122700683df3084821b5a9f1137",
+      "bytes": 71
+    },
+    {
+      "path": "payload/cockpit/orchestrator.py",
+      "sha256": "06df0b77c98222e28b0c1c5c4eea9886a164ad3c0b1dc1d5012fb3004d47b725",
+      "bytes": 8160
+    },
+    {
+      "path": "payload/cockpit/sim.py",
+      "sha256": "2a05171efc0724f77a6ba22c715e7c7dca30dd9e11bb335c5aa86cc3282c9b2f",
+      "bytes": 4893
+    },
+    {
+      "path": "payload/cockpit/web.py",
+      "sha256": "5e25dbf1aa00b9adfe50449a3540255b5c3af1628aeaab772c3573b16047d31c",
+      "bytes": 5953
+    },
+    {
+      "path": "payload/evidence/Research038-Final-Results.zip",
+      "sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+      "bytes": 172249
+    },
+    {
+      "path": "payload/server.py",
+      "sha256": "fc64262475271040ea98a2c01401e68ab632684828800bc07f1ec992b7cbb393",
+      "bytes": 989
+    },
+    {
+      "path": "payload/static/app.css",
+      "sha256": "b1580877a455115875d49b2897bce83b62c37f2804abb51acb87c21803009325",
+      "bytes": 16073
+    },
+    {
+      "path": "payload/static/app.js",
+      "sha256": "03d49bfb832c3a3f347119a82a8921981867fbf7b2f4255fc179478ce56fe943",
+      "bytes": 21244
+    },
+    {
+      "path": "payload/static/index.html",
+      "sha256": "d4c2d3676a4e5d61d2362f1393c5804419778a3aaea3dd387042479421d80ee2",
+      "bytes": 13714
+    },
+    {
+      "path": "payload/tests/test_agentstudio.py",
+      "sha256": "22d43489e9a88acd01786478931ab52d6d5b2acb42356ad3b2917ad34dd6f2f4",
+      "bytes": 4857
+    },
+    {
+      "path": "payload/tests/test_cockpit.py",
+      "sha256": "47198feb03a32e5b99ab8bd29d7f4183605a1a966f5b4eb11d0de4b06a1d4dcf",
+      "bytes": 9091
+    }
+  ]
+}

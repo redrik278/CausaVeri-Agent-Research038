@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 98001,
+    "policy": "trained_rgb_tile_planner",
+    "success": 1,
+    "steps": 3,
+    "truncated": 0,
+    "terminated": 1,
+    "deadlock": 0,
+    "blocked_forward": 0,
+    "vlm_calls": 0,
+    "runtime_seconds": 0.0,
+    "observation_used_for_decision": "rendered RGB + mission + own action history",
+    "symbolic_input_at_test": false,
+    "training_uses_public_symbolic_labels": true
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 1,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.9578125
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "stage": "009b",
+  "completed": true,
+  "episodes": 20,
+  "seeds_per_environment_regime": 2,
+  "matched_evaluation": true,
+  "test_observation_modes": [
+    "public symbolic partial observation"
+  ],
+  "six_functional_roles": false,
+  "qwen3_vl_used_for_policy": false,
+  "rgb_is_renderer_specific_supervised": true,
+  "identified_causal_graph": false,
+  "counterfactual_scm_identified": false,
+  "published_baselines_reproduced": false,
+  "ready_for_submission": false,
+  "zero_scans_added_for_model_uncertainty": true,
+  "model_action_comparison": [],
+  "interpretation": "Do not infer causal advantages from matching model decisions or uncorrected exploratory intervals."
+}

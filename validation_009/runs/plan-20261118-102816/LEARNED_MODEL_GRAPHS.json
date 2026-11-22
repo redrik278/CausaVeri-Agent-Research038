@@ -1,0 +1,141 @@
+{
+  "screened": {
+    "name": "predictive_interventional_parent_screen",
+    "not_identified_SCM": true,
+    "source_nodes": [
+      "action",
+      "front_type",
+      "door_state",
+      "carrying",
+      "door_color",
+      "front_color",
+      "decor"
+    ],
+    "target_nodes": [
+      "moved",
+      "pickup",
+      "drop",
+      "toggle"
+    ],
+    "parents": {
+      "moved": [
+        "action",
+        "front_type",
+        "door_state"
+      ],
+      "pickup": [
+        "action",
+        "front_type",
+        "carrying"
+      ],
+      "drop": [
+        "action",
+        "front_type",
+        "carrying"
+      ],
+      "toggle": [
+        "action",
+        "door_state"
+      ]
+    },
+    "permutation_validation_brier_delta": {
+      "moved": {
+        "action": 0.0910714,
+        "front_type": 0.0625,
+        "door_state": 0.0482143,
+        "carrying": 0.0,
+        "door_color": 0.0,
+        "front_color": 0.0,
+        "decor": 0.0
+      },
+      "pickup": {
+        "action": 0.0595,
+        "front_type": 0.0313571,
+        "door_state": 0.0,
+        "carrying": 0.0633571,
+        "door_color": 0.0,
+        "front_color": 0.0,
+        "decor": 0.0
+      },
+      "drop": {
+        "action": 0.0303571,
+        "front_type": 0.0339286,
+        "door_state": 0.0,
+        "carrying": 0.0267857,
+        "door_color": 0.0,
+        "front_color": 0.0,
+        "decor": 0.0
+      },
+      "toggle": {
+        "action": 0.0607143,
+        "front_type": 0.0,
+        "door_state": 0.0589286,
+        "carrying": 0.0,
+        "door_color": 0.0,
+        "front_color": 0.0,
+        "decor": 0.0
+      }
+    },
+    "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+  },
+  "unmasked": {
+    "name": "unmasked_baseline",
+    "not_identified_SCM": true,
+    "source_nodes": [
+      "action",
+      "front_type",
+      "door_state",
+      "carrying",
+      "door_color",
+      "front_color",
+      "decor"
+    ],
+    "target_nodes": [
+      "moved",
+      "pickup",
+      "drop",
+      "toggle"
+    ],
+    "parents": {
+      "moved": [
+        "action",
+        "front_type",
+        "door_state",
+        "carrying",
+        "door_color",
+        "front_color",
+        "decor"
+      ],
+      "pickup": [
+        "action",
+        "front_type",
+        "door_state",
+        "carrying",
+        "door_color",
+        "front_color",
+        "decor"
+      ],
+      "drop": [
+        "action",
+        "front_type",
+        "door_state",
+        "carrying",
+        "door_color",
+        "front_color",
+        "decor"
+      ],
+      "toggle": [
+        "action",
+        "front_type",
+        "door_state",
+        "carrying",
+        "door_color",
+        "front_color",
+        "decor"
+      ]
+    },
+    "permutation_validation_brier_delta": {},
+    "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+  },
+  "identified_scm": false
+}

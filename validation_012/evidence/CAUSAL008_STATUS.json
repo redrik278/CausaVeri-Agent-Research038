@@ -1,0 +1,14 @@
+{
+  "completed_controlled_minigrid_interventions": true,
+  "learned_predictive_parent_screen": true,
+  "matched_noncausal_comparator": true,
+  "heldout_intervention_contexts_evaluated": true,
+  "explicit_jammed_door_shift_evaluated": true,
+  "calibration_diagnostics": true,
+  "paired_deterministic_action_interventions": true,
+  "causal_identification_proven": false,
+  "full_babyai_six_agent_transfer": false,
+  "published_baselines_reproduced": false,
+  "literature_novelty_review": false,
+  "ready_for_submission": false
+}

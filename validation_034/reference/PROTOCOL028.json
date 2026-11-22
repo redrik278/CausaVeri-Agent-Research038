@@ -1,0 +1,40 @@
+{
+  "engine": "minigrid",
+  "repeats": 5,
+  "seeds": 12,
+  "train_episodes": 35,
+  "budget": 110,
+  "babyai_seeds": 3,
+  "bootstrap": 700,
+  "world_families": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch",
+    "paint_original",
+    "paint_flip"
+  ],
+  "primary_families": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch"
+  ],
+  "policies": [
+    "adaptive",
+    "generic",
+    "frozen",
+    "heuristic"
+  ],
+  "adaptive_parameters": 20,
+  "generic_parameters": 8,
+  "equal_sample_streams": true,
+  "equal_capacity": false,
+  "known_public_map_and_starting_pose": true,
+  "causal_graph_identified": false,
+  "external_visual_generalization": false,
+  "predeclared_fairness_warning": "More parameters and expert hypotheses in adaptive arm; not a strict capacity matched comparison.",
+  "failure_cost": "episode_steps + (2 * budget if unsuccessful)"
+}

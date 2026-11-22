@@ -1,0 +1,450 @@
+{
+  "completed": true,
+  "external_camera_claim_auto_verified": false,
+  "ppo_retrained": false,
+  "previous_runs": {
+    "034": {
+      "latest_sha256": null,
+      "latest_status_path": null,
+      "verified_completed_runs": 0
+    },
+    "035": {
+      "latest_sha256": "3dc43bf7e49e621e3ff16bf9eedef8dc7099cd24dab8c2d933bd3118d07a27a5",
+      "latest_status_path": "G:\\CausaVeri-Agent\\validation_035\\runs\\research035-20261121-052910-d4710c\\MASTER035_STATUS.json",
+      "verified_completed_runs": 1
+    },
+    "036": {
+      "latest_sha256": "6eb72421b641e906d277071115f37aa1123447546458bd95dc500a320e6a32a5",
+      "latest_status_path": "G:\\CausaVeri-Agent\\validation_036\\runs\\research036-20261121-090547-5dff01\\MASTER036_STATUS.json",
+      "verified_completed_runs": 1
+    }
+  },
+  "prior_037_run": "research037-20261121-103124-4f0aea",
+  "python_version": "3.11.9",
+  "research037_native_episode_rows": 1000,
+  "research037_native_episodes_sha256": "11846e5710c292aa8e880fb02779e712dec33b33db9601cfcdcace9ac0b3c9d6",
+  "research037_status_sha256": "00ef5b155148e4d0190faecd056b8501ab5f8d2be273031d3a802bf54ae65cb9",
+  "research038_source_sha256": {
+    "__init__.py": "b1b891980030a9968edbc0057fd61c11a9b90176c990202d42ce61b13e0db0d1",
+    "causal.py": "d6093030e18f02480ea5307154cb8b8616734bb12d83b7baefee2acf5e03587b",
+    "evidence.py": "c432a318b1993815cd22d7a147524b12391e952e87add0a5c457c4790540bdaf",
+    "gates.py": "612ffcc28ea128900447c77210108b51b147bbda53057da81028d0a54d6336b2",
+    "main.py": "008154a554ceb074f9a3e2ac4c82eec36d5dda4aec563f0f00eec42974ea7a6e",
+    "native.py": "595d05f2e33c03d756ea26aceefd7dd62c812a39fe8b92d91a84bd2e92e44eba",
+    "report.py": "8b0ed060aa2c6225bf9913993ff7c7f57b42690f9040e764839553d03645d386",
+    "stats.py": "74dd6be48189a23bbae573b15d0d8c0eda50397cd278e1befb1f244d3ea9968f",
+    "visual.py": "9a1dbce0622c2f73b1f13e9334fe54cbb455e75e1c86c31c8aa6c55d6ccb405b"
+  },
+  "sensitivity": {
+    "comparisons": {
+      "generic42": {
+        "by_family": {
+          "cooldown_hazard": -2.14,
+          "cross_probe": -1.34,
+          "pulse_hold": 0.2,
+          "two_cause": -1.18
+        },
+        "leave_one_family_out": {
+          "cooldown_hazard": {
+            "mean_delta": -0.773333,
+            "repeat_cluster_ci95": [
+              -1.026667,
+              -0.513333
+            ]
+          },
+          "cross_probe": {
+            "mean_delta": -1.04,
+            "repeat_cluster_ci95": [
+              -1.4,
+              -0.68
+            ]
+          },
+          "pulse_hold": {
+            "mean_delta": -1.553333,
+            "repeat_cluster_ci95": [
+              -2.026667,
+              -1.08
+            ]
+          },
+          "two_cause": {
+            "mean_delta": -1.093333,
+            "repeat_cluster_ci95": [
+              -1.48,
+              -0.706667
+            ]
+          }
+        },
+        "penalty_sweep": {
+          "0": {
+            "mean_delta": -1.115,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -1.41,
+              -0.79
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -1.115,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -0.6,
+                -1.4,
+                -1.425,
+                -1.4,
+                -0.75
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "1": {
+            "mean_delta": -1.115,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -1.41,
+              -0.79
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -1.115,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -0.6,
+                -1.4,
+                -1.425,
+                -1.4,
+                -0.75
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "2": {
+            "mean_delta": -1.115,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -1.41,
+              -0.79
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -1.115,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -0.6,
+                -1.4,
+                -1.425,
+                -1.4,
+                -0.75
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "4": {
+            "mean_delta": -1.115,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -1.41,
+              -0.795
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -1.115,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -0.6,
+                -1.4,
+                -1.425,
+                -1.4,
+                -0.75
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          }
+        }
+      },
+      "heuristic": {
+        "by_family": {
+          "cooldown_hazard": -290.76,
+          "cross_probe": 5.28,
+          "pulse_hold": -0.16,
+          "two_cause": 6.04
+        },
+        "leave_one_family_out": {
+          "cooldown_hazard": {
+            "mean_delta": 3.72,
+            "repeat_cluster_ci95": [
+              3.02,
+              4.42
+            ]
+          },
+          "cross_probe": {
+            "mean_delta": -94.96,
+            "repeat_cluster_ci95": [
+              -95.793333,
+              -93.733333
+            ]
+          },
+          "pulse_hold": {
+            "mean_delta": -93.146667,
+            "repeat_cluster_ci95": [
+              -93.746667,
+              -92.546667
+            ]
+          },
+          "two_cause": {
+            "mean_delta": -95.213333,
+            "repeat_cluster_ci95": [
+              -96.153333,
+              -93.96
+            ]
+          }
+        },
+        "penalty_sweep": {
+          "0": {
+            "mean_delta": -14.9,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -15.575,
+              -13.985
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -14.9,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -14.65,
+                -15.55,
+                -15.675,
+                -15.425,
+                -13.2
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "1": {
+            "mean_delta": -42.4,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -43.075,
+              -41.485
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -42.4,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -42.15,
+                -43.05,
+                -43.175,
+                -42.925,
+                -40.7
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "2": {
+            "mean_delta": -69.9,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -70.575,
+              -68.96
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -69.9,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -69.65,
+                -70.55,
+                -70.675,
+                -70.425,
+                -68.2
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "4": {
+            "mean_delta": -124.9,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -125.575,
+              -123.985
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -124.9,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -124.65,
+                -125.55,
+                -125.675,
+                -125.425,
+                -123.2
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          }
+        }
+      },
+      "neural42": {
+        "by_family": {
+          "cooldown_hazard": -197.06,
+          "cross_probe": -18.06,
+          "pulse_hold": 1.8,
+          "two_cause": -20.46
+        },
+        "leave_one_family_out": {
+          "cooldown_hazard": {
+            "mean_delta": -12.24,
+            "repeat_cluster_ci95": [
+              -13.146667,
+              -11.126667
+            ]
+          },
+          "cross_probe": {
+            "mean_delta": -71.906667,
+            "repeat_cluster_ci95": [
+              -85.546667,
+              -56.346667
+            ]
+          },
+          "pulse_hold": {
+            "mean_delta": -78.526667,
+            "repeat_cluster_ci95": [
+              -91.88,
+              -62.986667
+            ]
+          },
+          "two_cause": {
+            "mean_delta": -71.106667,
+            "repeat_cluster_ci95": [
+              -84.646667,
+              -55.72
+            ]
+          }
+        },
+        "penalty_sweep": {
+          "0": {
+            "mean_delta": -24.345,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -26.28,
+              -22.345
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -24.345,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -20.8,
+                -26.325,
+                -24.45,
+                -27.15,
+                -23.0
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "1": {
+            "mean_delta": -41.395,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -48.155,
+              -34.735
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -41.395,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -29.05,
+                -45.575,
+                -40.95,
+                -51.9,
+                -39.5
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "2": {
+            "mean_delta": -58.445,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -69.555,
+              -46.545
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -58.445,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -37.3,
+                -64.825,
+                -57.45,
+                -76.65,
+                -56.0
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          },
+          "4": {
+            "mean_delta": -92.545,
+            "n_paired_settings": 200,
+            "repeat_cluster_ci95": [
+              -112.455,
+              -71.035
+            ],
+            "signflip": {
+              "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+              "n_repeat_clusters": 5,
+              "observed_mean": -92.545,
+              "one_sided_p": 0.03125,
+              "repeat_means": [
+                -53.8,
+                -103.325,
+                -90.45,
+                -126.15,
+                -89.0
+              ],
+              "smallest_possible_one_sided_p": 0.03125
+            }
+          }
+        }
+      }
+    },
+    "completed": true,
+    "holm_adjusted_p_three_comparators": {
+      "generic42": 0.09375,
+      "heuristic": 0.09375,
+      "neural42": 0.09375
+    },
+    "method": "repeat-cluster bootstrap and exact repeat-sign test",
+    "multiple_comparisons_exploratory": true,
+    "n_episode_rows": 1000,
+    "note": "All tests on developer-authored rules; confirmatory inference and independent validation not established",
+    "penalty_multipliers": [
+      0,
+      1,
+      2,
+      4
+    ]
+  },
+  "software_versions": {
+    "gymnasium": "1.4.0",
+    "minigrid": "2.5.0",
+    "numpy": "2.4.6",
+    "stable-baselines3": "NOT_INSTALLED",
+    "torch": "2.11.0+cu128"
+  },
+  "training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4"
+}

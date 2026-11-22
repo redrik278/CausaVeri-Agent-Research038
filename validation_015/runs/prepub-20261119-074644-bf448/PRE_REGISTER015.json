@@ -1,0 +1,37 @@
+{
+  "babyai_seeds": 6,
+  "babyai_train_seeds": 7,
+  "bias": "Preplanned public fixed-map mechanism choice test. Oracle sees hidden lags and is an unattainable privileged control.",
+  "bootstrap_draws": 600,
+  "criterion": "Both success and cost confidence intervals must favor local model, independently replicated and with real BabyAI transfer and strong published baselines before any scientific claim.",
+  "engine": "minigrid",
+  "episode_budget": 75,
+  "eval_seed_base": 95150000,
+  "identified_scm": false,
+  "max_babyai_steps": 600,
+  "negative_control": "paint_flip_only",
+  "policies": [
+    "local",
+    "diffuse",
+    "local_frozen",
+    "model_based_reference",
+    "ucb_style",
+    "thompson_style",
+    "shortest",
+    "oracle"
+  ],
+  "primary": "matched local-minus-diffuse success and step count on 3 mechanism shifts",
+  "published_paper_baselines_reproduced": false,
+  "regimes": [
+    "short_jam",
+    "detour_jam",
+    "load_penalty",
+    "paint_flip_only"
+  ],
+  "repeats": 5,
+  "seeds_per_family_repeat": 24,
+  "study": "Stages 015-018 single pre-manuscript pipeline",
+  "train_per_cell": 35,
+  "train_seed_base": 85150000,
+  "update_rate": 0.38
+}

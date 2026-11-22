@@ -1,0 +1,20 @@
+{
+  "patch": "024",
+  "run_id": "upgrade024-20261120-072658-4eab1d",
+  "completed": true,
+  "all_requested_tracks_completed": true,
+  "mode": "vision",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "stages": {
+    "vision": {
+      "completed": true,
+      "result_file": "vision/VISION024_STATUS.json",
+      "blocked_reason": null
+    }
+  },
+  "scientific_claim_gate": "NO_GENERAL_CAUSAL_SUPERIORITY",
+  "manual_review_required": true
+}

@@ -1,0 +1,6 @@
+repeat,train_episodes,train_records,train_seed_min,train_seed_max,same_training_transitions_for_all_arms,structured_parameters,generic_parameters,dyna_planning_replays
+0,32,85,31000000,31000961,True,6,6,680
+1,32,91,31100000,31100961,True,6,6,728
+2,32,101,31200000,31200961,True,6,6,808
+3,32,96,31300000,31300961,True,6,6,768
+4,32,88,31400000,31400961,True,6,6,704

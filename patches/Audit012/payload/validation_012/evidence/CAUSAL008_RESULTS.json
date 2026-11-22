@@ -1,0 +1,1420 @@
+{
+  "patch": "008",
+  "evaluation": "controlled MiniGrid interventions",
+  "runtime_seconds": 33.66,
+  "repeats": 3,
+  "results": [
+    {
+      "split": "calibration",
+      "repeat": 0,
+      "n": 200,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.005332,
+          "f1": 1.0,
+          "ece10": 0.013397,
+          "positive_n": 7
+        },
+        "drop": {
+          "brier": 0.001547,
+          "f1": 1.0,
+          "ece10": 0.0061,
+          "positive_n": 4
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "macro_brier": 0.00172,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.004874
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.005637,
+          "f1": 1.0,
+          "ece10": 0.01455,
+          "positive_n": 7
+        },
+        "drop": {
+          "brier": 0.002003,
+          "f1": 1.0,
+          "ece10": 0.006957,
+          "positive_n": 4
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "macro_brier": 0.00191,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.005377
+      },
+      "paired_brier": {
+        "n": 200,
+        "unmasked_minus_screened_brier": 0.0001902,
+        "ci95": [
+          3.84e-05,
+          0.0003715
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "iid",
+      "repeat": 0,
+      "n": 300,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 17
+        },
+        "pickup": {
+          "brier": 0.004465,
+          "f1": 1.0,
+          "ece10": 0.012338,
+          "positive_n": 15
+        },
+        "drop": {
+          "brier": 0.001379,
+          "f1": 1.0,
+          "ece10": 0.0056,
+          "positive_n": 8
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "macro_brier": 0.001461,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.004484
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 17
+        },
+        "pickup": {
+          "brier": 0.004586,
+          "f1": 1.0,
+          "ece10": 0.013483,
+          "positive_n": 15
+        },
+        "drop": {
+          "brier": 0.001733,
+          "f1": 1.0,
+          "ece10": 0.006371,
+          "positive_n": 8
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "macro_brier": 0.00158,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.004964
+      },
+      "paired_brier": {
+        "n": 300,
+        "unmasked_minus_screened_brier": 0.0001188,
+        "ci95": [
+          5.6e-06,
+          0.00025
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "heldout",
+      "repeat": 0,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 28
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.039989,
+          "f1": 0.0,
+          "ece10": 0.057727,
+          "positive_n": 15
+        },
+        "toggle": {
+          "brier": 0.022222,
+          "f1": 0.6,
+          "ece10": 0.022222,
+          "positive_n": 7
+        },
+        "macro_brier": 0.015553,
+        "macro_f1": 0.4,
+        "macro_ece10": 0.019987
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 28
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.036512,
+          "f1": 0.0,
+          "ece10": 0.055127,
+          "positive_n": 15
+        },
+        "toggle": {
+          "brier": 0.022222,
+          "f1": 0.6,
+          "ece10": 0.022222,
+          "positive_n": 7
+        },
+        "macro_brier": 0.014684,
+        "macro_f1": 0.4,
+        "macro_ece10": 0.019337
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": -0.0008693,
+        "ci95": [
+          -0.0013891,
+          -0.0004253
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "shift",
+      "repeat": 0,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.012456,
+          "f1": 0.0,
+          "ece10": 0.02759,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.127778,
+          "f1": 0.0,
+          "ece10": 0.127778,
+          "positive_n": 0
+        },
+        "macro_brier": 0.035058,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.038842
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.012575,
+          "f1": 0.0,
+          "ece10": 0.027694,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.127778,
+          "f1": 0.0,
+          "ece10": 0.127778,
+          "positive_n": 0
+        },
+        "macro_brier": 0.035088,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.038868
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": 2.97e-05,
+        "ci95": [
+          -0.0001322,
+          0.0001914
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "calibration",
+      "repeat": 1,
+      "n": 200,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.00025,
+          "f1": 1.0,
+          "ece10": 0.002,
+          "positive_n": 3
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 3
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 10
+        },
+        "macro_brier": 6.3e-05,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.0005
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "pickup": {
+          "brier": 0.001694,
+          "f1": 1.0,
+          "ece10": 0.008872,
+          "positive_n": 3
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 3
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 10
+        },
+        "macro_brier": 0.000423,
+        "macro_f1": 1.0,
+        "macro_ece10": 0.002218
+      },
+      "paired_brier": {
+        "n": 200,
+        "unmasked_minus_screened_brier": 0.0003609,
+        "ci95": [
+          8.44e-05,
+          0.0007252
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "iid",
+      "repeat": 1,
+      "n": 300,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 11
+        },
+        "pickup": {
+          "brier": 0.000375,
+          "f1": 0.0,
+          "ece10": 0.0025,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 7
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 10
+        },
+        "macro_brier": 9.4e-05,
+        "macro_f1": 0.75,
+        "macro_ece10": 0.000625
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 11
+        },
+        "pickup": {
+          "brier": 0.000668,
+          "f1": 0.0,
+          "ece10": 0.004445,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 7
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 10
+        },
+        "macro_brier": 0.000167,
+        "macro_f1": 0.75,
+        "macro_ece10": 0.001111
+      },
+      "paired_brier": {
+        "n": 300,
+        "unmasked_minus_screened_brier": 7.32e-05,
+        "ci95": [
+          -2.5e-06,
+          0.0001865
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "heldout",
+      "repeat": 1,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 22
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.083333,
+          "f1": 0.0,
+          "ece10": 0.083333,
+          "positive_n": 15
+        },
+        "toggle": {
+          "brier": 0.027778,
+          "f1": 0.8,
+          "ece10": 0.027778,
+          "positive_n": 15
+        },
+        "macro_brier": 0.027778,
+        "macro_f1": 0.45,
+        "macro_ece10": 0.027778
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 22
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.083333,
+          "f1": 0.0,
+          "ece10": 0.083333,
+          "positive_n": 15
+        },
+        "toggle": {
+          "brier": 0.027778,
+          "f1": 0.8,
+          "ece10": 0.027778,
+          "positive_n": 15
+        },
+        "macro_brier": 0.027778,
+        "macro_f1": 0.45,
+        "macro_ece10": 0.027778
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "shift",
+      "repeat": 1,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 17
+        },
+        "pickup": {
+          "brier": 0.002,
+          "f1": 0.0,
+          "ece10": 0.013333,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.155556,
+          "f1": 0.0,
+          "ece10": 0.155556,
+          "positive_n": 0
+        },
+        "macro_brier": 0.039389,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.042222
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 17
+        },
+        "pickup": {
+          "brier": 0.003179,
+          "f1": 0.0,
+          "ece10": 0.015519,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.155556,
+          "f1": 0.0,
+          "ece10": 0.155556,
+          "positive_n": 0
+        },
+        "macro_brier": 0.039684,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.042769
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": 0.0002948,
+        "ci95": [
+          -2.07e-05,
+          0.0007004
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "calibration",
+      "repeat": 2,
+      "n": 200,
+      "screened": {
+        "moved": {
+          "brier": 0.001075,
+          "f1": 1.0,
+          "ece10": 0.005167,
+          "positive_n": 7
+        },
+        "pickup": {
+          "brier": 0.004198,
+          "f1": 0.4,
+          "ece10": 0.007936,
+          "positive_n": 1
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 8
+        },
+        "macro_brier": 0.001318,
+        "macro_f1": 0.85,
+        "macro_ece10": 0.003276
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0016,
+          "f1": 1.0,
+          "ece10": 0.006,
+          "positive_n": 7
+        },
+        "pickup": {
+          "brier": 0.00396,
+          "f1": 0.4,
+          "ece10": 0.008019,
+          "positive_n": 1
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 6
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 8
+        },
+        "macro_brier": 0.00139,
+        "macro_f1": 0.85,
+        "macro_ece10": 0.003505
+      },
+      "paired_brier": {
+        "n": 200,
+        "unmasked_minus_screened_brier": 7.17e-05,
+        "ci95": [
+          -0.0001443,
+          0.0003548
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "iid",
+      "repeat": 2,
+      "n": 300,
+      "screened": {
+        "moved": {
+          "brier": 0.002726,
+          "f1": 1.0,
+          "ece10": 0.011222,
+          "positive_n": 23
+        },
+        "pickup": {
+          "brier": 0.008244,
+          "f1": 0.740741,
+          "ece10": 0.018667,
+          "positive_n": 10
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 7
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "macro_brier": 0.002742,
+        "macro_f1": 0.935185,
+        "macro_ece10": 0.007472
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.0024,
+          "f1": 1.0,
+          "ece10": 0.010667,
+          "positive_n": 23
+        },
+        "pickup": {
+          "brier": 0.009032,
+          "f1": 0.740741,
+          "ece10": 0.018933,
+          "positive_n": 10
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 7
+        },
+        "toggle": {
+          "brier": 0.0,
+          "f1": 1.0,
+          "ece10": 0.0,
+          "positive_n": 15
+        },
+        "macro_brier": 0.002858,
+        "macro_f1": 0.935185,
+        "macro_ece10": 0.0074
+      },
+      "paired_brier": {
+        "n": 300,
+        "unmasked_minus_screened_brier": 0.0001156,
+        "ci95": [
+          -0.0002505,
+          0.0004952
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "heldout",
+      "repeat": 2,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.00387,
+          "f1": 1.0,
+          "ece10": 0.015185,
+          "positive_n": 24
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.088889,
+          "f1": 0.0,
+          "ece10": 0.088889,
+          "positive_n": 16
+        },
+        "toggle": {
+          "brier": 0.05,
+          "f1": 0.526316,
+          "ece10": 0.05,
+          "positive_n": 14
+        },
+        "macro_brier": 0.03569,
+        "macro_f1": 0.381579,
+        "macro_ece10": 0.038518
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.003111,
+          "f1": 1.0,
+          "ece10": 0.013333,
+          "positive_n": 24
+        },
+        "pickup": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.088889,
+          "f1": 0.0,
+          "ece10": 0.088889,
+          "positive_n": 16
+        },
+        "toggle": {
+          "brier": 0.05,
+          "f1": 0.526316,
+          "ece10": 0.05,
+          "positive_n": 14
+        },
+        "macro_brier": 0.0355,
+        "macro_f1": 0.381579,
+        "macro_ece10": 0.038055
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": -0.0001898,
+        "ci95": [
+          -0.0005417,
+          0.0001995
+        ],
+        "exploratory": true
+      }
+    },
+    {
+      "split": "shift",
+      "repeat": 2,
+      "n": 180,
+      "screened": {
+        "moved": {
+          "brier": 0.004778,
+          "f1": 1.0,
+          "ece10": 0.022963,
+          "positive_n": 8
+        },
+        "pickup": {
+          "brier": 0.01244,
+          "f1": 0.0,
+          "ece10": 0.023513,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.177778,
+          "f1": 0.0,
+          "ece10": 0.177778,
+          "positive_n": 0
+        },
+        "macro_brier": 0.048749,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.056064
+      },
+      "unmasked": {
+        "moved": {
+          "brier": 0.005556,
+          "f1": 1.0,
+          "ece10": 0.023333,
+          "positive_n": 8
+        },
+        "pickup": {
+          "brier": 0.014654,
+          "f1": 0.0,
+          "ece10": 0.025513,
+          "positive_n": 0
+        },
+        "drop": {
+          "brier": 0.0,
+          "f1": 0.0,
+          "ece10": 0.0,
+          "positive_n": 0
+        },
+        "toggle": {
+          "brier": 0.177778,
+          "f1": 0.0,
+          "ece10": 0.177778,
+          "positive_n": 0
+        },
+        "macro_brier": 0.049497,
+        "macro_f1": 0.25,
+        "macro_ece10": 0.056656
+      },
+      "paired_brier": {
+        "n": 180,
+        "unmasked_minus_screened_brier": 0.0007479,
+        "ci95": [
+          0.0001264,
+          0.0013893
+        ],
+        "exploratory": true
+      }
+    }
+  ],
+  "counterfactuals": [
+    {
+      "repeat": 0,
+      "n": 70,
+      "screened_mae": 0.048922,
+      "unmasked_mae": 0.047327,
+      "notes": "Paired deterministic simulator interventions; not identified stochastic SCM counterfactuals"
+    },
+    {
+      "repeat": 1,
+      "n": 70,
+      "screened_mae": 0.071429,
+      "unmasked_mae": 0.071429,
+      "notes": "Paired deterministic simulator interventions; not identified stochastic SCM counterfactuals"
+    },
+    {
+      "repeat": 2,
+      "n": 70,
+      "screened_mae": 0.075714,
+      "unmasked_mae": 0.075,
+      "notes": "Paired deterministic simulator interventions; not identified stochastic SCM counterfactuals"
+    }
+  ],
+  "one_step_action_selection": [
+    {
+      "repeat": 0,
+      "n_cases": 90,
+      "n_achievable": 22,
+      "screened_success_if_achievable": 1.0,
+      "unmasked_success_if_achievable": 1.0,
+      "decision_disagreements": 0
+    },
+    {
+      "repeat": 1,
+      "n_cases": 90,
+      "n_achievable": 21,
+      "screened_success_if_achievable": 0.66667,
+      "unmasked_success_if_achievable": 0.66667,
+      "decision_disagreements": 0
+    },
+    {
+      "repeat": 2,
+      "n_cases": 90,
+      "n_achievable": 23,
+      "screened_success_if_achievable": 0.47826,
+      "unmasked_success_if_achievable": 0.47826,
+      "decision_disagreements": 0
+    }
+  ],
+  "model_graphs": [
+    {
+      "repeat": 0,
+      "screened": {
+        "name": "predictive_interventional_parent_screen",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "carrying"
+          ],
+          "toggle": [
+            "action",
+            "door_state"
+          ]
+        },
+        "permutation_validation_brier_delta": {
+          "moved": {
+            "action": 0.0675,
+            "front_type": 0.0575,
+            "door_state": 0.03,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "pickup": {
+            "action": 0.05875,
+            "front_type": 0.0275,
+            "door_state": 0.0175,
+            "carrying": 0.0525,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "drop": {
+            "action": 0.0111883,
+            "front_type": 0.0124383,
+            "door_state": 0.0,
+            "carrying": 0.0037037,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "toggle": {
+            "action": 0.04375,
+            "front_type": 0.0,
+            "door_state": 0.05,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          }
+        },
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "unmasked": {
+        "name": "unmasked_baseline",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "toggle": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ]
+        },
+        "permutation_validation_brier_delta": {},
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "known_contexts_withheld": [
+        [
+          "door",
+          "locked",
+          "matching_key"
+        ],
+        [
+          "door",
+          "open",
+          "ball"
+        ],
+        [
+          "empty",
+          "none",
+          "matching_key"
+        ],
+        [
+          "key",
+          "none",
+          "ball"
+        ]
+      ]
+    },
+    {
+      "repeat": 1,
+      "screened": {
+        "name": "predictive_interventional_parent_screen",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "carrying"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "carrying"
+          ],
+          "toggle": [
+            "action",
+            "door_state"
+          ]
+        },
+        "permutation_validation_brier_delta": {
+          "moved": {
+            "action": 0.08875,
+            "front_type": 0.09,
+            "door_state": 0.0175,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "pickup": {
+            "action": 0.0475,
+            "front_type": 0.03875,
+            "door_state": 0.0,
+            "carrying": 0.0425,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "drop": {
+            "action": 0.0375,
+            "front_type": 0.03125,
+            "door_state": 0.0,
+            "carrying": 0.0125,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "toggle": {
+            "action": 0.0525,
+            "front_type": 0.0,
+            "door_state": 0.08125,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          }
+        },
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "unmasked": {
+        "name": "unmasked_baseline",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "toggle": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ]
+        },
+        "permutation_validation_brier_delta": {},
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "known_contexts_withheld": [
+        [
+          "door",
+          "locked",
+          "matching_key"
+        ],
+        [
+          "door",
+          "open",
+          "ball"
+        ],
+        [
+          "empty",
+          "none",
+          "matching_key"
+        ],
+        [
+          "key",
+          "none",
+          "ball"
+        ]
+      ]
+    },
+    {
+      "repeat": 2,
+      "screened": {
+        "name": "predictive_interventional_parent_screen",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "carrying"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "carrying"
+          ],
+          "toggle": [
+            "action",
+            "door_state"
+          ]
+        },
+        "permutation_validation_brier_delta": {
+          "moved": {
+            "action": 0.1075,
+            "front_type": 0.0775,
+            "door_state": 0.035,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "pickup": {
+            "action": 0.0275,
+            "front_type": 0.0224,
+            "door_state": 0.0,
+            "carrying": 0.03125,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "drop": {
+            "action": 0.05375,
+            "front_type": 0.05,
+            "door_state": 0.0,
+            "carrying": 0.0175,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          },
+          "toggle": {
+            "action": 0.06875,
+            "front_type": 0.0,
+            "door_state": 0.07,
+            "carrying": 0.0,
+            "door_color": 0.0,
+            "front_color": 0.0,
+            "decor": 0.0
+          }
+        },
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "unmasked": {
+        "name": "unmasked_baseline",
+        "not_identified_SCM": true,
+        "source_nodes": [
+          "action",
+          "front_type",
+          "door_state",
+          "carrying",
+          "door_color",
+          "front_color",
+          "decor"
+        ],
+        "target_nodes": [
+          "moved",
+          "pickup",
+          "drop",
+          "toggle"
+        ],
+        "parents": {
+          "moved": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "pickup": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "drop": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ],
+          "toggle": [
+            "action",
+            "front_type",
+            "door_state",
+            "carrying",
+            "door_color",
+            "front_color",
+            "decor"
+          ]
+        },
+        "permutation_validation_brier_delta": {},
+        "warning": "Predictive parents under controlled interventions; not proof of graph identifiability."
+      },
+      "known_contexts_withheld": [
+        [
+          "door",
+          "locked",
+          "matching_key"
+        ],
+        [
+          "door",
+          "open",
+          "ball"
+        ],
+        [
+          "empty",
+          "none",
+          "matching_key"
+        ],
+        [
+          "key",
+          "none",
+          "ball"
+        ]
+      ]
+    }
+  ],
+  "model_type": "factorized bootstrap trees with predictive parent screening",
+  "dataset_split": "independent seeded simulator interventions and held-out context triples",
+  "causal_identification_proven": false,
+  "general_stochastic_counterfactual_identification": false,
+  "full_babyai_six_agent_transfer": false,
+  "image_only_vlm_grounding_solved": false,
+  "ready_for_submission": false
+}

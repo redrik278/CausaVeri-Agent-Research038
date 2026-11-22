@@ -1,0 +1,56 @@
+{
+  "patch": "Research038",
+  "installer_sha256": "aaf742175aa7ee766cb2880b40b21836269edc2c9736c5b5833622b79499bf30",
+  "files": [
+    {
+      "path": "payload/validation_038/docs/FINAL_PROTOCOL038.md",
+      "sha256": "8c0019df1319625625330f75d424e6b6dca6278992e39d86a24e346e3ce54540"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/__init__.py",
+      "sha256": "b1b891980030a9968edbc0057fd61c11a9b90176c990202d42ce61b13e0db0d1"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/causal.py",
+      "sha256": "d6093030e18f02480ea5307154cb8b8616734bb12d83b7baefee2acf5e03587b"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/evidence.py",
+      "sha256": "c432a318b1993815cd22d7a147524b12391e952e87add0a5c457c4790540bdaf"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/gates.py",
+      "sha256": "612ffcc28ea128900447c77210108b51b147bbda53057da81028d0a54d6336b2"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/main.py",
+      "sha256": "008154a554ceb074f9a3e2ac4c82eec36d5dda4aec563f0f00eec42974ea7a6e"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/native.py",
+      "sha256": "595d05f2e33c03d756ea26aceefd7dd62c812a39fe8b92d91a84bd2e92e44eba"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/report.py",
+      "sha256": "8b0ed060aa2c6225bf9913993ff7c7f57b42690f9040e764839553d03645d386"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/stats.py",
+      "sha256": "74dd6be48189a23bbae573b15d0d8c0eda50397cd278e1befb1f244d3ea9968f"
+    },
+    {
+      "path": "payload/validation_038/src/causaveri038/visual.py",
+      "sha256": "9a1dbce0622c2f73b1f13e9334fe54cbb455e75e1c86c31c8aa6c55d6ccb405b"
+    },
+    {
+      "path": "payload/validation_038/tests/test_final038.py",
+      "sha256": "4866dde9b45aaa813e94dc048e0feb21d1be360de18282ff4b64ddbce1640d5c"
+    }
+  ],
+  "additive": true,
+  "prior_research_unchanged": true,
+  "final_user_experiment_intent": true,
+  "prior_PPO_retrained": false,
+  "scientific_success_guaranteed": false,
+  "manuscript_written": false
+}

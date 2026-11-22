@@ -1,0 +1,281 @@
+{
+  "n_train_seeds": 7,
+  "pairs": [
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        1,
+        0
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    },
+    {
+      "context": [
+        2,
+        1
+      ],
+      "outcome": 1
+    }
+  ],
+  "seeds_start": 86160000,
+  "source": "Public rendered RGB images and own executed actions, on separate seeds",
+  "train_cases": 39
+}

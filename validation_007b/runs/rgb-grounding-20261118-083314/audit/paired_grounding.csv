@@ -1,0 +1,17 @@
+case,crop_correct,crop_minus_full,full_correct,reference
+0,0,0,0,ball
+1,0,0,0,box
+2,1,1,0,door
+3,1,1,0,empty
+4,1,1,0,key
+5,0,0,0,wall
+6,0,0,0,ball
+7,0,-1,1,box
+8,0,-1,1,door
+9,1,1,0,empty
+10,1,1,0,key
+11,0,0,0,wall
+12,0,0,0,ball
+13,1,0,1,box
+14,0,-1,1,door
+15,1,0,1,empty

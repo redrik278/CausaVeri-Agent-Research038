@@ -1,0 +1,57 @@
+{
+  "patch": "Phase2-028-033",
+  "description": "Conditional 028-033 research, no automatic success or submission",
+  "installer_sha256": "61b22cca7bd52caeec4395dfc44416c84acd2d28f96795c534dbe8dcbea6904f",
+  "files": [
+    {
+      "path": "payload/validation_028_033/docs/PREREGISTRATION_028_033.md",
+      "sha256": "a4c457f921aea57d064f20e7a39e3892b501f88644f1bbdb47ba76af86351796",
+      "bytes": 3552
+    },
+    {
+      "path": "payload/validation_028_033/evidence/Manuscript_V2_Source.md",
+      "sha256": "fe3041afbcc9bbe1cd3b133e61f8c3b428d09fa639f0799188692927e5bbc5a8",
+      "bytes": 32692
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/__init__.py",
+      "sha256": "dab3833eda846ad95b8495b5d705e5bafafa94dbe2aae071d0f6d07249afd858",
+      "bytes": 107
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/agent.py",
+      "sha256": "2d7e786af3e546f39010d860ebf06ece4dc702ad3c4d42f93a223773bb808fd6",
+      "bytes": 2359
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/evidence.py",
+      "sha256": "b0e9d1634c8f7704c8577e6d44c09b3f0f7924147c40725d26e61dd1e5abb281",
+      "bytes": 5765
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/experiment.py",
+      "sha256": "12847b15bde2dde02b8d7f58add05de52c116ade82fee70f13b651ccd3465d81",
+      "bytes": 16750
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/main.py",
+      "sha256": "80cdb0af85a53b125f7f37d8621a0e6ad7e10dbed108343bd83a9393617939b1",
+      "bytes": 15131
+    },
+    {
+      "path": "payload/validation_028_033/src/causaveri_phase2/model.py",
+      "sha256": "f78f9e90d7c7eb1d8524c4f9eb75377759b9a52be0b33302f5c8a915c3133a4c",
+      "bytes": 2224
+    },
+    {
+      "path": "payload/validation_028_033/tests/test_native_phase2.py",
+      "sha256": "c0cf0aba1fe1c8a614a5c9f5e646dae9da83e71e1a59ce8a1755aaf63260d689",
+      "bytes": 1202
+    },
+    {
+      "path": "payload/validation_028_033/tests/test_phase2.py",
+      "sha256": "472080ac23d995b3cef7263e4d630dcb91c3b405ebcac1e68d1acd86f2ccf2ef",
+      "bytes": 7571
+    }
+  ]
+}

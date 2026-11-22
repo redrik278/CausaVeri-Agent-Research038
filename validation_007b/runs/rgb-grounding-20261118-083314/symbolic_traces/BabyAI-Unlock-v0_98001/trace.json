@@ -1,0 +1,154 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 98001,
+    "policy": "symbolic_inventory_map",
+    "success": 1,
+    "steps": 28,
+    "vlm_calls": 0,
+    "truncated": 0,
+    "runtime_seconds": 0.062
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 3,
+      "action": 1,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 6,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 9,
+      "action": 5,
+      "reason": "toggle_exploration_door"
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 13,
+      "action": 0,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 14,
+      "action": 3,
+      "reason": "pickup_prerequisite_key"
+    },
+    {
+      "step": 15,
+      "action": 0,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 19,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 20,
+      "action": 1,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 21,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 23,
+      "action": 0,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 24,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 25,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 26,
+      "action": 1,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 27,
+      "action": 5,
+      "reason": "toggle_prerequisite_door"
+    }
+  ]
+}

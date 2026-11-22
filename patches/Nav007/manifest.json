@@ -1,0 +1,34 @@
+{
+  "patch_id": "CausaVeri-Nav007",
+  "schema_version": 1,
+  "append_only_under": "validation_007",
+  "installer_name": "Run-CausaVeri-Nav007.ps1",
+  "installer_sha256": "06e7a0e9287b8868c5c0e3ba52e1dffe9a714fea359c2913ebdebd8d571837e7",
+  "files": [
+    {
+      "path": "payload/validation_007/docs/README.md",
+      "size": 3032,
+      "sha256": "4f5a6560f821bba5500f24a4404d675871781ee48f5e46d572f142b05b0da7f8"
+    },
+    {
+      "path": "payload/validation_007/src/causaveri_nav007/__init__.py",
+      "size": 102,
+      "sha256": "dd435ce409b3cb0f43d613b6bdf72b84767e8a583b93af43c365a16981315b18"
+    },
+    {
+      "path": "payload/validation_007/src/causaveri_nav007/runner.py",
+      "size": 19568,
+      "sha256": "7161afadc9559de43177d628cc7183686ca89b209a21af3d4d4e9bf1ad6f8e85"
+    },
+    {
+      "path": "payload/validation_007/src/causaveri_nav007/vision.py",
+      "size": 8707,
+      "sha256": "8673ac1a64c0d5766e1bce66fc970ac3b781135fbe25e11555a261fdd5d2c6e1"
+    },
+    {
+      "path": "payload/validation_007/tests/test_grounding007.py",
+      "size": 4201,
+      "sha256": "4b99cb5db2f84802a19b2654cea2325402a99590881244078f9864a9a9b15f49"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "repeats": 5,
+  "seeds": 10,
+  "budget": 110,
+  "draws": 900,
+  "families": [
+    "alternating_latch",
+    "cross_gate_latch",
+    "epoch_reset"
+  ],
+  "policy_arms": [
+    "guarded",
+    "generic42",
+    "neural42",
+    "frozen42",
+    "heuristic"
+  ],
+  "source": "Phase2 public training record, sha256 checked by existing 035 logic",
+  "new_seed_prefix": 360000000,
+  "same_scalar_count_strictly_for": [
+    "guarded",
+    "generic42",
+    "neural42"
+  ],
+  "metrics": "steps + 2*budget on failures, paired success, repeat-cluster descriptive bootstrap",
+  "agent_map_access": "fixed public route map / known start pose",
+  "family_definitions_independently_devised_outside_project": false,
+  "never_use_test_family_or_hidden_kernel_state_as_policy_input": true
+}

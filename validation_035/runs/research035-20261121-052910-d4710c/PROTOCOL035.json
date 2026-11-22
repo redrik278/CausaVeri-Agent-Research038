@@ -1,0 +1,32 @@
+{
+  "run_id": "research035-20261121-052910-d4710c",
+  "manuscript_written": false,
+  "phase2_source_hash": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+  "novel_mechanism_families": [
+    "refractory_wait",
+    "pulse_window",
+    "cross_gate_probe"
+  ],
+  "new_families_preregistered_before_this_evaluation": true,
+  "novel_simulator_design_independent_of_prior_research": false,
+  "evaluation_seed_ranges": {
+    "new_physics": 350000000,
+    "interventions": 351500000,
+    "babyai": 365000000,
+    "vision": 374000000,
+    "raw_qwen": 379000000
+  },
+  "repeats": 5,
+  "seeds_per_mechanism_per_repeat": 10,
+  "budget": 110,
+  "intervention_seeds": 10,
+  "babyai_seeds": 3,
+  "rgb_seeds": 2,
+  "qwen_only_seeds_per_task": 2,
+  "qwen_only_action_budget": 110,
+  "vision_train_episodes": 9,
+  "comparison": "Robust42 vs frozen42; guarded20 vs generic20 vs mlp20; 42 vs20 comparisons exploratory only.",
+  "science_gate_predeclared": true,
+  "absent_external_sources_are_not_evidence": true,
+  "fair_published_ppo_baseline_not_available": true
+}

@@ -1,0 +1,10 @@
+{
+  "software_stages_completed": true,
+  "multimodal_live_model_tested": true,
+  "sufficient_replicates": false,
+  "external_benchmark": false,
+  "independent_causal_identification": false,
+  "strong_published_baselines": false,
+  "literature_novelty_review": false,
+  "ready_for_submission": false
+}

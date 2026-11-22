@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "existing_multi_seed_ppo_executed": true,
+  "prior_ppo_retraining_requested": false,
+  "prior_ppo_multi_seed_reused": true,
+  "same_training_frames_as_mechanism_learner": false,
+  "same_observation_access_as_mechanism_learner": false,
+  "new_native_generic20_predictor_access_matched": true,
+  "strong_published_neural_fair_comparison_complete": false,
+  "scientific_role": "Neural evidence provenance audit. New generic20 is NOT a published neural PPO replication.",
+  "blocker": "Need a strong PPO/world-model agent trained and evaluated with same public map, pose, action and interaction budgets, multiple seeds; unsupported by prior checkpoints."
+}

@@ -1,0 +1,202 @@
+{
+  "completed": true,
+  "source": "https://github.com/lcswillems/rl-starter-files",
+  "upstream_expected_commit": "317da04a9a6fb26506bbd7f6c7c7e10fc0de86e0",
+  "algorithm": "unmodified upstream rl-starter-files PPO",
+  "observations": "public MiniGrid partial symbolic observation, no public global map",
+  "mechanism_model_observations": "public map + prior action outcomes + known initial pose",
+  "observation_budget_matched": false,
+  "training_budget_matched": false,
+  "published_babyai_1_1_baseline_reproduction": false,
+  "n_training_seeds_requested": 3,
+  "frames_per_seed": 80000,
+  "eval_episodes_per_seed": 40,
+  "train_environment": "CausaVeri-MechTrain024-v0",
+  "test_environment": "CausaVeri-MechHeldout024-v0",
+  "runs": [
+    {
+      "seed": 1,
+      "model": "CVPATHB_PPO_native_seed1_frames80000",
+      "trained": true,
+      "evaluated": true,
+      "checkpoint": "G:\\CausaVeri-Agent\\validation_pathb\\neural_storage\\CVPATHB_PPO_native_seed1_frames80000\\status.pt",
+      "training_reused": false,
+      "train_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.train',run_name='__main__')",
+        "--algo",
+        "ppo",
+        "--env",
+        "CausaVeri-MechTrain024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed1_frames80000",
+        "--frames",
+        "80000",
+        "--procs",
+        "1",
+        "--recurrence",
+        "4",
+        "--seed",
+        "1",
+        "--save-interval",
+        "10"
+      ],
+      "train_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\train_seed1.log"
+      },
+      "checkpoint_sha256": "dd8262b2b88d68b91278a1d4c10e7259b8b8cbe407e4bcecb4a8d31f45c441e4",
+      "eval_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.evaluate',run_name='__main__')",
+        "--env",
+        "CausaVeri-MechHeldout024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed1_frames80000",
+        "--episodes",
+        "40",
+        "--procs",
+        "1",
+        "--memory",
+        "--argmax",
+        "--seed",
+        "925113"
+      ],
+      "eval_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\evaluate_seed1.log"
+      },
+      "metrics": {
+        "mean_reward": 0.0,
+        "mean_episode_length": 110.0,
+        "task_success_rate": null,
+        "interpretation": "A mean return alone does not verify a success-rate claim"
+      }
+    },
+    {
+      "seed": 2,
+      "model": "CVPATHB_PPO_native_seed2_frames80000",
+      "trained": true,
+      "evaluated": true,
+      "checkpoint": "G:\\CausaVeri-Agent\\validation_pathb\\neural_storage\\CVPATHB_PPO_native_seed2_frames80000\\status.pt",
+      "training_reused": false,
+      "train_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.train',run_name='__main__')",
+        "--algo",
+        "ppo",
+        "--env",
+        "CausaVeri-MechTrain024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed2_frames80000",
+        "--frames",
+        "80000",
+        "--procs",
+        "1",
+        "--recurrence",
+        "4",
+        "--seed",
+        "2",
+        "--save-interval",
+        "10"
+      ],
+      "train_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\train_seed2.log"
+      },
+      "checkpoint_sha256": "37fca52c82410dd3e3b2231ce25c4d8e283f4630d4473d9db5f65afc9e7945e9",
+      "eval_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.evaluate',run_name='__main__')",
+        "--env",
+        "CausaVeri-MechHeldout024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed2_frames80000",
+        "--episodes",
+        "40",
+        "--procs",
+        "1",
+        "--memory",
+        "--argmax",
+        "--seed",
+        "925226"
+      ],
+      "eval_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\evaluate_seed2.log"
+      },
+      "metrics": {
+        "mean_reward": 0.0,
+        "mean_episode_length": 110.0,
+        "task_success_rate": null,
+        "interpretation": "A mean return alone does not verify a success-rate claim"
+      }
+    },
+    {
+      "seed": 3,
+      "model": "CVPATHB_PPO_native_seed3_frames80000",
+      "trained": true,
+      "evaluated": true,
+      "checkpoint": "G:\\CausaVeri-Agent\\validation_pathb\\neural_storage\\CVPATHB_PPO_native_seed3_frames80000\\status.pt",
+      "training_reused": false,
+      "train_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.train',run_name='__main__')",
+        "--algo",
+        "ppo",
+        "--env",
+        "CausaVeri-MechTrain024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed3_frames80000",
+        "--frames",
+        "80000",
+        "--procs",
+        "1",
+        "--recurrence",
+        "4",
+        "--seed",
+        "3",
+        "--save-interval",
+        "10"
+      ],
+      "train_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\train_seed3.log"
+      },
+      "checkpoint_sha256": "4f6677f529291662ed5e604ea87b3f12588d3ba4377f54afdab652377650ea5f",
+      "eval_command": [
+        "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from causaveri_neural024_evalfix.compat import register; register(); import runpy; runpy.run_module('scripts.evaluate',run_name='__main__')",
+        "--env",
+        "CausaVeri-MechHeldout024-v0",
+        "--model",
+        "CVPATHB_PPO_native_seed3_frames80000",
+        "--episodes",
+        "40",
+        "--procs",
+        "1",
+        "--memory",
+        "--argmax",
+        "--seed",
+        "925339"
+      ],
+      "eval_result": {
+        "exit_code": 0,
+        "log": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\evaluate_seed3.log"
+      },
+      "metrics": {
+        "mean_reward": 0.0,
+        "mean_episode_length": 110.0,
+        "task_success_rate": null,
+        "interpretation": "A mean return alone does not verify a success-rate claim"
+      }
+    }
+  ],
+  "upstream_commit": "317da04a9a6fb26506bbd7f6c7c7e10fc0de86e0"
+}

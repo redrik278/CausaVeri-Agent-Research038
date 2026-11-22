@@ -1,0 +1,14 @@
+{
+  "project": "CausaVeri-Agent",
+  "project_root": "G:\\CausaVeri-Agent",
+  "download_only_folder": "F:\\Downloads",
+  "cloud_compute": false,
+  "gpu": "NVIDIA RTX 5060 8 GB",
+  "ram_gb": 45,
+  "vlm": "Qwen/Qwen3-VL-4B-Instruct-GGUF:Q4_K_M",
+  "llm_runtime": "llama.cpp local CUDA 13 Windows release",
+  "stages": 14,
+  "min_pilot_seeds": 4,
+  "submission_gate": "NOT_AUTOMATIC",
+  "warning": "Independent novelty analysis and external replication required before publication."
+}

@@ -1,0 +1,18 @@
+{
+  "completed": false,
+  "vlm_backend": "real_local_llama_cpp_qwen3vl",
+  "model_id": null,
+  "rgb_only_policy": true,
+  "symbolic_observations_sent_to_model": false,
+  "heldout_seed_disjoint": true,
+  "calibration_model_trained": false,
+  "n_grounding_calls": 0,
+  "n_action_calls": 0,
+  "available": false,
+  "renderer_variants": [
+    "original",
+    "lighting_shift",
+    "palette_shift"
+  ],
+  "blocked_reason": "Qwen/llama.cpp endpoint unavailable: ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=18888): Max retries exceeded with url: /v1/models (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=18888): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+}

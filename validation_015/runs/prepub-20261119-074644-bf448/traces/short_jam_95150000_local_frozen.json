@@ -1,0 +1,890 @@
+[
+  {
+    "attempt": 1,
+    "estimated_cost": {
+      "detour": 11.181818181818182,
+      "short": 6.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 2
+  },
+  {
+    "attempt": 2,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 3
+  },
+  {
+    "attempt": 3,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 4
+  },
+  {
+    "attempt": 4,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 5
+  },
+  {
+    "attempt": 5,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 6
+  },
+  {
+    "attempt": 6,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 7
+  },
+  {
+    "attempt": 7,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 8
+  },
+  {
+    "attempt": 8,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 9
+  },
+  {
+    "attempt": 9,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 10
+  },
+  {
+    "attempt": 10,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 11
+  },
+  {
+    "attempt": 11,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 12
+  },
+  {
+    "attempt": 12,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 13
+  },
+  {
+    "attempt": 13,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 14
+  },
+  {
+    "attempt": 14,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 15
+  },
+  {
+    "attempt": 15,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 16
+  },
+  {
+    "attempt": 16,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 17
+  },
+  {
+    "attempt": 17,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 18
+  },
+  {
+    "attempt": 18,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 19
+  },
+  {
+    "attempt": 19,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 20
+  },
+  {
+    "attempt": 20,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 21
+  },
+  {
+    "attempt": 21,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 22
+  },
+  {
+    "attempt": 22,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 23
+  },
+  {
+    "attempt": 23,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 24
+  },
+  {
+    "attempt": 24,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 25
+  },
+  {
+    "attempt": 25,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 26
+  },
+  {
+    "attempt": 26,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 27
+  },
+  {
+    "attempt": 27,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 28
+  },
+  {
+    "attempt": 28,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 29
+  },
+  {
+    "attempt": 29,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 30
+  },
+  {
+    "attempt": 30,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 31
+  },
+  {
+    "attempt": 31,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 32
+  },
+  {
+    "attempt": 32,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 33
+  },
+  {
+    "attempt": 33,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 34
+  },
+  {
+    "attempt": 34,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 35
+  },
+  {
+    "attempt": 35,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 36
+  },
+  {
+    "attempt": 36,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 37
+  },
+  {
+    "attempt": 37,
+    "estimated_cost": {
+      "detour": 10.181818181818182,
+      "short": 5.695652173913043
+    },
+    "gate": "short",
+    "observable_open_effect": 0,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8461538461538461,
+      "short": 0.5897435897435898
+    },
+    "public_context": {
+      "load": "low",
+      "material": "wood",
+      "paint": "blue"
+    },
+    "step_count": 38
+  }
+]

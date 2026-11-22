@@ -1,0 +1,96 @@
+{
+  "status": "exploratory_rgb_training_and_planning",
+  "ready_for_submission": false,
+  "rgb_only_policy_with_supervised_training_labels": true,
+  "test_time_symbolic_to_rgb_policy": false,
+  "vlm_grounding_audit": true,
+  "vlm_action_planning_validated": false,
+  "structural_causal_identification": false,
+  "heldout_intervention_generalization": false,
+  "published_baselines": false,
+  "training": {
+    "training_frames": 3081,
+    "supervised_tiles": 150969,
+    "unique_templates": 47,
+    "ambiguous_sprite_hashes": 0,
+    "image_resolution": "fixed per MiniGrid renderer"
+  },
+  "test_rgb_accuracy": {
+    "n_frames": 460,
+    "front_type_correct": 460,
+    "front_full_triplet_correct": 460,
+    "mean_tile_triplet_accuracy": 1.0
+  },
+  "grounding": [
+    {
+      "variant": "full",
+      "n": 16,
+      "valid": 16,
+      "correct": 5,
+      "accuracy_all_queries": 0.3125
+    },
+    {
+      "variant": "crop",
+      "n": 16,
+      "valid": 16,
+      "correct": 7,
+      "accuracy_all_queries": 0.4375
+    }
+  ],
+  "policies": [
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "symbolic_inventory_map",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 4.5,
+      "mean_runtime_seconds": 0.012,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "trained_rgb_tile_planner",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 4.5,
+      "mean_runtime_seconds": 0.008,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "symbolic_inventory_map",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 37.75,
+      "mean_runtime_seconds": 0.113,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "trained_rgb_tile_planner",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 37.75,
+      "mean_runtime_seconds": 0.172,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "symbolic_inventory_map",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 20.5,
+      "mean_runtime_seconds": 0.031,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "trained_rgb_tile_planner",
+      "n": 4,
+      "success_rate": 1.0,
+      "mean_steps": 20.5,
+      "mean_runtime_seconds": 0.067,
+      "total_vlm_calls": 0
+    }
+  ]
+}

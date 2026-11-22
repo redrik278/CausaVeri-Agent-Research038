@@ -1,0 +1,10 @@
+environment,mean_runtime_seconds,mean_steps,n,policy,success_rate,total_vlm_calls
+BabyAI-GoToRedBallGrey-v0,0.172,6.0,1,hybrid_symbolic_plus_rgb_verifier,1.0,1
+BabyAI-GoToRedBallGrey-v0,0.0,6.0,1,inventory_map,1.0,0
+BabyAI-GoToRedBallGrey-v0,5.594,20.0,1,rgb_only_vlm,0.0,20
+BabyAI-Unlock-v0,2.593,100.0,1,hybrid_symbolic_plus_rgb_verifier,0.0,7
+BabyAI-Unlock-v0,0.438,100.0,1,inventory_map,0.0,0
+BabyAI-Unlock-v0,5.813,20.0,1,rgb_only_vlm,0.0,20
+BabyAI-UnlockPickup-v0,0.859,26.0,1,hybrid_symbolic_plus_rgb_verifier,1.0,7
+BabyAI-UnlockPickup-v0,0.016,16.0,1,inventory_map,1.0,0
+BabyAI-UnlockPickup-v0,5.438,20.0,1,rgb_only_vlm,0.0,20

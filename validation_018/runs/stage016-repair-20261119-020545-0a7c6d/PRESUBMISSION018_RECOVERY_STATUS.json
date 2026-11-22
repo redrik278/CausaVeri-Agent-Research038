@@ -1,0 +1,14 @@
+{
+  "claim": "Completes continuity check only; does not change scientific 015/017/018 conclusions",
+  "completed": true,
+  "linked_recovery_status": "validation_016/runs/stage016-repair-20261119-020545-0a7c6d/TRANSFER016_RECOVERY_STATUS.json",
+  "original_018_run_id": "prepub-20261119-074644-bf448",
+  "original_018_status_sha256": "03fc6ac786664104162d8d9f838fbba790f1a8b74cf18beda176df8ee1c1b788",
+  "prior_015_017_018_results_preserved": true,
+  "ready_for_q1_submission": false,
+  "recovery_run_id": "stage016-repair-20261119-020545-0a7c6d",
+  "research_gate": "NO_GO_FOR_CAUSAL_SUPERIORITY_CLAIM",
+  "stage_016_identity_violations": 0,
+  "stage_016_policy_episodes": 96,
+  "stage_016_recovered": true
+}

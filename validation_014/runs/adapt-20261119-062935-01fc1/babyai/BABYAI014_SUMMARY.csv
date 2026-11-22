@@ -1,0 +1,17 @@
+environment,mean_steps,mean_toggle_failures,mean_waits,n,policy,regime,success_rate
+BabyAI-Unlock-v0,79.25,0.0,0.0,4,rgb_recovery,normal,1.0
+BabyAI-Unlock-v0,79.25,0.0,0.0,4,module_local_rgb,normal,1.0
+BabyAI-Unlock-v0,79.25,0.0,0.0,4,capacity_matched_diffuse_rgb,normal,1.0
+BabyAI-Unlock-v0,79.25,0.0,0.0,4,module_frozen_rgb,normal,1.0
+BabyAI-Unlock-v0,88.75,9.5,0.0,4,rgb_recovery,valid_delayed_door,1.0
+BabyAI-Unlock-v0,99.5,9.5,10.75,4,module_local_rgb,valid_delayed_door,1.0
+BabyAI-Unlock-v0,98.75,9.5,10.0,4,capacity_matched_diffuse_rgb,valid_delayed_door,1.0
+BabyAI-Unlock-v0,88.75,9.5,0.0,4,module_frozen_rgb,valid_delayed_door,1.0
+BabyAI-UnlockPickup-v0,18.25,0.0,0.0,4,rgb_recovery,normal,1.0
+BabyAI-UnlockPickup-v0,18.25,0.0,0.0,4,module_local_rgb,normal,1.0
+BabyAI-UnlockPickup-v0,18.25,0.0,0.0,4,capacity_matched_diffuse_rgb,normal,1.0
+BabyAI-UnlockPickup-v0,18.25,0.0,0.0,4,module_frozen_rgb,normal,1.0
+BabyAI-UnlockPickup-v0,20.25,2.0,0.0,4,rgb_recovery,valid_delayed_door,1.0
+BabyAI-UnlockPickup-v0,22.25,2.0,2.0,4,module_local_rgb,valid_delayed_door,1.0
+BabyAI-UnlockPickup-v0,21.25,2.0,1.0,4,capacity_matched_diffuse_rgb,valid_delayed_door,1.0
+BabyAI-UnlockPickup-v0,20.25,2.0,0.0,4,module_frozen_rgb,valid_delayed_door,1.0

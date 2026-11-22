@@ -1,0 +1,16 @@
+[
+  {
+    "variant": "full",
+    "n": 16,
+    "valid": 16,
+    "correct": 5,
+    "accuracy_all_queries": 0.3125
+  },
+  {
+    "variant": "crop",
+    "n": 16,
+    "valid": 16,
+    "correct": 7,
+    "accuracy_all_queries": 0.4375
+  }
+]

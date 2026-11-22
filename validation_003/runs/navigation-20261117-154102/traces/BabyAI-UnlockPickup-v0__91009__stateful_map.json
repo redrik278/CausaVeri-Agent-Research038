@@ -1,0 +1,1532 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 91009,
+    "policy": "stateful_map",
+    "success": 0,
+    "steps": 72,
+    "blocked_forward": 0,
+    "repeat_observation": 0,
+    "vlm_calls": 0,
+    "time_seconds": 0.063,
+    "unique_visited_positions": 1,
+    "cause_model_used": 0,
+    "map_source": "standard_partial_symbolic_observation",
+    "privileged_oracle_used_for_action_selection": false,
+    "full_six_agent_controller_transferred": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 3,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 4,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 5,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 6,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 7,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 8,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 9,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 10,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 12,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 13,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 14,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 15,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 16,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 17,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 18,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 19,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 20,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 21,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 22,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 23,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 24,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 25,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 26,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 27,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 28,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 29,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 30,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 31,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 32,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 33,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 34,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 35,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 36,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 37,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 38,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 39,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 40,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 41,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 42,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 43,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 44,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 45,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 46,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 47,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 48,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 49,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 50,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 51,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 52,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 53,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 54,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 55,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 56,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 57,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 58,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 59,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 60,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 61,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 62,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 63,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 64,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 65,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 66,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 67,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 68,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 69,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 70,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 71,
+      "action": 1,
+      "reason": "no_reachable_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        2
+      ],
+      "oracle_pos_after": [
+        4,
+        2
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    }
+  ]
+}

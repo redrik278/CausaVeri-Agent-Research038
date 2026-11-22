@@ -1,0 +1,36 @@
+{
+  "stages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "engine": "minigrid",
+  "mode": "all",
+  "train_test_separate_seed_prefixes": true,
+  "repeats": 5,
+  "seeds": 12,
+  "train_episodes_per_repeat": 35,
+  "budget": 110,
+  "babyai_seeds_per_repeat": 3,
+  "bootstrap": 700,
+  "qwen_episodes_per_environment_variant": 2,
+  "qwen_step_cap": 25,
+  "qwen_visual_variants": [
+    "original",
+    "lighting_shift",
+    "palette_shift"
+  ],
+  "neural_mode": "reuse",
+  "neural_seeds": 3,
+  "adaptive_parameter_count": 20,
+  "generic_parameter_count": 8,
+  "equal_capacity_comparison": false,
+  "no_privileged_hidden_mechanism_to_policy": true,
+  "public_map_and_start_pose": true,
+  "rgb_action_policy_is_separate_from_mechanism_world_model": true,
+  "predeclared_gate": "Online adaptation must beat generic and frozen on heldout; Qwen only success; capacity-and-observation matched neural; external vision; independently replicated causal identification.",
+  "not_claiming_automatic_scientific_success": true
+}

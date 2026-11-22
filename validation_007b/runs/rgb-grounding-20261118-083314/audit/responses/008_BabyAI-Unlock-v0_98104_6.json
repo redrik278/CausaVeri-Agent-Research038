@@ -1,0 +1,17 @@
+{
+  "reference": "door",
+  "model_responses": [
+    {
+      "variant": "full",
+      "raw_response": "{\"front_type\":\"door\"}",
+      "transport_error": null,
+      "parse_error": null
+    },
+    {
+      "variant": "crop",
+      "raw_response": "{\"front_type\":\"empty\"}",
+      "transport_error": null,
+      "parse_error": null
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "completed": true,
+  "conditions": {
+    "actual_minigrid_engine": true,
+    "babyai_continuity_completed": false,
+    "direct_babyai_transfer_of_015_model": false,
+    "independent_external_visual_generalization": false,
+    "independent_repeats_ge_5": true,
+    "independently_verified_causal_identification": false,
+    "matched_local_diffuse": true,
+    "primary_success_and_steps_gain_ci_exclude_zero": false,
+    "published_strong_baselines_reproduced": false,
+    "qwen_rgb_autonomous_policy_validated": false
+  },
+  "elapsed_seconds": 46.016,
+  "engine": "minigrid",
+  "manuscript_written": false,
+  "policy_episodes": 3840,
+  "primary": {
+    "different_first_actions": 0,
+    "local_minus_diffuse_steps": -0.811111,
+    "local_minus_diffuse_success": 0.0,
+    "local_minus_frozen_success": 0.488889,
+    "n_matched_blocks": 360,
+    "steps_ci95_exploratory": [
+      -1.030556,
+      -0.608333
+    ],
+    "success_ci95_exploratory": [
+      0.0,
+      0.0
+    ]
+  },
+  "prior_evidence_review_scope": "Uploaded summary snapshots only, not reanalysis of previous raw traces.",
+  "prior_evidence_verified": 5,
+  "ready_for_q1_submission": false,
+  "research_gate": "NO_GO_FOR_CAUSAL_SUPERIORITY_CLAIM",
+  "run_id": "prepub-20261119-074644-bf448",
+  "study_cautions": [
+    "Fixed map and privileged localization for 015",
+    "014-domain adapter re-trained for 016, not direct learned-weight transfer",
+    "Published-paper baseline reproduction incomplete",
+    "Exploratory confidence intervals with finite independent training repeats",
+    "Unidentified structural causal model"
+  ],
+  "unique_settings": 480,
+  "unresolved_claim": "Intervention-conditioned mechanism modeling has not shown robust causal superiority over sufficiently matched noncausal comparators across real BabyAI shifts.",
+  "versions": {
+    "gymnasium": "1.4.0",
+    "minigrid": "2.5.0",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1"
+  }
+}

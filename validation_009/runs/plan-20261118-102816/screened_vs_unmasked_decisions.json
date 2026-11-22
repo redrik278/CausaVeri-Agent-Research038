@@ -1,0 +1,162 @@
+[
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "seed": 97000,
+    "common_decisions": 6,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "seed": 97001,
+    "common_decisions": 9,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "seed": 97002,
+    "common_decisions": 2,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "seed": 97003,
+    "common_decisions": 11,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 97000,
+    "common_decisions": 140,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 97001,
+    "common_decisions": 26,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 97002,
+    "common_decisions": 21,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 97003,
+    "common_decisions": 44,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 97000,
+    "common_decisions": 18,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 97001,
+    "common_decisions": 19,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 97002,
+    "common_decisions": 17,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 97003,
+    "common_decisions": 27,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "seed": 97000,
+    "common_decisions": 140,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "seed": 97001,
+    "common_decisions": 140,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "seed": 97002,
+    "common_decisions": 140,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "seed": 97003,
+    "common_decisions": 140,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "seed": 97000,
+    "common_decisions": 22,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "seed": 97001,
+    "common_decisions": 23,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "seed": 97002,
+    "common_decisions": 21,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "seed": 97003,
+    "common_decisions": 29,
+    "action_disagreements": 0,
+    "different_trajectory_lengths": false
+  }
+]

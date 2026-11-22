@@ -1,0 +1,92 @@
+{
+  "bundle": "015-018",
+  "title": "Pre-manuscript research bundle: stages 015/016/017/018",
+  "installer_sha256": "cddb9fb53276c61d33b7bf91a1a7a8c5f789410a7b3b0acd039bbd0337eab6c4",
+  "files": [
+    {
+      "path": "payload/validation_015/docs/PREREGISTERED_PROTOCOL.md",
+      "sha256": "3c9c9b671e553849d8d2699d59f5c85218b5efd5517360a64dace6311f178121",
+      "bytes": 3173
+    },
+    {
+      "path": "payload/validation_015/src/causaveri_prepub/__init__.py",
+      "sha256": "ca6e4a1826b19a71ce172935ba381eac1bb7192e487533cbd1b14c46e9b95d65",
+      "bytes": 113
+    },
+    {
+      "path": "payload/validation_015/src/causaveri_prepub/lab.py",
+      "sha256": "6b118964ff8115818b8ace3c6fd42da8f1e35eb9331b69eca1cfe648c212402d",
+      "bytes": 7732
+    },
+    {
+      "path": "payload/validation_015/src/causaveri_prepub/models.py",
+      "sha256": "bee54bdddb3d3e3565be586c7a8a0e62628877d607f0134d07f0cfeb62f2f520",
+      "bytes": 4603
+    },
+    {
+      "path": "payload/validation_015/src/causaveri_prepub/runner.py",
+      "sha256": "3e39f42a5b3d4782d6e840c8622370ba41fad04230c161edbae6bacd9e993401",
+      "bytes": 28765
+    },
+    {
+      "path": "payload/validation_015/tests/test_prepub.py",
+      "sha256": "34272b53e15a25d628c8782af53feb91625dccf213382110b348ef34e9adf381",
+      "bytes": 6573
+    },
+    {
+      "path": "payload/validation_016/docs/TRANSFER_PROTOCOL.md",
+      "sha256": "1ddcf5919dacaf99a1859a0f80db0b1228d2fb51a8683060310e0e93814086ed",
+      "bytes": 927
+    },
+    {
+      "path": "payload/validation_017/docs/BASELINES_AND_REPLICATION.md",
+      "sha256": "783c7b962446f69656840f864b4b64de7e18c270f549fc2bba35992e5cde638e",
+      "bytes": 1295
+    },
+    {
+      "path": "payload/validation_018/docs/SCIENCE_GATE.md",
+      "sha256": "d06e470ee4e4d66f61d7ba66e5ff6d7c359cb83362af3169900d116ac4f89947",
+      "bytes": 1356
+    },
+    {
+      "path": "payload/validation_018/evidence/BENCHMARK011B_STATUS.json",
+      "sha256": "d23c8d43f093dd4ec141e01b41e85d43700e13a931ee5791ac6ef0d7b92e02b0",
+      "bytes": 9538
+    },
+    {
+      "path": "payload/validation_018/evidence/DECISION013B_STATUS.json",
+      "sha256": "679925f085acfb066c078b636a277068e18b59a30bb9c16197a470c68e5fa8ff",
+      "bytes": 1025
+    },
+    {
+      "path": "payload/validation_018/evidence/DECISION013_STATUS.json",
+      "sha256": "0b2a2d366e059d3304784d9a1cfde0f87f9b12e7795cd062fe4b3f553e699acf",
+      "bytes": 1616
+    },
+    {
+      "path": "payload/validation_018/evidence/PATCH012_STATUS.json",
+      "sha256": "ea83d34afb0ca3df200977b3180db664883c80e06f32a7cc1b8287b0eaf98c44",
+      "bytes": 7555
+    },
+    {
+      "path": "payload/validation_018/evidence/PATCH014_STATUS.json",
+      "sha256": "90463939f9fae64e991561c9115b397a1d3ae8ebd1847db1eebd636103340597",
+      "bytes": 1830
+    },
+    {
+      "path": "payload/validation_018/evidence/PRIOR_EVIDENCE_INDEX.json",
+      "sha256": "1e5521eedfa0d65b7f04ff8cf03105160d0e41f830bdb6f15ba3fa19c2222c5e",
+      "bytes": 1228
+    }
+  ],
+  "patches": [
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "all_code_and_results_on": "G:\\CausaVeri-Agent",
+  "zip_download_location": "F:\\Downloads",
+  "no_cloud_downloads": true,
+  "scientific_claim_gate": "never auto-claim causal superiority or Q1 submission readiness"
+}

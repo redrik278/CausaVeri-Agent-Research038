@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "n_matched_interventions": 150,
+  "mean_wait_minus_no_wait": 0,
+  "repeat_cluster_ci95": [
+    0.0,
+    0.0
+  ],
+  "controlled_schedule_effect_in_simulator": true,
+  "identified_full_structural_causal_model": false,
+  "randomized_holdout_split": "newly declared fixed seed space; both schedules run per matched seed",
+  "interpretation": "Paired potential outcomes in controlled simulator, not latent causal discovery."
+}

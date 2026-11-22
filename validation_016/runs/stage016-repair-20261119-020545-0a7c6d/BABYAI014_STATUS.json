@@ -1,0 +1,13 @@
+{
+  "actual_babyai_algorithm_transfer_completed": true,
+  "identity_violations": 0,
+  "n_policy_difference_blocks": 11,
+  "n_training_records": 39,
+  "patch": "014",
+  "policy_episodes": 96,
+  "ready_for_q1_submission": false,
+  "same_synthetic_weights_used_in_babyai": false,
+  "trained_on_independent_babyai_public_rgb_feedback": true,
+  "unique_task_regime_seed_settings": 24,
+  "warning": "Method transferred with BabyAI-specific training, not synthetic weights. Equal-capacity intervention locality tested; neither causal SCM discovery nor VLM image autonomy is established."
+}

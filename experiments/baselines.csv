@@ -1,0 +1,9 @@
+seed,mode,success,steps,runtime_seconds,VLM_calls,perception_mode,total_reward
+301,direct,1,15,4.785,4,real_local_VLM,0.86
+302,direct,1,15,6.442,4,real_local_VLM,0.86
+303,direct,1,19,7.646,5,real_local_VLM,0.82
+304,direct,1,15,6.87,4,real_local_VLM,0.86
+301,full,1,15,7.281,4,real_local_VLM,0.86
+302,full,1,15,7.443,4,real_local_VLM,0.86
+303,full,1,19,9.774,5,real_local_VLM,0.82
+304,full,1,15,7.679,4,real_local_VLM,0.86

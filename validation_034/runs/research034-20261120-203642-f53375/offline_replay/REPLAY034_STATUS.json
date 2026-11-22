@@ -1,0 +1,27 @@
+{
+  "completed": true,
+  "n_predictions": 4464,
+  "n_shared_contexts": 1488,
+  "metrics": {
+    "guarded": {
+      "n": 1488,
+      "brier": 0.199279,
+      "logloss": 0.588314
+    },
+    "generic20": {
+      "n": 1488,
+      "brier": 0.201802,
+      "logloss": 0.594199
+    },
+    "generic8": {
+      "n": 1488,
+      "brier": 0.208361,
+      "logloss": 0.62475
+    }
+  },
+  "causal_effect_proven": false,
+  "novel_heldout_data": false,
+  "existing_data_were_used_in_prior_phase2_analysis": true,
+  "missing_elapsed_gap_in_source": true,
+  "scientific_role": "Post-hoc diagnostic; not a new independent held-out planning result."
+}

@@ -1,0 +1,140 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 98000,
+    "policy": "trained_rgb_tile_planner",
+    "success": 1,
+    "steps": 12,
+    "truncated": 0,
+    "terminated": 1,
+    "deadlock": 0,
+    "blocked_forward": 0,
+    "vlm_calls": 0,
+    "runtime_seconds": 0.032,
+    "observation_used_for_decision": "rendered RGB + mission + own action history",
+    "symbolic_input_at_test": false,
+    "training_uses_public_symbolic_labels": true
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 0,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 1,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.98125
+    }
+  ]
+}

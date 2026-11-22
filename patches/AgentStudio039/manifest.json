@@ -1,0 +1,63 @@
+{
+  "application": "CausaVeri Agent Studio",
+  "version": "039",
+  "type": "additive-local-application",
+  "predefined_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "no_new_experiments": true,
+  "no_manuscript": true,
+  "installer_sha256": "65beba33d68cad43901a141cccc02538f0dec7ab342d655139cd40f9d3c463f6",
+  "stop_sha256": "9834fb872de933db41fee94731456ab37e877c7ec01b64e57e7a4b8be9d55906",
+  "frozen_research038_zip_sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+  "files": [
+    {
+      "path": "payload/README.md",
+      "bytes": 4918,
+      "sha256": "0247a619f96c842a30f74780d391c0d33b640ce253156f25f21021607fef1178"
+    },
+    {
+      "path": "payload/agentstudio/__init__.py",
+      "bytes": 105,
+      "sha256": "39fc29194a448ff04ee82aaebc3c24ecf326fc8b9acb54816a008586d8589207"
+    },
+    {
+      "path": "payload/agentstudio/core.py",
+      "bytes": 9593,
+      "sha256": "9bb9eaf053f2570c54e888802c5aa45a3e5f74b35f668db7fa094c6ab5eae9fc"
+    },
+    {
+      "path": "payload/agentstudio/server.py",
+      "bytes": 11839,
+      "sha256": "c79199b1433753139af85a40f2e875b64594a17a96592564eb887f09d8669ea3"
+    },
+    {
+      "path": "payload/evidence/Research038-Final-Results.zip",
+      "bytes": 172249,
+      "sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861"
+    },
+    {
+      "path": "payload/server.py",
+      "bytes": 67,
+      "sha256": "72648b3e8d2b407a690b6e4472d25ae087090e5929a18fb805b98685a354334a"
+    },
+    {
+      "path": "payload/static/app.css",
+      "bytes": 18487,
+      "sha256": "129393a117466208b8d68e5f66710eb390d4334d7907debec845a721ecaacd5b"
+    },
+    {
+      "path": "payload/static/app.js",
+      "bytes": 13390,
+      "sha256": "3aabb188c14cba13d90d9f74ff9e6c7b2e01c575461b7706eb88550cf67fa1c8"
+    },
+    {
+      "path": "payload/static/index.html",
+      "bytes": 15719,
+      "sha256": "d0c92fd2e6982d7a9781ee11d160be0c9b5ccb31d22b055940df76b6ccfaeef8"
+    },
+    {
+      "path": "payload/tests/test_agentstudio.py",
+      "bytes": 4857,
+      "sha256": "22d43489e9a88acd01786478931ab52d6d5b2acb42356ad3b2917ad34dd6f2f4"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "completed": true,
+  "native_policy_episodes": 1000,
+  "native_paired_settings": 200,
+  "babyai_policy_episodes": 75,
+  "new_procedural_rule_families": [
+    "cooldown_hazard",
+    "cross_probe",
+    "pulse_hold",
+    "two_cause"
+  ],
+  "matched_42_scalar_models": true,
+  "equal_functional_capacity_or_compute": false,
+  "developer_created_mechanisms": true,
+  "independent_external_benchmark": false,
+  "native_verifier_violations": 0,
+  "stats": {
+    "n_primary_matched_settings": 200,
+    "n_repeat_clusters": 5,
+    "arms": [
+      "guarded",
+      "generic42",
+      "neural42",
+      "frozen42",
+      "heuristic"
+    ],
+    "comparisons": {
+      "generic42": {
+        "cost_delta": {
+          "mean": -1.115,
+          "repeat_cluster_ci95": [
+            -1.41,
+            -0.82
+          ]
+        },
+        "success_delta": {
+          "mean": 0.0,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "neural42": {
+        "cost_delta": {
+          "mean": -58.445,
+          "repeat_cluster_ci95": [
+            -69.555,
+            -46.835
+          ]
+        },
+        "success_delta": {
+          "mean": 0.155,
+          "repeat_cluster_ci95": [
+            0.11,
+            0.195
+          ]
+        }
+      },
+      "frozen42": {
+        "cost_delta": {
+          "mean": -223.88,
+          "repeat_cluster_ci95": [
+            -224.365,
+            -223.375
+          ]
+        },
+        "success_delta": {
+          "mean": 0.75,
+          "repeat_cluster_ci95": [
+            0.75,
+            0.75
+          ]
+        }
+      },
+      "heuristic": {
+        "cost_delta": {
+          "mean": -69.9,
+          "repeat_cluster_ci95": [
+            -70.575,
+            -69.09
+          ]
+        },
+        "success_delta": {
+          "mean": 0.25,
+          "repeat_cluster_ci95": [
+            0.25,
+            0.25
+          ]
+        }
+      }
+    }
+  },
+  "babyai_stats": {
+    "n_primary_matched_settings": 15,
+    "n_repeat_clusters": 5,
+    "arms": [
+      "guarded",
+      "generic42",
+      "neural42",
+      "frozen42",
+      "heuristic"
+    ],
+    "comparisons": {
+      "generic42": {
+        "cost_delta": {
+          "mean": -20.0,
+          "repeat_cluster_ci95": [
+            -57.6,
+            -1.0
+          ]
+        },
+        "success_delta": {
+          "mean": 0.06667,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.2
+          ]
+        }
+      },
+      "neural42": {
+        "cost_delta": {
+          "mean": -85.73333,
+          "repeat_cluster_ci95": [
+            -102.26667,
+            -54.4
+          ]
+        },
+        "success_delta": {
+          "mean": 0.26667,
+          "repeat_cluster_ci95": [
+            0.13333,
+            0.33333
+          ]
+        }
+      },
+      "frozen42": {
+        "cost_delta": {
+          "mean": -197.06667,
+          "repeat_cluster_ci95": [
+            -198.13333,
+            -195.33333
+          ]
+        },
+        "success_delta": {
+          "mean": 0.66667,
+          "repeat_cluster_ci95": [
+            0.66667,
+            0.66667
+          ]
+        }
+      },
+      "heuristic": {
+        "cost_delta": {
+          "mean": -95.46667,
+          "repeat_cluster_ci95": [
+            -97.93333,
+            -92.66667
+          ]
+        },
+        "success_delta": {
+          "mean": 0.33333,
+          "repeat_cluster_ci95": [
+            0.33333,
+            0.33333
+          ]
+        }
+      }
+    }
+  },
+  "policy_summary": {
+    "guarded": {
+      "episodes": 200,
+      "success_rate": 1,
+      "mean_actions": 27.535
+    },
+    "generic42": {
+      "episodes": 200,
+      "success_rate": 1,
+      "mean_actions": 28.65
+    },
+    "neural42": {
+      "episodes": 200,
+      "success_rate": 0.845,
+      "mean_actions": 51.88
+    },
+    "frozen42": {
+      "episodes": 200,
+      "success_rate": 0.25,
+      "mean_actions": 86.415
+    },
+    "heuristic": {
+      "episodes": 200,
+      "success_rate": 0.75,
+      "mean_actions": 42.435
+    }
+  }
+}

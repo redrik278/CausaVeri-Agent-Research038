@@ -1,0 +1,250 @@
+[
+  {
+    "action": "long",
+    "gate": 0,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": false,
+      "success": 1,
+      "total_cost": 4
+    },
+    "public_observation": {
+      "index": 0,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "blue"
+      },
+      "remaining_budget": 40,
+      "remaining_gates": 8,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "blue"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "short",
+    "gate": 1,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 6
+    },
+    "public_observation": {
+      "index": 1,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 36,
+      "remaining_gates": 7,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "red"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "safe",
+    "gate": 2,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 12
+    },
+    "public_observation": {
+      "index": 2,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 34,
+      "remaining_gates": 6,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "safe",
+    "gate": 3,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 18
+    },
+    "public_observation": {
+      "index": 3,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 28,
+      "remaining_gates": 5,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "safe",
+    "gate": 4,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 24
+    },
+    "public_observation": {
+      "index": 4,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "red"
+      },
+      "remaining_budget": 22,
+      "remaining_gates": 4,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "long",
+    "gate": 5,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": false,
+      "success": 1,
+      "total_cost": 28
+    },
+    "public_observation": {
+      "index": 5,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "gray"
+      },
+      "remaining_budget": 16,
+      "remaining_gates": 3,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "red"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "safe",
+    "gate": 6,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 34
+    },
+    "public_observation": {
+      "index": 6,
+      "load": "high",
+      "long": {
+        "material": "glass",
+        "paint": "red"
+      },
+      "remaining_budget": 12,
+      "remaining_gates": 2,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "long",
+    "gate": 7,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": true,
+      "success": 1,
+      "total_cost": 38
+    },
+    "public_observation": {
+      "index": 7,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "gray"
+      },
+      "remaining_budget": 6,
+      "remaining_gates": 1,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_prediction": null
+  }
+]

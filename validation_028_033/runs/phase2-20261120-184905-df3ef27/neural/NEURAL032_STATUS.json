@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "reused_historical_evidence": true,
+  "training_not_reexecuted": true,
+  "source": "G:\\CausaVeri-Agent\\validation_pathb\\runs\\pathb-20261120-160452-36296c6\\neural\\NEURAL025_STATUS.json",
+  "source_sha256": "1cdf98b60e8a40d54f9afdb667ac1dbb041ecf5be7fff8a3fe0e7a03d92bfda1",
+  "training_seeds_verified": 3,
+  "upstream_revision": "317da04a9a6fb26506bbd7f6c7c7e10fc0de86e0",
+  "mean_rewards": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "matched_neural": false,
+  "observation_access_equal": false,
+  "training_budget_equal": false,
+  "scientific_status": "UPSTREAM_PPO_REFERENCE_NOT_FAIR_PUBLISHED_BASELINE"
+}

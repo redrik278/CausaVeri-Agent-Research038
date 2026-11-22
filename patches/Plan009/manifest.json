@@ -1,0 +1,32 @@
+{
+  "patch": "009",
+  "format": "additive",
+  "files": [
+    {
+      "path": "payload/validation_009/docs/README.md",
+      "sha256": "39ccdd87e1f811ba69a64d1791cd364994dc837ce76825d54ab9fdeae0d04e8d"
+    },
+    {
+      "path": "payload/validation_009/scripts/check_env.py",
+      "sha256": "fb0deaf59fb50be34ce006aa7ebfafa6cdd794261846707db1d2cca05a313ad3"
+    },
+    {
+      "path": "payload/validation_009/src/causaveri_plan009/__init__.py",
+      "sha256": "eadacd1cb5a34c4d194f4468aedc66073319091627f19954bc20f91b31fa1134"
+    },
+    {
+      "path": "payload/validation_009/src/causaveri_plan009/planner.py",
+      "sha256": "28b7a83af388bc9793411e4294304f387f62a9c464562c04c937c1c279cbe081"
+    },
+    {
+      "path": "payload/validation_009/src/causaveri_plan009/runner.py",
+      "sha256": "25851f45d03b1867342d619e59fae318318590f1cf3d94effdba898bbe1dfcc9"
+    },
+    {
+      "path": "payload/validation_009/tests/test_plan009.py",
+      "sha256": "4c965262399a02356f9603f6648801a590169dca6cc1f78b8734724f7cf5eabe"
+    }
+  ],
+  "installer_sha256": "6433f62c223c48ccf769ae8a00cd021d3aac15ec22eed718191e1d4cd9a1704a",
+  "notes": "Requires existing validation_003/004/005/008 packages; does not modify earlier versions."
+}

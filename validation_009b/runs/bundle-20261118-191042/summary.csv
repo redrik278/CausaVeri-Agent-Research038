@@ -1,0 +1,11 @@
+environment,mean_blocked,mean_model_calls,mean_runtime_s,mean_steps,mean_verified_failures,n,policy,regime,success_rate,total_model_cache_hits,total_visual_front_cells,visual_front_accuracy
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,0.0,5.0,0.0,2,symbolic_inventory,normal,1.0,0,0,
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,0.0155,5.0,0.0,2,symbolic_recovery,normal,1.0,0,0,
+BabyAI-Unlock-v0,0.0,0.0,0.8440000000000001,217.5,0.0,2,symbolic_inventory,delayed_door,0.0,0,0,
+BabyAI-Unlock-v0,0.0,0.0,0.859,217.5,18.0,2,symbolic_recovery,delayed_door,0.0,0,0,
+BabyAI-Unlock-v0,0.0,0.0,0.524,148.0,0.0,2,symbolic_inventory,normal,1.0,0,0,
+BabyAI-Unlock-v0,0.0,0.0,0.4995,148.0,0.0,2,symbolic_recovery,normal,1.0,0,0,
+BabyAI-UnlockPickup-v0,0.0,0.0,0.0155,21.0,0.0,2,symbolic_inventory,delayed_door,1.0,0,0,
+BabyAI-UnlockPickup-v0,0.0,0.0,0.023,21.0,2.0,2,symbolic_recovery,delayed_door,1.0,0,0,
+BabyAI-UnlockPickup-v0,0.0,0.0,0.031,19.0,0.0,2,symbolic_inventory,normal,1.0,0,0,
+BabyAI-UnlockPickup-v0,0.0,0.0,0.024,19.0,0.0,2,symbolic_recovery,normal,1.0,0,0,

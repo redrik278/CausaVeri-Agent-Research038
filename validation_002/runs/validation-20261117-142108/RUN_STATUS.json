@@ -1,0 +1,44 @@
+{
+  "started_utc": "2026-11-17T08:22:28.698656+00:00",
+  "parameters": {
+    "project": "G:\\CausaVeri-Agent",
+    "run_id": "validation-20261117-142108",
+    "eval_seeds": 24,
+    "train_episodes": 60,
+    "calibration_episodes": 22,
+    "test_episodes": 30,
+    "live_vlm_seeds": 2,
+    "minigrid_seeds": 2,
+    "minigrid_steps": 35,
+    "no_external": false,
+    "no_live_vlm": false
+  },
+  "stages": {
+    "curated_prior_work": {
+      "status": "completed",
+      "seconds": 0.0,
+      "result_file_written": true
+    },
+    "disjoint_dynamics_calibration_shift": {
+      "status": "completed",
+      "seconds": 1.45,
+      "result_file_written": true
+    },
+    "synthetic_ablation_live_vlm": {
+      "status": "completed",
+      "seconds": 856.44,
+      "result_file_written": true
+    },
+    "external_babyai_diagnostic": {
+      "status": "completed",
+      "seconds": 157.08,
+      "result_file_written": true
+    },
+    "evidence_grounded_manuscript": {
+      "status": "completed",
+      "seconds": 0.0,
+      "result_file_written": true
+    }
+  },
+  "completed_utc": "2026-11-17T08:39:23.717343+00:00"
+}

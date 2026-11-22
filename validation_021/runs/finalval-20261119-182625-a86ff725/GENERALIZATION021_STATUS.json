@@ -1,0 +1,117 @@
+{
+  "completed": true,
+  "engine": "minigrid",
+  "identity_violations": 0,
+  "known_start_pose_and_public_map": true,
+  "metrics": {
+    "cost_delta_dyna": {
+      "mean": 1.68,
+      "repeat_ci95_exploratory": [
+        -0.46,
+        3.98333
+      ]
+    },
+    "cost_delta_frozen": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    },
+    "cost_delta_generic": {
+      "mean": 3.66667,
+      "repeat_ci95_exploratory": [
+        2.31667,
+        5.10667
+      ]
+    },
+    "cost_delta_heuristic": {
+      "mean": -11.25,
+      "repeat_ci95_exploratory": [
+        -19.29,
+        -6.11667
+      ]
+    },
+    "cost_delta_q": {
+      "mean": 3.77,
+      "repeat_ci95_exploratory": [
+        0.79333,
+        5.78
+      ]
+    },
+    "first_gate_differences": 90,
+    "prequential_brier_generic": 0.180191,
+    "prequential_brier_structured": 0.272232,
+    "prequential_common_observations": 1077,
+    "primary_n": 300,
+    "steps_delta_generic": {
+      "mean": 3.66667,
+      "repeat_ci95_exploratory": [
+        2.31667,
+        5.10667
+      ]
+    },
+    "success_delta_generic": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "native_minigrid": true,
+  "paired_settings": 420,
+  "per_family": [
+    {
+      "ci95_cost": [
+        3.06667,
+        7.16667
+      ],
+      "cost_delta_generic": 5.06667,
+      "family": "shift_attempt",
+      "n": 60,
+      "success_delta_generic": 0.0
+    },
+    {
+      "ci95_cost": [
+        2.5,
+        7.18333
+      ],
+      "cost_delta_generic": 4.86667,
+      "family": "shift_clock",
+      "n": 60,
+      "success_delta_generic": 0.0
+    },
+    {
+      "ci95_cost": [
+        1.18333,
+        7.03333
+      ],
+      "cost_delta_generic": 3.6,
+      "family": "ood_cooldown",
+      "n": 60,
+      "success_delta_generic": 0.0
+    },
+    {
+      "ci95_cost": [
+        0.76667,
+        1.86667
+      ],
+      "cost_delta_generic": 1.43333,
+      "family": "ood_stochastic",
+      "n": 60,
+      "success_delta_generic": 0.0
+    },
+    {
+      "ci95_cost": [
+        2.36667,
+        4.61667
+      ],
+      "cost_delta_generic": 3.36667,
+      "family": "ood_switch",
+      "n": 60,
+      "success_delta_generic": 0.0
+    }
+  ],
+  "policy_episodes": 2940
+}

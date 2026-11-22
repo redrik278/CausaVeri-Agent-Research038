@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "policy_calls_six_software_roles": true,
+  "all_six_roles_audited": true,
+  "babyai_native": true,
+  "external_multimodal_integration": false,
+  "direct_rgb_qwen_into_mechanism_planner": false,
+  "scientific_warning": "roles executed over symbolic public observations; vision evaluation separate"
+}

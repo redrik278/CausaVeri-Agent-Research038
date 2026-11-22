@@ -1,0 +1,28 @@
+{
+  "arms": [
+    "guarded",
+    "generic42",
+    "neural42",
+    "frozen42",
+    "heuristic"
+  ],
+  "babyai_prefix": 381000000,
+  "babyai_seeds_per_repeat": 3,
+  "budget": 110,
+  "developer_authored_rules": true,
+  "fully_matched_neural_compute": false,
+  "known_public_map_and_start_pose": true,
+  "matched_number_of_learned_scalars": 42,
+  "negative_findings_are_preserved": true,
+  "predeclared_seed_prefix": 380000000,
+  "repeats": 5,
+  "replication_only_not_external_independence": true,
+  "rule_families": [
+    "cooldown_hazard",
+    "cross_probe",
+    "pulse_hold",
+    "two_cause"
+  ],
+  "same_immutable_training_history": true,
+  "seeds_per_family": 10
+}

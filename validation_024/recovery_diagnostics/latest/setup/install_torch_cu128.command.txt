@@ -1,0 +1,1 @@
+﻿G:\CausaVeri-Agent\.venv\Scripts\python.exe -m pip install --disable-pip-version-check --no-input --prefer-binary --target G:\CausaVeri-Agent\validation_024\vendor_site --index-url https://download.pytorch.org/whl/cu128 torch

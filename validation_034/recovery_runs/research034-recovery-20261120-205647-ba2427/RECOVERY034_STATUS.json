@@ -1,0 +1,342 @@
+{
+  "recovery_run_id": "research034-recovery-20261120-205647-ba2427",
+  "source_run_id": "research034-20261120-203642-f53375",
+  "source_status_sha256": "b177b442eb00723f8aa347e2a7ff73662be80e322dbf4cce156baf6c09cd3571",
+  "source_run_folder": "G:\\CausaVeri-Agent\\validation_034\\runs\\research034-20261120-203642-f53375",
+  "source_training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+  "original_results_unchanged": true,
+  "reused_prior_stages": {
+    "offline_replay": true,
+    "neural_fairness": true
+  },
+  "execution_complete": true,
+  "stages": {
+    "native": {
+      "completed": true,
+      "native_engine": "minigrid",
+      "training_feedback_replayed_from_previous_phase": true,
+      "fresh_test_seed_prefix": 98200000,
+      "same_public_map_and_pose_for_all_policies": true,
+      "new_mechanism_families_tested": false,
+      "policies": [
+        "guarded",
+        "generic20",
+        "generic8",
+        "frozen",
+        "heuristic"
+      ],
+      "strict_model_class_capacity_equivalence": false,
+      "same_maintained_scalar_count_guarded_vs_generic20": true,
+      "native_world_physics_unmodified": true,
+      "source": "validation_021+validation_pathb",
+      "episodes": 1750,
+      "matched_settings": 350,
+      "babyai_episodes": 75,
+      "paint_control_preserved": true,
+      "mini": {
+        "n_primary_matched_settings": 250,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic20",
+          "generic8",
+          "frozen",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic20": {
+            "cost_delta": {
+              "mean": -0.012,
+              "repeat_cluster_ci95": [
+                -0.104,
+                0.108
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "generic8": {
+            "cost_delta": {
+              "mean": -0.004,
+              "repeat_cluster_ci95": [
+                -0.428,
+                0.34
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "frozen": {
+            "cost_delta": {
+              "mean": -32.768,
+              "repeat_cluster_ci95": [
+                -51.288,
+                -18.08
+              ]
+            },
+            "success_delta": {
+              "mean": 0.108,
+              "repeat_cluster_ci95": [
+                0.06,
+                0.168
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": -13.876,
+              "repeat_cluster_ci95": [
+                -23.908,
+                -3.68
+              ]
+            },
+            "success_delta": {
+              "mean": 0.04,
+              "repeat_cluster_ci95": [
+                0.008,
+                0.072
+              ]
+            }
+          }
+        }
+      },
+      "babyai": {
+        "n_primary_matched_settings": 15,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic20",
+          "generic8",
+          "frozen",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic20": {
+            "cost_delta": {
+              "mean": 0.4,
+              "repeat_cluster_ci95": [
+                0.13333,
+                0.66667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "generic8": {
+            "cost_delta": {
+              "mean": 1.0,
+              "repeat_cluster_ci95": [
+                0.06667,
+                2.53333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "frozen": {
+            "cost_delta": {
+              "mean": -60.53333,
+              "repeat_cluster_ci95": [
+                -100.93333,
+                -20.13333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.2,
+              "repeat_cluster_ci95": [
+                0.06667,
+                0.33333
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": -43.66667,
+              "repeat_cluster_ci95": [
+                -88.46667,
+                0.26667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.13333,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.26667
+              ]
+            }
+          }
+        }
+      }
+    },
+    "interventions": {
+      "completed": true,
+      "n_matched_interventions": 150,
+      "mean_wait_minus_no_wait": 0,
+      "repeat_cluster_ci95": [
+        0.0,
+        0.0
+      ],
+      "controlled_schedule_effect_in_simulator": true,
+      "identified_full_structural_causal_model": false,
+      "randomized_holdout_split": "newly declared fixed seed space; both schedules run per matched seed",
+      "interpretation": "Paired potential outcomes in controlled simulator, not latent causal discovery."
+    },
+    "rgb_integration": {
+      "completed": true,
+      "qwen_requested": true,
+      "qwen_evaluated": true,
+      "native_rgb_feedback_in_causal_model": true,
+      "n_episodes": 140,
+      "arms": {
+        "rgb_guarded": {
+          "episodes": 40,
+          "success_rate": 1,
+          "mean_steps": 15.2,
+          "missing_rgb_outcomes": 0,
+          "incorrect_rgb_outcomes": 0,
+          "qwen_calls": 0,
+          "qwen_accepted": 0,
+          "qwen_changed_decisions": 0
+        },
+        "rgb_generic20": {
+          "episodes": 40,
+          "success_rate": 1,
+          "mean_steps": 15.05,
+          "missing_rgb_outcomes": 0,
+          "incorrect_rgb_outcomes": 0,
+          "qwen_calls": 0,
+          "qwen_accepted": 0,
+          "qwen_changed_decisions": 0
+        },
+        "rgb_frozen": {
+          "episodes": 40,
+          "success_rate": 0.7,
+          "mean_steps": 40.75,
+          "missing_rgb_outcomes": 0,
+          "incorrect_rgb_outcomes": 0,
+          "qwen_calls": 0,
+          "qwen_accepted": 0,
+          "qwen_changed_decisions": 0
+        },
+        "rgb_qwen_guarded": {
+          "episodes": 20,
+          "success_rate": 1,
+          "mean_steps": 16.6,
+          "missing_rgb_outcomes": 0,
+          "incorrect_rgb_outcomes": 0,
+          "qwen_calls": 52,
+          "qwen_accepted": 0,
+          "qwen_changed_decisions": 0
+        }
+      },
+      "qwen_client_available": true,
+      "qwen_blocker": null,
+      "decoder_training_uses_symbolic_labels": true,
+      "decoder_test_receives_only_rgb": true,
+      "known_public_map_and_start_pose": true,
+      "localization_derived_from_rgb": false,
+      "external_visual_generalization": false,
+      "raw_qwen_episodes": 2,
+      "raw_qwen_successes": 0,
+      "raw_qwen_action_calls": 50,
+      "qwen_only_autonomy_demonstrated": false,
+      "scientific_claim": "RGB->gate-outcome->adaptive model->route choice, known map; template trained with simulator labels"
+    }
+  },
+  "errors": {},
+  "protocol": {
+    "name": "CausaVeri independent technical campaign 034",
+    "manuscript_writing": false,
+    "run_id": "research034-20261120-203642-f53375",
+    "new_evaluation_seed_prefixes": [
+      98200000,
+      98500000,
+      98700000,
+      98980000,
+      99200000
+    ],
+    "training_source": "immutable Phase2 TRAINING028.csv from prior run",
+    "heldout_mechanisms_previously_exposed_in_project": true,
+    "repeats": 5,
+    "seeds": 10,
+    "budget": 110,
+    "babyai_seeds": 3,
+    "rgb_seeds": 2,
+    "vision_train": 9,
+    "qwen_requested": true,
+    "raw_qwen_step_limit": 25,
+    "external_dataset_path": "",
+    "mode": "all",
+    "causal_model_capacity": "guarded and noncausal each store 20 floating scalars, but different hypothesis classes",
+    "no_tuning_after_evaluation": true,
+    "neural_published_match_not_supplied": true,
+    "external_generalization_requires_independently sourced annotated imagery": true,
+    "publishable_scientific_advantage_not_guaranteed": true,
+    "bootstrap": 900,
+    "intervention_seeds": 10,
+    "qwen_calls": 3,
+    "vlm_timeout": 180,
+    "auto_start_qwen": true
+  },
+  "scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "notes": [
+    "This run resumes only three previously BLOCKED tracks.",
+    "Original replay/PPO evidence and files are not modified or repeated.",
+    "Qwen can fail independently; scientific and execution status are distinct.",
+    "Unseen mechanism families, fair published neural baseline, SCM identification and external images are not supplied."
+  ],
+  "import_preflight": {
+    "completed": true,
+    "modules": [
+      "causaveri034.native",
+      "causaveri034.intervention",
+      "causaveri034.rgb_integration",
+      "causaveri034.main",
+      "causaveri_finalval.agents",
+      "causaveri_pathb.mechanism",
+      "causaveri_decision020.beliefs",
+      "causaveri_nav.navigation",
+      "causaveri_nav005.inventory",
+      "causaveri_nav006.integration",
+      "causaveri_nav007.vision",
+      "causaveri_nav007b.runner",
+      "causaveri_upgrade024.vision",
+      "causaveri_pathb.server",
+      "gymnasium",
+      "minigrid"
+    ]
+  },
+  "scientific_flags": {
+    "new_native_evaluation": true,
+    "guarded_better_than_generic20": false,
+    "online_better_than_frozen": true,
+    "integrated_rgb_actions": true,
+    "qwen_only_success": false,
+    "external_visual_data_evaluated": false,
+    "fair_published_neural": false,
+    "causal_identification": false,
+    "unseen_mechanism_families": false,
+    "all_goals": false,
+    "note": "Only independent evidence can set these flags. Native matched seeds are not new mechanism families."
+  }
+}

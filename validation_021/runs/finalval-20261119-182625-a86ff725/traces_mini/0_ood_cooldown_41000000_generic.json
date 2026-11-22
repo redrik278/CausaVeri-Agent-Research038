@@ -1,0 +1,306 @@
+{
+  "decisions": [
+    {
+      "action": "move",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "short",
+      "pos": [
+        1,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 16.254,
+        "short": 15.535
+      },
+      "t": 0
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 14.535
+      },
+      "t": 1
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 1
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 13.239
+      },
+      "t": 2
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 2
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 12.347
+      },
+      "t": 3
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 3
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 11.954
+      },
+      "t": 4
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 4
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 12.179
+      },
+      "t": 5
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 5
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 14.727
+      },
+      "t": 6
+    },
+    {
+      "action": "move",
+      "attempts": {
+        "detour": 0,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 15.254,
+        "short": 18.417
+      },
+      "t": 7
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 11.254,
+        "short": 19.212
+      },
+      "t": 11
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 1,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 9.168,
+        "short": 19.212
+      },
+      "t": 12
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 2,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 8.248,
+        "short": 19.212
+      },
+      "t": 13
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 3,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 7.937,
+        "short": 19.212
+      },
+      "t": 14
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 4,
+        "short": 6
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 8.057,
+        "short": 19.212
+      },
+      "t": 15
+    }
+  ],
+  "feedback": [
+    {
+      "attempt_before": 0,
+      "elapsed": 0,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 1,
+      "elapsed": 1,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 2,
+      "elapsed": 2,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 3,
+      "elapsed": 3,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 4,
+      "elapsed": 4,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 5,
+      "elapsed": 5,
+      "gate": "short",
+      "opened": 0
+    },
+    {
+      "attempt_before": 0,
+      "elapsed": 0,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 1,
+      "elapsed": 1,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 2,
+      "elapsed": 2,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 3,
+      "elapsed": 3,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 4,
+      "elapsed": 4,
+      "gate": "detour",
+      "opened": 1
+    }
+  ]
+}

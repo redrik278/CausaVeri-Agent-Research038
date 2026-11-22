@@ -1,0 +1,50 @@
+{
+  "additive_only": true,
+  "description": "Capacity-matched adaptation pilot and actual BabyAI RGB algorithm integration",
+  "files": [
+    {
+      "path": "payload/validation_014/docs/README.md",
+      "sha256": "7d66aa8757b01bddaf5651dc8d402d7f345f8fd38c7bb831df810de0e0412f52",
+      "size_bytes": 3348
+    },
+    {
+      "path": "payload/validation_014/src/causaveri_adapt014/__init__.py",
+      "sha256": "13328bd5ccce8bb739f3b0eeb4c7850af66c6d41701da6100e063febe77a52ee",
+      "size_bytes": 251
+    },
+    {
+      "path": "payload/validation_014/src/causaveri_adapt014/adapter.py",
+      "sha256": "81cc842a71eef7b63b6d67d7c0416b9f07164e8146288151a272029b36422a5e",
+      "size_bytes": 4028
+    },
+    {
+      "path": "payload/validation_014/src/causaveri_adapt014/babyai_transfer.py",
+      "sha256": "2592ec51a2955fa9cd56fae4266ce606f3b662454e43cb399e9bc24ba963355f",
+      "size_bytes": 16193
+    },
+    {
+      "path": "payload/validation_014/src/causaveri_adapt014/experiment.py",
+      "sha256": "daed93ea17ae2c24f3ab6908640ccec7fc3fdfa0cfbfaaedba37c0e34a27f562",
+      "size_bytes": 15688
+    },
+    {
+      "path": "payload/validation_014/src/causaveri_adapt014/pipeline.py",
+      "sha256": "65280be4291943222cea9f7df537e09936258976502badc0b8bb147e387e4cbe",
+      "size_bytes": 6360
+    },
+    {
+      "path": "payload/validation_014/tests/test_adapt014.py",
+      "sha256": "1d8f5e49f2a8cbf3937c5102595f58b0606f91d777e878fa2c72e717729c9db4",
+      "size_bytes": 4747
+    },
+    {
+      "path": "payload/validation_014/tests/test_babyai_mock014.py",
+      "sha256": "2d5429382a521ceca66c5fe82664ec57e45a2b2ab854b15f2b56008762adf399",
+      "size_bytes": 3508
+    }
+  ],
+  "id": "causaveri-adapt014-20261119",
+  "installer_sha256": "134422b1af8a0cd7f1974542a3ae0d346f49fbbe68131d496a12b011eb931584",
+  "patch": "014",
+  "ready_for_q1_submission": false
+}

@@ -1,0 +1,319 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 98002,
+    "policy": "symbolic_inventory_map",
+    "success": 1,
+    "steps": 61,
+    "vlm_calls": 0,
+    "truncated": 0,
+    "runtime_seconds": 0.234
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier"
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier"
+    },
+    {
+      "step": 2,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 4,
+      "action": 1,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 6,
+      "action": 5,
+      "reason": "toggle_exploration_door"
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 9,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 13,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 15,
+      "action": 5,
+      "reason": "toggle_exploration_door"
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 19,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 21,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 23,
+      "action": 5,
+      "reason": "toggle_exploration_door"
+    },
+    {
+      "step": 24,
+      "action": 1,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 25,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 26,
+      "action": 1,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 27,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 28,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 29,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 30,
+      "action": 0,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 31,
+      "action": 2,
+      "reason": "navigate_exploration_door"
+    },
+    {
+      "step": 32,
+      "action": 5,
+      "reason": "toggle_exploration_door"
+    },
+    {
+      "step": 33,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 34,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 35,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 36,
+      "action": 2,
+      "reason": "navigate_prerequisite_key"
+    },
+    {
+      "step": 37,
+      "action": 3,
+      "reason": "pickup_prerequisite_key"
+    },
+    {
+      "step": 38,
+      "action": 0,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 39,
+      "action": 0,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 40,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 42,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 43,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 44,
+      "action": 1,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 45,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 46,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 47,
+      "action": 0,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 48,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 49,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 50,
+      "action": 1,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 51,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 52,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 53,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 54,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 55,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 56,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 57,
+      "action": 1,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 58,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 59,
+      "action": 2,
+      "reason": "navigate_prerequisite_door"
+    },
+    {
+      "step": 60,
+      "action": 5,
+      "reason": "toggle_prerequisite_door"
+    }
+  ]
+}

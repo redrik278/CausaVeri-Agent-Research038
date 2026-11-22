@@ -1,0 +1,5 @@
+# Patch 011: fair, matched-seed local BabyAI benchmark
+
+One driver trains predictive dynamics (on controlled MiniGrid interventions) and a supervised RGB template decoder (on disjoint training episodes), then runs Patch009B, Patch010, and Patch011 stages with separate reports and traces. Five policies share 5 environment/regime combinations (3 normal tasks, 2 explicitly modified delayed-door tests) and **identical test seed sets and action budgets within each stage**. Both six-agent learned-dynamics arms use the same RGB perception and environment seeds. No model is entitled to privileged test labels.
+
+Default 8 benchmark seeds is a **pilot**, not a publication-scale benchmark; use `-BenchmarkSeeds 24` or more for later power analysis only after reviewing the pilot. The independent Qwen3-VL audit never controls the policies. The six roles do not imply six separately trained foundation models. Statistical intervals are seed-paired exploratory bootstraps with no multiple-comparison correction. Causal identification, originality, published baseline replication, and manuscript readiness are **not** claimed.

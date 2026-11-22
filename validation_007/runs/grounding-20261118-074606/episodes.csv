@@ -1,0 +1,10 @@
+blocked_forward,call_budget_exhausted,deadlock,environment,identified_structural_causal_model,learned_outcome_model,native_step_cap,observation_used_for_decision,policy,privileged_pose_input_to_decision,public_symbolic_map,real_local_vlm_in_policy,rescue_turns,reward,runtime_seconds,seed,steps,success,symbolic_input_to_decision,terminated,truncated,unchanged_views,vlm_action_vetoes,vlm_calls,vlm_evaluable,vlm_front_matches_symbolic,vlm_invalid,vlm_transport_errors,vlm_valid
+0,,0,BabyAI-GoToRedBallGrey-v0,False,False,64,,inventory_map,,True,False,,0.915625,0.0,97000,6,1,,1,0,0,0,0,0,0,,0,0
+0,,0,BabyAI-GoToRedBallGrey-v0,False,True,64,,hybrid_symbolic_plus_rgb_verifier,,True,True,,0.915625,0.172,97000,6,1,,1,0,0,0,1,1,1,,0,1
+12,True,,BabyAI-GoToRedBallGrey-v0,,,64,rendered_public_RGB + mission + own action history,rgb_only_vlm,False,,,4,0.0,5.594,97000,20,0,False,False,False,,,20,,,0,0,
+0,,0,BabyAI-Unlock-v0,False,False,576,,inventory_map,,True,False,,0.0,0.438,97000,100,0,,0,0,0,0,0,0,0,,0,0
+0,,0,BabyAI-Unlock-v0,False,True,576,,hybrid_symbolic_plus_rgb_verifier,,True,True,,0.0,2.593,97000,100,0,,0,0,0,2,7,7,5,,0,7
+12,True,,BabyAI-Unlock-v0,,,576,rendered_public_RGB + mission + own action history,rgb_only_vlm,False,,,3,0.0,5.813,97000,20,0,False,False,False,,,20,,,0,0,
+0,,0,BabyAI-UnlockPickup-v0,False,False,72,,inventory_map,,True,False,,0.8,0.016,97000,16,1,,1,0,0,0,0,0,0,,0,0
+0,,0,BabyAI-UnlockPickup-v0,False,True,72,,hybrid_symbolic_plus_rgb_verifier,,True,True,,0.675,0.859,97000,26,1,,1,0,0,5,7,7,2,,0,7
+7,True,,BabyAI-UnlockPickup-v0,,,72,rendered_public_RGB + mission + own action history,rgb_only_vlm,False,,,2,0.0,5.438,97000,20,0,False,False,False,,,20,,,0,0,

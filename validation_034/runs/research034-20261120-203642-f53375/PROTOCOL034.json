@@ -1,0 +1,29 @@
+{
+  "name": "CausaVeri independent technical campaign 034",
+  "manuscript_writing": false,
+  "run_id": "research034-20261120-203642-f53375",
+  "new_evaluation_seed_prefixes": [
+    98200000,
+    98500000,
+    98700000,
+    98980000,
+    99200000
+  ],
+  "training_source": "immutable Phase2 TRAINING028.csv from prior run",
+  "heldout_mechanisms_previously_exposed_in_project": true,
+  "repeats": 5,
+  "seeds": 10,
+  "budget": 110,
+  "babyai_seeds": 3,
+  "rgb_seeds": 2,
+  "vision_train": 9,
+  "qwen_requested": true,
+  "raw_qwen_step_limit": 25,
+  "external_dataset_path": "",
+  "mode": "all",
+  "causal_model_capacity": "guarded and noncausal each store 20 floating scalars, but different hypothesis classes",
+  "no_tuning_after_evaluation": true,
+  "neural_published_match_not_supplied": true,
+  "external_generalization_requires_independently sourced annotated imagery": true,
+  "publishable_scientific_advantage_not_guaranteed": true
+}

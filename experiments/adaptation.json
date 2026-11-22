@@ -1,0 +1,8 @@
+{
+  "old_mse_heldout_episodes": 0.011430884009009008,
+  "candidate_mse_heldout_episodes": 0.002006459584584584,
+  "new_intervention_episodes": 12,
+  "heldout_episode_seeds": "901..908",
+  "accepted": true,
+  "limitation": "One approved/rejected update is an adaptation mechanism smoke test, not proof of robust self-evolution."
+}

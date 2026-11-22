@@ -1,0 +1,21 @@
+{
+  "type": "CausaVeri-Reviewer-Windows-UTF8-Hotfix",
+  "version": "048",
+  "files": [
+    {
+      "filename": "Apply-CausaVeri-Reviewer-UTF8.ps1",
+      "sha256": "e0f2f924c9d58902302032cf62c47086cca9a00fdfb17826c894ad7d6cfad597",
+      "bytes": 5219
+    },
+    {
+      "filename": "FIX-REVIEWER-STARTUP.cmd",
+      "sha256": "f8db0f430b7d86afa51730d608b9acab4a533d077f6c0014b03ac716c433f96c",
+      "bytes": 971
+    },
+    {
+      "filename": "README_FIRST.txt",
+      "sha256": "057c21300fba07cdaf53c9cedc930bd9cdf8d007f7e1f9feb67a3dd2b057475b",
+      "bytes": 1528
+    }
+  ]
+}

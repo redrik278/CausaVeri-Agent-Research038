@@ -1,0 +1,98 @@
+[
+  {
+    "effects": {
+      "load": 0.143333,
+      "material": 0.296667,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 0,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  },
+  {
+    "effects": {
+      "load": 0.137778,
+      "material": 0.321111,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 1,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  },
+  {
+    "effects": {
+      "load": 0.146667,
+      "material": 0.323333,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 2,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  },
+  {
+    "effects": {
+      "load": 0.127778,
+      "material": 0.298889,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 3,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  },
+  {
+    "effects": {
+      "load": 0.142222,
+      "material": 0.323333,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 4,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  },
+  {
+    "effects": {
+      "load": 0.166667,
+      "material": 0.311111,
+      "paint": 0.0
+    },
+    "n_per_intervention": 900,
+    "repeat": 5,
+    "screen_learned_from_training_interventions": true,
+    "selected_parents": [
+      "route",
+      "material",
+      "load"
+    ],
+    "threshold": 0.025
+  }
+]

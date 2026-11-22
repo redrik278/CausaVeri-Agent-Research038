@@ -1,0 +1,975 @@
+{
+  "shift_attempt/adaptive": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.09029375855200489
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.1071073439731042
+    }
+  ],
+  "shift_attempt/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2058744317665555
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.2762760381479421
+    }
+  ],
+  "shift_attempt/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0914707280298316
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.11611694629085327
+    }
+  ],
+  "shift_attempt/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 9,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 10,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 11,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 12,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 13,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 14,
+      "gate": "short",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ],
+  "shift_clock/adaptive": [
+    {
+      "step": 2,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.13361370380907428
+    },
+    {
+      "step": 3,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.18846470640737023
+    },
+    {
+      "step": 4,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.21774696007533767
+    },
+    {
+      "step": 5,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.28564073351634733
+    },
+    {
+      "step": 6,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.4678033995987355
+    },
+    {
+      "step": 7,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.34388807292422086
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.22972688739948888
+    },
+    {
+      "step": 13,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 14,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.09029375855200489
+    }
+  ],
+  "shift_clock/generic": [
+    {
+      "step": 2,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.16398171750648116
+    },
+    {
+      "step": 3,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.24809452940976157
+    },
+    {
+      "step": 4,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.30771568963558127
+    },
+    {
+      "step": 5,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.3451040700497461
+    },
+    {
+      "step": 6,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.3385333254012832
+    },
+    {
+      "step": 7,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2839372931904243
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.20611738971423932
+    },
+    {
+      "step": 13,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 14,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.2058744317665555
+    }
+  ],
+  "shift_clock/frozen": [
+    {
+      "step": 2,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.13361370380907428
+    },
+    {
+      "step": 3,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.20514509644864556
+    },
+    {
+      "step": 4,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.27405907316547146
+    },
+    {
+      "step": 5,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.39296335061690796
+    },
+    {
+      "step": 6,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.5942802539339539
+    },
+    {
+      "step": 7,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.6698408285676092
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.734464064005215
+    },
+    {
+      "step": 9,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.7855656530149625
+    },
+    {
+      "step": 10,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.806959710548856
+    },
+    {
+      "step": 11,
+      "gate": "short",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.8250043883576009
+    }
+  ],
+  "shift_clock/heuristic": [
+    {
+      "step": 2,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 3,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 4,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 9,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 10,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ],
+  "ood_cooldown/adaptive": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.09029375855200489
+    },
+    {
+      "step": 7,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.1071073439731042
+    }
+  ],
+  "ood_cooldown/generic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2058744317665555
+    },
+    {
+      "step": 7,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.2762760381479421
+    }
+  ],
+  "ood_cooldown/frozen": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0914707280298316
+    },
+    {
+      "step": 7,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.11611694629085327
+    }
+  ],
+  "ood_cooldown/heuristic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 11,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 12,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 13,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 14,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 15,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 16,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 17,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 18,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 19,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 20,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 21,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 22,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 23,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 24,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 25,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 26,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 27,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 28,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 29,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 30,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 31,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 32,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 33,
+      "gate": "short",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    }
+  ],
+  "ood_stochastic/adaptive": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.09029375855200489
+    }
+  ],
+  "ood_stochastic/generic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.2058744317665555
+    }
+  ],
+  "ood_stochastic/frozen": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.0914707280298316
+    }
+  ],
+  "ood_stochastic/heuristic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ],
+  "ood_switch/adaptive": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.09029375855200489
+    }
+  ],
+  "ood_switch/generic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.2058744317665555
+    }
+  ],
+  "ood_switch/frozen": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.0914707280298316
+    }
+  ],
+  "ood_switch/heuristic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ],
+  "paint_original/adaptive": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.09029375855200489
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.1071073439731042
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.11646210894042958
+    }
+  ],
+  "paint_original/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2058744317665555
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2762760381479421
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.33187248279525916
+    }
+  ],
+  "paint_original/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0914707280298316
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.11611694629085327
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.14583192588246346
+    }
+  ],
+  "paint_original/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ],
+  "paint_flip/adaptive": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.09029375855200489
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.1071073439731042
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.11646210894042958
+    }
+  ],
+  "paint_flip/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.12078073312282046
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2058744317665555
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.2762760381479421
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.33187248279525916
+    }
+  ],
+  "paint_flip/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0678003976401701
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.0914707280298316
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": 0.11611694629085327
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 1,
+      "p": 0.14583192588246346
+    }
+  ],
+  "paint_flip/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "success": 0,
+      "p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "success": 1,
+      "p": null
+    }
+  ]
+}

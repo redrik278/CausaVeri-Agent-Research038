@@ -1,0 +1,22 @@
+{
+  "bootstrap": 700,
+  "budget": 40,
+  "claim_gate": "No journal-readiness, causal identification, or general BabyAI advantage implied by a pilot.",
+  "fairness": "Both variants train on identical intervention records; same 12 active parameters, same priors, actions, feedback events, learning rate and initial predictions. Only update locality differs.",
+  "n_seeds_per_family_per_repeat": 60,
+  "n_train_repeats": 6,
+  "negative_control": "paint_flip_only",
+  "not_identified_scm": true,
+  "patch": "014",
+  "primary": "module_local minus capacity_matched_diffuse completion under 3 mechanism-shift families",
+  "rate": 0.38,
+  "screen_interventions": 900,
+  "secondary": "paired cost, frozen update ablation, common-history online action and prediction changes",
+  "secondary_transfer": "Same update algorithm re-fit on independent BabyAI domain data, NOT cross-domain pretrained weights.",
+  "seed_ranges": {
+    "evaluation": 94000000,
+    "training": 14014000
+  },
+  "study": "capacity-matched adaptation-locality pilot",
+  "train_cases": 1500
+}

@@ -1,0 +1,13 @@
+seed,mode,mechanism,success,steps,VLM_calls,runtime_seconds,perception
+71000,direct,normal,1,15,4,22.406,VLM+deterministic_RGB_guard
+71000,masked_full,normal,1,15,4,14.234,VLM+deterministic_RGB_guard
+71000,unmasked_dynamics,normal,1,15,4,13.64,VLM+deterministic_RGB_guard
+71001,direct,normal,1,15,4,13.969,VLM+deterministic_RGB_guard
+71001,masked_full,normal,1,15,4,13.796,VLM+deterministic_RGB_guard
+71001,unmasked_dynamics,normal,1,15,4,18.047,VLM+deterministic_RGB_guard
+71000,direct,jam,1,15,4,9.391,VLM+deterministic_RGB_guard
+71000,masked_full,jam,1,15,4,7.609,VLM+deterministic_RGB_guard
+71000,unmasked_dynamics,jam,1,15,4,8.422,VLM+deterministic_RGB_guard
+71001,direct,jam,1,19,5,6.86,VLM+deterministic_RGB_guard
+71001,masked_full,jam,1,19,5,9.563,VLM+deterministic_RGB_guard
+71001,unmasked_dynamics,jam,1,19,5,10.266,VLM+deterministic_RGB_guard

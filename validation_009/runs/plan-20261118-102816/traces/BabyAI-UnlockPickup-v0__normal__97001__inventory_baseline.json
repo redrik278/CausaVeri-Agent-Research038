@@ -1,0 +1,199 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 97001,
+    "policy": "inventory_baseline",
+    "regime": "normal",
+    "success": 1,
+    "steps": 17,
+    "terminated": 1,
+    "truncated": 0,
+    "native_cap": 72,
+    "requested_cap": 140,
+    "blocked_forward": 0,
+    "deliberate_deviations": 0,
+    "scans": 0,
+    "deadlock": 0,
+    "episode_reward": 0.7875,
+    "runtime_seconds": 0.031,
+    "predictions": 0,
+    "model_brier": null,
+    "ood_count": 0,
+    "ood_flags": "",
+    "observation": "public MiniGrid symbolic partial observations",
+    "vlm_used": false,
+    "identified_scm": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "nominal_action": 3,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 1,
+      "reason": "navigate_drop_site",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 4,
+      "reason": "drop_prerequisite_key",
+      "nominal_action": 4,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 1,
+      "reason": "navigate_mission_target",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "nominal_action": 3,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.7875
+    }
+  ]
+}

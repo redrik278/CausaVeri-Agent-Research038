@@ -1,0 +1,2960 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 91004,
+    "policy": "intervention_model",
+    "success": 0,
+    "steps": 140,
+    "blocked_forward": 0,
+    "repeat_observation": 114,
+    "vlm_calls": 0,
+    "time_seconds": 0.719,
+    "unique_visited_positions": 8,
+    "cause_model_used": 1,
+    "map_source": "standard_partial_symbolic_observation",
+    "privileged_oracle_used_for_action_selection": false,
+    "full_six_agent_controller_transferred": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        6
+      ],
+      "oracle_pos_after": [
+        15,
+        6
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        6
+      ],
+      "oracle_pos_after": [
+        15,
+        6
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        6
+      ],
+      "oracle_pos_after": [
+        16,
+        6
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 3,
+      "action": 1,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        6
+      ],
+      "oracle_pos_after": [
+        16,
+        6
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 4,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        6
+      ],
+      "oracle_pos_after": [
+        16,
+        6
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        6
+      ],
+      "oracle_pos_after": [
+        16,
+        7
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        1
+      ]
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        7
+      ],
+      "oracle_pos_after": [
+        16,
+        8
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        2
+      ]
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        8
+      ],
+      "oracle_pos_after": [
+        16,
+        9
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        3
+      ]
+    },
+    {
+      "step": 8,
+      "action": 1,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        9
+      ],
+      "oracle_pos_after": [
+        16,
+        9
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        3
+      ]
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        9
+      ],
+      "oracle_pos_after": [
+        15,
+        9
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 10,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        9
+      ],
+      "oracle_pos_after": [
+        15,
+        9
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "navigate_to_pickup",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        9
+      ],
+      "oracle_pos_after": [
+        15,
+        9
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 12,
+      "action": 3,
+      "reason": "pickup_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        9
+      ],
+      "oracle_pos_after": [
+        15,
+        9
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 13,
+      "action": 1,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        9
+      ],
+      "oracle_pos_after": [
+        15,
+        9
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        9
+      ],
+      "oracle_pos_after": [
+        16,
+        9
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        3
+      ]
+    },
+    {
+      "step": 15,
+      "action": 0,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        9
+      ],
+      "oracle_pos_after": [
+        16,
+        9
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        3
+      ]
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        9
+      ],
+      "oracle_pos_after": [
+        16,
+        8
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        2
+      ]
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        8
+      ],
+      "oracle_pos_after": [
+        16,
+        7
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        1
+      ]
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        7
+      ],
+      "oracle_pos_after": [
+        16,
+        6
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 19,
+      "action": 0,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        6
+      ],
+      "oracle_pos_after": [
+        16,
+        6
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        1,
+        0
+      ]
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        16,
+        6
+      ],
+      "oracle_pos_after": [
+        15,
+        6
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 21,
+      "action": 1,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        6
+      ],
+      "oracle_pos_after": [
+        15,
+        6
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        6
+      ],
+      "oracle_pos_after": [
+        15,
+        5
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -1
+      ]
+    },
+    {
+      "step": 23,
+      "action": 2,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        5
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 24,
+      "action": 0,
+      "reason": "navigate_to_toggle",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 25,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 26,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 27,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 28,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 29,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 30,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 31,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 32,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 33,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 34,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 35,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 36,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 37,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 38,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 39,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 40,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 41,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 42,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 43,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 44,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 45,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 46,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 47,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 48,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 49,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 50,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 51,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 52,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 53,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 54,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 55,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 56,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 57,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 58,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 59,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 60,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 61,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 62,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 63,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 64,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 65,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 66,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 67,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 68,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 69,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 70,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 71,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 72,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 73,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 74,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 75,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 76,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 77,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 78,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 79,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 80,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 81,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 82,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 83,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 84,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 85,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 86,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 87,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 88,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 89,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 90,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 91,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 92,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 93,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 94,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 95,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 96,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 97,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 98,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 99,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 100,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 101,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 102,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 103,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 104,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 105,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 106,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 107,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 108,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 109,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 110,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 111,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 112,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 113,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 114,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 115,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 116,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 117,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 118,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 119,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 120,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 121,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 122,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 123,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 124,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 125,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 126,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 127,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 128,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 129,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 130,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 131,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 132,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 133,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 134,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 135,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 136,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 137,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 138,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 139,
+      "action": 5,
+      "reason": "toggle_target",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        15,
+        4
+      ],
+      "oracle_pos_after": [
+        15,
+        4
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    }
+  ]
+}

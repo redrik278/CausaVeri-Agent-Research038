@@ -1,0 +1,47 @@
+{
+  "babyai_transfer_validated": false,
+  "completed": true,
+  "decision_differences": {
+    "common_context_difference_rate": 0.319531,
+    "common_context_differences": 2454,
+    "common_context_n": 7680,
+    "first_decision_differences": 25,
+    "first_decision_pair_n": 960
+  },
+  "distinct_test_contexts": 960,
+  "environment_families": [
+    "paint_flip_only",
+    "short_jam",
+    "long_jam",
+    "load_penalty"
+  ],
+  "identified_structural_causal_model": false,
+  "independent_train_repeat_clusters": 4,
+  "patch": "013",
+  "positive_pilot_signal_under_preregistered_gate": false,
+  "primary": {
+    "bootstrap_draws": 800,
+    "cost_diff_repeat_cluster_bootstrap_ci95_exploratory": [
+      -1.683333,
+      -0.244444
+    ],
+    "interpretation": "Exploratory: only a small number of independent training repeats; nested paired blocks, not independent policy runs.",
+    "matched_episode_seed_blocks": 720,
+    "screened_minus_heuristic_success": 0.090278,
+    "screened_minus_random_mask_success": 0.147222,
+    "screened_minus_unmasked_cost": -0.908333,
+    "screened_minus_unmasked_success": 0.045833,
+    "success_diff_repeat_cluster_bootstrap_ci95_exploratory": [
+      -0.004167,
+      0.109722
+    ],
+    "training_repeat_clusters": 4
+  },
+  "published_baselines_reproduced": false,
+  "qwen_image_driven_policy_validated": false,
+  "ready_for_q1_submission": false,
+  "runtime_seconds": 75.844,
+  "screen_learned_from_paired_training_interventions": true,
+  "total_policy_episodes": 5760,
+  "validation_mode": "local synthetic decision-mechanism pilot"
+}

@@ -1,0 +1,1339 @@
+{
+  "shift_attempt/structured": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027613693
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027452965
+    }
+  ],
+  "shift_attempt/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.09252348259964435
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.17384035910290233
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.24803461522388523
+    }
+  ],
+  "shift_attempt/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "shift_attempt/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 9,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 10,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 11,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 12,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 13,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 14,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 15,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 16,
+      "gate": "short",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ],
+  "shift_clock/structured": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "shift_clock/generic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.09252348259964435
+    }
+  ],
+  "shift_clock/frozen": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "shift_clock/heuristic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ],
+  "ood_cooldown/structured": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027613693
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027452965
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002128891742
+    }
+  ],
+  "ood_cooldown/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.09252348259964435
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.17384035910290233
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.24803461522388523
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.3095047813551438
+    }
+  ],
+  "ood_cooldown/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002166392105
+    }
+  ],
+  "ood_cooldown/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 9,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 10,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 11,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 12,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 13,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 14,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 15,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 16,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 17,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 18,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 19,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 20,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 21,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 22,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 23,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 24,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 25,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 26,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 27,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 28,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 29,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 30,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 31,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 32,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 33,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 34,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 35,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 36,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 37,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 38,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 39,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 40,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 41,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 42,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 43,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 44,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 45,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 46,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 47,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 48,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 49,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 50,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 51,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 52,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 53,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 54,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 55,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 56,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 57,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 58,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 59,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 60,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 61,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 62,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 63,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 64,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 65,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 66,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 67,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 68,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 69,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 70,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 71,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 72,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 73,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 74,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 75,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 76,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 77,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 78,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 79,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 80,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 81,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 82,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 83,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 84,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 85,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 86,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 87,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 88,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 89,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 90,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 91,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 92,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 93,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 94,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 95,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 96,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 97,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 98,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 99,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 100,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 101,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 102,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 103,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 104,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 105,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 106,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 107,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 108,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 109,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 110,
+      "gate": "short",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    }
+  ],
+  "ood_stochastic/structured": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "ood_stochastic/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.09252348259964435
+    }
+  ],
+  "ood_stochastic/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "ood_stochastic/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ],
+  "ood_switch/structured": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027613693
+    }
+  ],
+  "ood_switch/generic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.09252348259964435
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.17384035910290233
+    }
+  ],
+  "ood_switch/frozen": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000000027776748
+    }
+  ],
+  "ood_switch/heuristic": [
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 6,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ],
+  "paint_original/structured": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027613693
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027452965
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002128891742
+    }
+  ],
+  "paint_original/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.09252348259964435
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.17384035910290233
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.24803461522388523
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.3095047813551438
+    }
+  ],
+  "paint_original/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002166392105
+    }
+  ],
+  "paint_original/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ],
+  "paint_flip/structured": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027613693
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027452965
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002128891742
+    }
+  ],
+  "paint_flip/generic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.09252348259964435
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.17384035910290233
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.24803461522388523
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.3095047813551438
+    }
+  ],
+  "paint_flip/frozen": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 4,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": 0.05000000027776748
+    },
+    {
+      "step": 5,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": 0.05000002166392105
+    }
+  ],
+  "paint_flip/heuristic": [
+    {
+      "step": 2,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 3,
+      "gate": "detour",
+      "action": "toggle",
+      "result": 0,
+      "estimated_p": null
+    },
+    {
+      "step": 8,
+      "gate": "short",
+      "action": "toggle",
+      "result": 1,
+      "estimated_p": null
+    }
+  ]
+}

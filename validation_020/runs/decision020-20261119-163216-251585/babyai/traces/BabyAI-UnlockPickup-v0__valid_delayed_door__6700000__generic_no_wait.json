@@ -1,0 +1,220 @@
+[
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "explore_frontier",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 0,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "navigate_prerequisite_key",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 1,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_prerequisite_key",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 2,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 3,
+    "public_context": null,
+    "reason": "pickup_prerequisite_key",
+    "reward": 0.0,
+    "selected_action": 3,
+    "step": 3,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "navigate_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 4,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "navigate_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 5,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 6,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "navigate_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 7,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": 0.8333333333333334,
+    "perceptual_effect": 0,
+    "planned_action": 5,
+    "public_context": [
+      2,
+      1
+    ],
+    "reason": "toggle_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 5,
+    "step": 8,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": 0.48958333333333337,
+    "perceptual_effect": 0,
+    "planned_action": 5,
+    "public_context": [
+      2,
+      1
+    ],
+    "reason": "toggle_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 5,
+    "step": 9,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": 0.2876302083333334,
+    "perceptual_effect": 1,
+    "planned_action": 5,
+    "public_context": [
+      2,
+      1
+    ],
+    "reason": "toggle_prerequisite_door",
+    "reward": 0.0,
+    "selected_action": 5,
+    "step": 10,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 0,
+    "public_context": null,
+    "reason": "navigate_drop_site",
+    "reward": 0.0,
+    "selected_action": 0,
+    "step": 11,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 4,
+    "public_context": null,
+    "reason": "drop_prerequisite_key",
+    "reward": 0.0,
+    "selected_action": 4,
+    "step": 12,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 1,
+    "public_context": null,
+    "reason": "navigate_mission_target",
+    "reward": 0.0,
+    "selected_action": 1,
+    "step": 13,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_mission_target",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 14,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_mission_target",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 15,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_mission_target",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 16,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 2,
+    "public_context": null,
+    "reason": "navigate_mission_target",
+    "reward": 0.0,
+    "selected_action": 2,
+    "step": 17,
+    "wait_decision": 0
+  },
+  {
+    "model_probability": null,
+    "perceptual_effect": null,
+    "planned_action": 3,
+    "public_context": null,
+    "reason": "pickup_mission_target",
+    "reward": 0.7625,
+    "selected_action": 3,
+    "step": 18,
+    "wait_decision": 0
+  }
+]

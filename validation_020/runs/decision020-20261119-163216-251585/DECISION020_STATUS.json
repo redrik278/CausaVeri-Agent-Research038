@@ -1,0 +1,79 @@
+{
+  "babyai_status": {
+    "completed": true,
+    "does_not_demonstrate_qwen_rgb_policy": true,
+    "does_not_test_alt_route_in_babyai": true,
+    "door_identity_violations": 0,
+    "episodes": 48,
+    "guarded_minus_legacy_steps": -3.666667,
+    "guarded_minus_rgb_steps": 0.0,
+    "guarded_minus_rgb_success": 0.0,
+    "matched_blocks": 12,
+    "method_transfer_only": true,
+    "new_020_weights_transferred": false,
+    "training_records": 28
+  },
+  "causal_superiority_demonstrated": false,
+  "completed_babyai": true,
+  "completed_synthetic": true,
+  "door_identity_violations": 0,
+  "elapsed_seconds": 88.235,
+  "engine": "minigrid",
+  "go_criterion_exploratory_only": false,
+  "mechanism_hypothesis_predeclared_not_discovered": true,
+  "n_distinct_settings": 700,
+  "n_independent_repeat_clusters": 5,
+  "n_policy_episodes": 4200,
+  "paint_negative_control": {
+    "matched_policy_pairs": 600,
+    "success_and_steps_identical": true
+  },
+  "primary_vs_frozen": {
+    "steps_delta": {
+      "ci95_exploratory": [
+        -1.036,
+        -0.378
+      ],
+      "mean": -0.7
+    },
+    "success_delta": {
+      "ci95_exploratory": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    }
+  },
+  "primary_vs_generic_steps_delta": {
+    "ci95_exploratory": [
+      -2.082,
+      -1.712
+    ],
+    "mean": -1.9
+  },
+  "primary_vs_generic_success_delta": {
+    "ci95_exploratory": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0
+  },
+  "primary_vs_heuristic": {
+    "steps_delta": {
+      "ci95_exploratory": [
+        -0.632,
+        -0.358
+      ],
+      "mean": -0.5
+    },
+    "success_delta": {
+      "ci95_exploratory": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    }
+  },
+  "ready_for_q1_submission": false,
+  "synthetic_local_test_only": false
+}

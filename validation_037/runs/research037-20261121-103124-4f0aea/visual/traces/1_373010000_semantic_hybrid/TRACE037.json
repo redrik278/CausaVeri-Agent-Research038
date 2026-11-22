@@ -1,0 +1,317 @@
+{
+  "summary": {
+    "controller": "qwen_semantic_rgb_template",
+    "env": "BabyAI-Unlock-v0",
+    "seed": 373010000,
+    "success": 0,
+    "steps": 110,
+    "qwen_semantic_calls": 12,
+    "qwen_changed_actions": 0,
+    "qwen_errors": 0,
+    "test_time_symbolic_input": false,
+    "template_uses_training_symbolic_labels": true,
+    "raw_qwen_only": false
+  },
+  "sample_trace": [
+    {
+      "step": 0,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 1,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 2,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 3,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 4,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 5,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 6,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 7,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 8,
+      "template_action": 5,
+      "actual_action": 5,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 9,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 10,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 11,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 12,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 13,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 14,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 15,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 16,
+      "template_action": 5,
+      "actual_action": 5,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 17,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 18,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 19,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 20,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 21,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 22,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 23,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 24,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 25,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 26,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 27,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 28,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 29,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 30,
+      "template_action": 5,
+      "actual_action": 5,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 31,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 32,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 33,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 34,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 35,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 36,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 37,
+      "template_action": 0,
+      "actual_action": 0,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 38,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 39,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 40,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 41,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 42,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 43,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 44,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 45,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 46,
+      "template_action": 5,
+      "actual_action": 5,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 47,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 48,
+      "template_action": 2,
+      "actual_action": 2,
+      "qwen_changed_action": false
+    },
+    {
+      "step": 49,
+      "template_action": 1,
+      "actual_action": 1,
+      "qwen_changed_action": false
+    }
+  ]
+}

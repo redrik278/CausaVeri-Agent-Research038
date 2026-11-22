@@ -1,0 +1,54 @@
+{
+  "babyai": {
+    "actual_babyai_algorithm_transfer_completed": true,
+    "identity_violations": 0,
+    "n_policy_difference_blocks": 7,
+    "n_training_records": 21,
+    "patch": "014",
+    "policy_episodes": 64,
+    "ready_for_q1_submission": false,
+    "same_synthetic_weights_used_in_babyai": false,
+    "trained_on_independent_babyai_public_rgb_feedback": true,
+    "unique_task_regime_seed_settings": 16,
+    "warning": "Method transferred with BabyAI-specific training, not synthetic weights. Equal-capacity intervention locality tested; neither causal SCM discovery nor VLM image autonomy is established."
+  },
+  "babyai_transfer_completed": true,
+  "completed": true,
+  "finished_utc": "2026-11-19T00:31:24Z",
+  "patch": "014",
+  "ready_for_q1_submission": false,
+  "research_warnings": [
+    "Not an identified SCM",
+    "Synthetic mechanism is not native BabyAI",
+    "BabyAI uses the same update algorithm with independent domain-specific training, not cross-domain pretrained weights",
+    "No Qwen VLM policy control or published baseline reproduction"
+  ],
+  "started_utc": "2026-11-19T00:30:08Z",
+  "synthetic": {
+    "common_history": {
+      "different": 803,
+      "diffuse_offline_brier": 0.222178,
+      "module_offline_brier": 0.226106,
+      "n": 11520,
+      "post_shift_different": 544,
+      "post_shift_n": 5760
+    },
+    "episodes": 8640,
+    "primary": {
+      "cost_ci95_exploratory": [
+        -0.248148,
+        0.324074
+      ],
+      "cost_difference": 0.055556,
+      "first_action_differences": 0,
+      "matched_instances": 1080,
+      "online_minus_frozen_success": 0.006481,
+      "success_ci95_exploratory": [
+        -0.018519,
+        0.026852
+      ],
+      "success_difference": 0.003704
+    }
+  },
+  "synthetic_completed": true
+}

@@ -1,0 +1,122 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 91007,
+    "policy": "prerequisite_intervention",
+    "success": 1,
+    "steps": 5,
+    "decisions": 5,
+    "blocked_forward": 0,
+    "unchanged_views": 0,
+    "turns": 3,
+    "interactions": 0,
+    "deadlock": 0,
+    "terminated": 1,
+    "truncated": 0,
+    "native_step_cap": 64,
+    "requested_step_cap": 140,
+    "real_model_calls": 0,
+    "source": "MiniGrid standard partial symbolic observation",
+    "uses_hidden_state_for_actions": false,
+    "uses_ensemble_causal_world_model": false,
+    "intervention_conditioned_forward_cost": 1,
+    "runtime_seconds": 0.0
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        3
+      ],
+      "oracle_pos_after": [
+        5,
+        3
+      ],
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        3
+      ],
+      "oracle_pos_after": [
+        5,
+        3
+      ],
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        3
+      ],
+      "oracle_pos_after": [
+        5,
+        4
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        4
+      ],
+      "oracle_pos_after": [
+        5,
+        5
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 4,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.9296875,
+      "oracle_pos_before": [
+        5,
+        5
+      ],
+      "oracle_pos_after": [
+        5,
+        5
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    }
+  ]
+}

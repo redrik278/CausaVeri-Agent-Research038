@@ -1,0 +1,112 @@
+{
+  "classification": "historical_raw_data_reanalysis_not_new_trial",
+  "data_sha256": {
+    "BABYAI022_EPISODES.csv": "afb8d31d96fa7beaa0b9034c7d66bebe69c362a8b543f9ee89ef8074cb723586",
+    "EPISODES020.csv": "7cadfebfdb453757c3f82267a023c48fe021337dc75646c6b25fd71e29b8cc1a",
+    "MINIGRID021_EPISODES.csv": "4d827c6e0fb5e88f70a8af4839dca29761f5398d7fdc82359d1575ce31bd0bd4",
+    "PAIRED020.csv": "03178219ad95494f625276f51daa7b6af546fc07fd15f30ffa7e4d5d82b91ba3",
+    "PREDICTION023_COMMON_HISTORY.csv": "09892988f643f8080f41473bd3c9059b268185a59ed03df29aac8cd4cfcd8464"
+  },
+  "row_counts": {
+    "EPISODES020.csv": 4200,
+    "MINIGRID021_EPISODES.csv": 2940,
+    "BABYAI022_EPISODES.csv": 525,
+    "PREDICTION023_COMMON_HISTORY.csv": 1077
+  },
+  "fixed020": {
+    "n_matched": 500,
+    "n_repeats": 5,
+    "steps_mean": -1.9,
+    "success_mean": 0.0,
+    "two_stage_bootstrap_ci95": [
+      -2.082,
+      -1.712
+    ],
+    "repeat_mean_bootstrap_ci95": [
+      -1.918,
+      -1.882
+    ],
+    "per_family": {
+      "attempt_short": 0.0,
+      "clock_short": -4.0,
+      "attempt_detour": 0.0,
+      "load_switch": -1.5,
+      "mixed_unseen": -4.0
+    },
+    "repeat_means": {
+      "0": -1.93,
+      "1": -1.87,
+      "2": -1.9,
+      "3": -1.9,
+      "4": -1.9
+    }
+  },
+  "heldout021": {
+    "n_matched": 300,
+    "n_repeats": 5,
+    "steps_mean": 3.666667,
+    "success_mean": 0.0,
+    "two_stage_bootstrap_ci95": [
+      2.246667,
+      5.326667
+    ],
+    "repeat_mean_bootstrap_ci95": [
+      2.3,
+      5.033333
+    ],
+    "per_family": {
+      "shift_attempt": 5.066667,
+      "shift_clock": 4.866667,
+      "ood_cooldown": 3.6,
+      "ood_stochastic": 1.433333,
+      "ood_switch": 3.366667
+    },
+    "repeat_means": {
+      "0": 2.133333,
+      "1": 2.8,
+      "2": 2.216667,
+      "3": 5.333333,
+      "4": 5.85
+    }
+  },
+  "babyai022": {
+    "n_matched": 75,
+    "n_repeats": 5,
+    "steps_mean": 2.92,
+    "success_mean": 0.0,
+    "two_stage_bootstrap_ci95": [
+      0.773333,
+      5.093333
+    ],
+    "repeat_mean_bootstrap_ci95": [
+      1.133333,
+      4.626667
+    ],
+    "per_family": {
+      "shift_clock": 5.88,
+      "ood_cooldown": 2.36,
+      "ood_stochastic": 0.52
+    },
+    "repeat_means": {
+      "0": 3.4,
+      "1": 3.133333,
+      "2": -0.2,
+      "3": 2.4,
+      "4": 5.866667
+    }
+  },
+  "frozen_mismatches": {
+    "fixed020": 250,
+    "heldout021": 0,
+    "babyai022": 0
+  },
+  "matched_brier": {
+    "n": 1077,
+    "structured": 0.272232,
+    "generic": 0.180191
+  },
+  "source_methodology": "Patch020 two-stage resamples repeat clusters THEN paired cases within each; V2 independent audit resampled repeat means ONLY.",
+  "unreliable_oracle": true,
+  "causal_superiority_proven": false,
+  "external_reproduction": false
+}

@@ -1,0 +1,72 @@
+{
+  "decisions": [
+    {
+      "action": "move",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        1,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 10.777,
+        "short": 15.651
+      },
+      "t": 0
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 9.777,
+        "short": 14.651
+      },
+      "t": 1
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 8.474,
+        "short": 14.651
+      },
+      "t": 2
+    }
+  ],
+  "feedback": [
+    {
+      "attempt_before": 0,
+      "elapsed": 0,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 1,
+      "elapsed": 1,
+      "gate": "detour",
+      "opened": 1
+    }
+  ]
+}

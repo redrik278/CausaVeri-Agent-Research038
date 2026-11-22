@@ -1,0 +1,419 @@
+{
+  "completed": true,
+  "engine": "minigrid",
+  "n_minigrid": 1680,
+  "n_babyai": 60,
+  "n_repeat_clusters": 5,
+  "paint_control_preserved": true,
+  "equal_parameter_counts": true,
+  "identical_training_feedback": true,
+  "identified_causal_graph": false,
+  "rgb_autonomy_tested_in_this_arm": false,
+  "statistical_ci_exploratory": true,
+  "mini": {
+    "paired_settings": 300,
+    "comparisons": {
+      "cost_delta_generic": {
+        "mean": 25.07667,
+        "repeat_ci95": [
+          16.89,
+          33.26333
+        ]
+      },
+      "cost_delta_frozen": {
+        "mean": -6.67,
+        "repeat_ci95": [
+          -9.82333,
+          -3.39667
+        ]
+      },
+      "cost_delta_heuristic": {
+        "mean": 4.17,
+        "repeat_ci95": [
+          -12.84,
+          17.6
+        ]
+      },
+      "success_delta_generic": {
+        "mean": -0.08,
+        "repeat_ci95": [
+          -0.10667,
+          -0.05333
+        ]
+      },
+      "success_delta_frozen": {
+        "mean": 0.02333,
+        "repeat_ci95": [
+          0.01333,
+          0.03333
+        ]
+      }
+    },
+    "family": [
+      {
+        "family": "ood_cooldown",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 0.4833,
+        "mean_steps": 61.9167,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 17.1333,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 0.6833,
+        "mean_steps": 46.1,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 0.6,
+        "mean_steps": 51.9667,
+        "mean_waits": 20.9833
+      },
+      {
+        "family": "ood_stochastic",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.7333,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_stochastic",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.6167,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_stochastic",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 11.4333,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_stochastic",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 11.25,
+        "mean_waits": 0.5167
+      },
+      {
+        "family": "ood_switch",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 12.6333,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_switch",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 12.9667,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_switch",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 15.5833,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_switch",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 13.1,
+        "mean_waits": 0.4667
+      },
+      {
+        "family": "paint_flip",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.65,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_flip",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.9333,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_flip",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 12.4667,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_flip",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 11.3667,
+        "mean_waits": 0.7167
+      },
+      {
+        "family": "paint_original",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.65,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_original",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 10.9333,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_original",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 12.4667,
+        "mean_waits": 0
+      },
+      {
+        "family": "paint_original",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 11.3667,
+        "mean_waits": 0.7167
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 14.1167,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 14.3167,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 16.3333,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 15,
+        "mean_waits": 0.8833
+      },
+      {
+        "family": "shift_clock",
+        "policy": "frozen",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 16.6833,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "generic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 15.9833,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "heuristic",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 16.4333,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "structured",
+        "episodes": 60,
+        "success_rate": 1,
+        "mean_steps": 17.0833,
+        "mean_waits": 1.45
+      }
+    ],
+    "scientific_scope": "fixed public map, known initial pose, native physics if minigrid"
+  },
+  "babyai": {
+    "paired_settings": 15,
+    "comparisons": {
+      "cost_delta_generic": {
+        "mean": 21.4,
+        "repeat_ci95": [
+          0.46667,
+          60.46667
+        ]
+      },
+      "cost_delta_frozen": {
+        "mean": -19.13333,
+        "repeat_ci95": [
+          -60.53333,
+          2.06667
+        ]
+      },
+      "cost_delta_heuristic": {
+        "mean": -42.53333,
+        "repeat_ci95": [
+          -106.8,
+          40.46667
+        ]
+      },
+      "success_delta_generic": {
+        "mean": -0.06667,
+        "repeat_ci95": [
+          -0.2,
+          0.0
+        ]
+      },
+      "success_delta_frozen": {
+        "mean": 0.06667,
+        "repeat_ci95": [
+          0.0,
+          0.2
+        ]
+      }
+    },
+    "family": [
+      {
+        "family": "ood_cooldown",
+        "policy": "frozen",
+        "episodes": 5,
+        "success_rate": 0.6,
+        "mean_steps": 52,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "generic",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 18.4,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "heuristic",
+        "episodes": 5,
+        "success_rate": 0.4,
+        "mean_steps": 74.4,
+        "mean_waits": 0
+      },
+      {
+        "family": "ood_cooldown",
+        "policy": "structured",
+        "episodes": 5,
+        "success_rate": 0.8,
+        "mean_steps": 36,
+        "mean_waits": 12.4
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "frozen",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 10.4,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "generic",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 11.2,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "heuristic",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 12.6,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_attempt",
+        "policy": "structured",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 12,
+        "mean_waits": 1.6
+      },
+      {
+        "family": "shift_clock",
+        "policy": "frozen",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 13.8,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "generic",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 13,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "heuristic",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 15.4,
+        "mean_waits": 0
+      },
+      {
+        "family": "shift_clock",
+        "policy": "structured",
+        "episodes": 5,
+        "success_rate": 1,
+        "mean_steps": 14.8,
+        "mean_waits": 1.6
+      }
+    ],
+    "scientific_scope": "fixed public map, known initial pose, native physics if minigrid"
+  }
+}

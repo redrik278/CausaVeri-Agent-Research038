@@ -1,0 +1,232 @@
+[
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "policy": "six_screened_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.0155,
+    "delta_runtime_ci95": [
+      0.015,
+      0.016
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "policy": "six_unmasked_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.0075,
+    "delta_runtime_ci95": [
+      -0.0010000000000000009,
+      0.016
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "policy": "six_screened_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 2.9690000000000003,
+    "delta_runtime_ci95": [
+      2.4690000000000003,
+      3.4690000000000003
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "policy": "six_unmasked_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 2.9139999999999997,
+    "delta_runtime_ci95": [
+      2.4219999999999997,
+      3.4059999999999997
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "policy": "six_screened_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.9444999999999999,
+    "delta_runtime_ci95": [
+      0.25,
+      1.6389999999999998
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "policy": "six_unmasked_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.8825000000000001,
+    "delta_runtime_ci95": [
+      0.265,
+      1.5
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "policy": "six_screened_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.0555,
+    "delta_runtime_ci95": [
+      0.048,
+      0.063
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "policy": "six_unmasked_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.071,
+    "delta_runtime_ci95": [
+      0.063,
+      0.07899999999999999
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "policy": "six_screened_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.023999999999999994,
+    "delta_runtime_ci95": [
+      -0.015000000000000013,
+      0.063
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "policy": "six_unmasked_rgb",
+    "baseline": "rgb_recovery",
+    "n_pairs": 2,
+    "delta_success": 0.0,
+    "delta_success_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "delta_steps_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_runtime_s": 0.015999999999999993,
+    "delta_runtime_ci95": [
+      -0.030000000000000013,
+      0.062
+    ],
+    "note": "Exploratory seed-paired episode bootstrap; no multiple-testing correction; small n."
+  }
+]

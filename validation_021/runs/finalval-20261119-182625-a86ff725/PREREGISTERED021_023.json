@@ -1,0 +1,44 @@
+{
+  "babyai_native_mission": "BabyAI-GoToRedBallNoDists-v0",
+  "babyai_seeds_per_repeat": 5,
+  "budget": 110,
+  "engine": "minigrid",
+  "eval_seeds_per_repeat": 12,
+  "failure_penalty": "2*budget",
+  "families": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch",
+    "paint_original",
+    "paint_flip"
+  ],
+  "heldout_train_eval_seed_spaces": true,
+  "match_control": "structured/generic receive identical actions and observations during training",
+  "negative_control": "paint_original vs paint_flip; matched seed, geometry, physics",
+  "perception": "public MiniGrid 7x7 symbolic observation and known-start action odometry; not RGB VLM",
+  "policies": [
+    "structured",
+    "generic",
+    "structured_frozen",
+    "q_learning",
+    "dyna_q",
+    "retry_heuristic",
+    "oracle"
+  ],
+  "primary": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch"
+  ],
+  "published_babyai_neural_baseline_reproduced": false,
+  "rate": 0.55,
+  "real_native_missions_only_if_engine_minigrid": true,
+  "repeat_cluster_bootstrap_draws": 700,
+  "repeats": 5,
+  "train_episodes_per_repeat": 32,
+  "trained_six_scalars_shared_directly_to_babyai": true
+}

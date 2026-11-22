@@ -1,0 +1,112 @@
+{
+  "software_patch_executed": true,
+  "ready_for_submission": false,
+  "grounding_pair_tested": true,
+  "rgb_only_action_arm_attempted": true,
+  "symbolic_in_rgb_decision": false,
+  "structural_causal_identification": false,
+  "heldout_mechanism_shift": false,
+  "hybrid_symbolic_verifier_attempted": true,
+  "published_baseline_comparisons": false,
+  "n_grounding_pairs": 12,
+  "grounding": [
+    {
+      "variant": "full",
+      "n": 12,
+      "valid": 12,
+      "correct": 4,
+      "accuracy_all_queries": 0.3333333333333333
+    },
+    {
+      "variant": "crop",
+      "n": 12,
+      "valid": 12,
+      "correct": 7,
+      "accuracy_all_queries": 0.5833333333333334
+    }
+  ],
+  "policies": [
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "hybrid_symbolic_plus_rgb_verifier",
+      "n": 1,
+      "success_rate": 1.0,
+      "mean_steps": 6.0,
+      "mean_runtime_seconds": 0.172,
+      "total_vlm_calls": 1
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "inventory_map",
+      "n": 1,
+      "success_rate": 1.0,
+      "mean_steps": 6.0,
+      "mean_runtime_seconds": 0.0,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "rgb_only_vlm",
+      "n": 1,
+      "success_rate": 0.0,
+      "mean_steps": 20.0,
+      "mean_runtime_seconds": 5.594,
+      "total_vlm_calls": 20
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "hybrid_symbolic_plus_rgb_verifier",
+      "n": 1,
+      "success_rate": 0.0,
+      "mean_steps": 100.0,
+      "mean_runtime_seconds": 2.593,
+      "total_vlm_calls": 7
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "inventory_map",
+      "n": 1,
+      "success_rate": 0.0,
+      "mean_steps": 100.0,
+      "mean_runtime_seconds": 0.438,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "rgb_only_vlm",
+      "n": 1,
+      "success_rate": 0.0,
+      "mean_steps": 20.0,
+      "mean_runtime_seconds": 5.813,
+      "total_vlm_calls": 20
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "hybrid_symbolic_plus_rgb_verifier",
+      "n": 1,
+      "success_rate": 1.0,
+      "mean_steps": 26.0,
+      "mean_runtime_seconds": 0.859,
+      "total_vlm_calls": 7
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "inventory_map",
+      "n": 1,
+      "success_rate": 1.0,
+      "mean_steps": 16.0,
+      "mean_runtime_seconds": 0.016,
+      "total_vlm_calls": 0
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "rgb_only_vlm",
+      "n": 1,
+      "success_rate": 0.0,
+      "mean_steps": 20.0,
+      "mean_runtime_seconds": 5.438,
+      "total_vlm_calls": 20
+    }
+  ],
+  "warning": "Pilot, not evidence of a causal effect or Q1 readiness."
+}

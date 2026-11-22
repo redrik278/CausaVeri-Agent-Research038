@@ -1,0 +1,27 @@
+{
+  "patch": "024R-RENDER",
+  "manifest_version": 1,
+  "installer_sha256": "245b0a07193cab510ece77c394d89a4624593e80b1b92264f083b78f98791d6b",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "4eb9941742fe02253a8e5dd2beb12ddb022503e5310ac6b30f93e308901c1ecf"
+    },
+    {
+      "path": "src/causaveri_neural024_renderfix/__init__.py",
+      "sha256": "c484663b979a86a45a5ec3ecbb54963f4d6d5f279095202470e0505eb1c76b2d"
+    },
+    {
+      "path": "src/causaveri_neural024_renderfix/compat.py",
+      "sha256": "7553a72f16408de7b9f2a26ad66e297ae8cf2b098f9da7a61e6163f340795086"
+    },
+    {
+      "path": "src/causaveri_neural024_renderfix/runner.py",
+      "sha256": "fb8ca4a646864f60035af99b47f80e2522bcf3172dce985db35af77ff0a2661b"
+    },
+    {
+      "path": "tests/test_renderfix.py",
+      "sha256": "5bcb02eb3865df029a041d0e1f479957b17e1f9e7d4f153675d23d33f6377068"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+environment,mean_blocked,mean_model_calls,mean_runtime_s,mean_steps,mean_verified_failures,n,policy,regime,success_rate,total_model_cache_hits,total_visual_front_cells,visual_front_accuracy
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,0.0235,7.0,0.0,2,rgb_recovery,normal,1.0,0,14,1.0
+BabyAI-GoToRedBallGrey-v0,0.0,1.0,0.039,7.0,0.0,2,six_screened_rgb,normal,1.0,852,14,1.0
+BabyAI-GoToRedBallGrey-v0,0.0,1.0,0.031,7.0,0.0,2,six_unmasked_rgb,normal,1.0,852,14,1.0
+BabyAI-Unlock-v0,0.0,0.0,1.3984999999999999,257.0,17.0,2,rgb_recovery,delayed_door,0.0,0,514,1.0
+BabyAI-Unlock-v0,0.0,11.0,4.3675,257.0,17.0,2,six_screened_rgb,delayed_door,0.0,323398,514,1.0
+BabyAI-Unlock-v0,0.0,11.0,4.3125,257.0,17.0,2,six_unmasked_rgb,delayed_door,0.0,323398,514,1.0
+BabyAI-Unlock-v0,0.0,0.0,0.477,107.5,0.0,2,rgb_recovery,normal,1.0,0,215,1.0
+BabyAI-Unlock-v0,0.0,8.0,1.4215,107.5,0.0,2,six_screened_rgb,normal,1.0,97204,215,1.0
+BabyAI-Unlock-v0,0.0,8.0,1.3595,107.5,0.0,2,six_unmasked_rgb,normal,1.0,97204,215,1.0
+BabyAI-UnlockPickup-v0,0.0,0.0,0.062,21.0,2.0,2,rgb_recovery,delayed_door,1.0,0,42,1.0
+BabyAI-UnlockPickup-v0,0.0,7.0,0.1175,21.0,2.0,2,six_screened_rgb,delayed_door,1.0,4981,42,1.0
+BabyAI-UnlockPickup-v0,0.0,7.0,0.133,21.0,2.0,2,six_unmasked_rgb,delayed_door,1.0,4981,42,1.0
+BabyAI-UnlockPickup-v0,0.0,0.0,0.0935,19.0,0.0,2,rgb_recovery,normal,1.0,0,38,1.0
+BabyAI-UnlockPickup-v0,0.0,7.0,0.1175,19.0,0.0,2,six_screened_rgb,normal,1.0,4593,38,1.0
+BabyAI-UnlockPickup-v0,0.0,7.0,0.1095,19.0,0.0,2,six_unmasked_rgb,normal,1.0,4593,38,1.0

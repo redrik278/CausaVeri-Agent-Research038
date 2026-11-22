@@ -1,0 +1,149 @@
+{
+    "application":  "CausaVeri Mission Cockpit",
+    "version":  "048",
+    "purpose":  "Target-first virtual photo-path preview and approved image-space marker steps; optional default illustrative start",
+    "research_freeze":  "research038-20261121-120250-32b79e",
+    "frozen_evidence_sha256":  "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+    "simulator_only":  true,
+    "real_robot_connected":  false,
+    "real_slam_connected":  false,
+    "photo_world_is_metric":  false,
+    "no_new_experiments":  true,
+    "no_manuscript_writing":  true,
+    "installer_sha256":  "02af1b0295c867c089a4b2b85db829177bce7bc833a0c0d80b8294eb8f7eae82",
+    "stop_sha256":  "b01c03278ce775c56a6d2b92c4119af628f12c2366c334d39d151add5d1d37d5",
+    "shortcut_sha256":  "d2bd924cdd1b207f5cfdbe6cae0506449886000265739ffac11489d7d4506dde",
+    "files":  [
+                  {
+                      "path":  "payload/agentstudio/__init__.py",
+                      "sha256":  "39fc29194a448ff04ee82aaebc3c24ecf326fc8b9acb54816a008586d8589207",
+                      "bytes":  105
+                  },
+                  {
+                      "path":  "payload/agentstudio/core.py",
+                      "sha256":  "9bb9eaf053f2570c54e888802c5aa45a3e5f74b35f668db7fa094c6ab5eae9fc",
+                      "bytes":  9593
+                  },
+                  {
+                      "path":  "payload/agentstudio/server.py",
+                      "sha256":  "c79199b1433753139af85a40f2e875b64594a17a96592564eb887f09d8669ea3",
+                      "bytes":  11839
+                  },
+                  {
+                      "path":  "payload/cockpit/__init__.py",
+                      "sha256":  "b7b740a6ad7f9dbd9bbe2c14b15797cae8548122700683df3084821b5a9f1137",
+                      "bytes":  71
+                  },
+                  {
+                      "path":  "payload/cockpit/orchestrator.py",
+                      "sha256":  "06df0b77c98222e28b0c1c5c4eea9886a164ad3c0b1dc1d5012fb3004d47b725",
+                      "bytes":  8160
+                  },
+                  {
+                      "path":  "payload/cockpit/photo_navigation.py",
+                      "sha256":  "287f28d48bd40f7bb32bdd3ea256a9cd52473c1f1b543a19e468b2ad4d39db4b",
+                      "bytes":  8422
+                  },
+                  {
+                      "path":  "payload/cockpit/photo_world.py",
+                      "sha256":  "e7e4e1c14756b700310b13f6d541b2cea9e981eac4e459ffd4894a8e541013a6",
+                      "bytes":  16560
+                  },
+                  {
+                      "path":  "payload/cockpit/qwen_manager.py",
+                      "sha256":  "8be4ab215e9a945668a1c3a5b03b012a553aa3531bdc4c0673d6c33db9451bd5",
+                      "bytes":  11317
+                  },
+                  {
+                      "path":  "payload/cockpit/sim.py",
+                      "sha256":  "2a05171efc0724f77a6ba22c715e7c7dca30dd9e11bb335c5aa86cc3282c9b2f",
+                      "bytes":  4893
+                  },
+                  {
+                      "path":  "payload/cockpit/web.py",
+                      "sha256":  "5d25721f1d9b1778977a1305160aeab926fbc2fc973e5960ce303d9d3d54bf32",
+                      "bytes":  7401
+                  },
+                  {
+                      "path":  "payload/evidence/Research038-Final-Results.zip",
+                      "sha256":  "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+                      "bytes":  172249
+                  },
+                  {
+                      "path":  "payload/server.py",
+                      "sha256":  "bd14a3a79abe2a04255a16f52130b0e2d46f1355e522de661ed7ea06719d914d",
+                      "bytes":  2410
+                  },
+                  {
+                      "path":  "payload/static/app.css",
+                      "sha256":  "0065d68d7ab8ee399ce1f3419e244a1d29f52c5fe5a463f88263de662ed1f78e",
+                      "bytes":  24611
+                  },
+                  {
+                      "path":  "payload/static/app.js",
+                      "sha256":  "25854aa0e2b53a68a9f9b97df9223a6f5057153e7721e6f91238f74bd4c93dee",
+                      "bytes":  54167
+                  },
+                  {
+                      "path":  "payload/static/index.html",
+                      "sha256":  "206c80d4eda01260b541e8731364c07470e61d90b0e3311611c48c52fec7f121",
+                      "bytes":  21711
+                  },
+                  {
+                      "path":  "payload/tests/test_agentstudio.py",
+                      "sha256":  "22d43489e9a88acd01786478931ab52d6d5b2acb42356ad3b2917ad34dd6f2f4",
+                      "bytes":  4857
+                  },
+                  {
+                      "path":  "payload/tests/test_autostart_integration042.py",
+                      "sha256":  "7d8b26b437198bf21cecdbb7712ada4239ad17d75820ef281d5a83c7dc85fabd",
+                      "bytes":  1848
+                  },
+                  {
+                      "path":  "payload/tests/test_cockpit.py",
+                      "sha256":  "47198feb03a32e5b99ab8bd29d7f4183605a1a966f5b4eb11d0de4b06a1d4dcf",
+                      "bytes":  9091
+                  },
+                  {
+                      "path":  "payload/tests/test_photo_isometric045.py",
+                      "sha256":  "7e9b884992d1a3adb1c63d55fa9c1b543bc0df5a2873131d7b801b219054e284",
+                      "bytes":  1858
+                  },
+                  {
+                      "path":  "payload/tests/test_photo_navigation047.py",
+                      "sha256":  "a95f008760f7720314004b5cfaacd180e0c96d5bbd63ffdbbca6b3ef317bb582",
+                      "bytes":  8127
+                  },
+                  {
+                      "path":  "payload/tests/test_photo_orbit046.py",
+                      "sha256":  "65f7cbda004c691098cd59ebf2e0c546565f446f3367aa9f0bb3ea42036d8135",
+                      "bytes":  1680
+                  },
+                  {
+                      "path":  "payload/tests/test_photo_recovery044.py",
+                      "sha256":  "7534c785d49aa8e270b824037561040ade14fcb6abb102754149e7b79eeaa0c7",
+                      "bytes":  4615
+                  },
+                  {
+                      "path":  "payload/tests/test_photo_world043.py",
+                      "sha256":  "61694116cc7166870c6a3af9aa5111884886fd9dccffc7b6ed7287e96100a238",
+                      "bytes":  4130
+                  },
+                  {
+                      "path":  "payload/tests/test_qwen_manager042.py",
+                      "sha256":  "da1f2f1ab6fa53a95c255ff9ce0129130d7d89a313dee19eff5ad6aaf6e22829",
+                      "bytes":  3945
+                  },
+                  {
+                      "path":  "payload/tests/test_qwen_process_smoke042.py",
+                      "sha256":  "e3e9ae47a3dcd3d2235429aeb0753a81e6705be0d0dba1f6495a2d4ce19379a1",
+                      "bytes":  2556
+                  },
+                  {
+                      "path":  "payload/tests/test_visual041.py",
+                      "sha256":  "51e6a9d44f4e9deb1f949a3b7c2cee076b68422da61fd203113b70ed4c1b37d8",
+                      "bytes":  1425
+                  }
+              ],
+    "photo_target_walkthrough_only":  true
+}

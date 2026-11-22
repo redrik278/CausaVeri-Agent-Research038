@@ -1,0 +1,139 @@
+{
+  "generated_at_utc": "2026-11-18T20:01:35.137760+00:00",
+  "audit_not_independent_reproduction": true,
+  "python_version": "3.11.9",
+  "evidence_sha256": {
+    "BENCHMARK011B_REPORT.md": "45e87eb3759100bf6ef34861ad4890ac2a8f9c755384bde57be411045ff66c58",
+    "BENCHMARK011B_STATUS.json": "d23c8d43f093dd4ec141e01b41e85d43700e13a931ee5791ac6ef0d7b92e02b0",
+    "BENCHMARK011_REPORT.md": "7b9c7f5d4216fa27994ff18d379f17cc6b1382c0b11fa41b533f285539afe08e",
+    "BUNDLE_STATUS.json": "7d1eb44f216e8bb420427aa16908e8af856dd08c01b116775bbd7c4c922a082b",
+    "CAUSAL008_REPORT.md": "328e592e10705c47487c3b7a849140ec0585905b333d7715a8269669bdc13b4f",
+    "CAUSAL008_RESULTS.json": "a0e457dd1617a90a7bd92a83b9072eff8c39a97986124183bbaf98021c70095b",
+    "CAUSAL008_STATUS.json": "2111385db69326901679b6d27c562353b390698078a5c6b2f233c1c1f310a1f9",
+    "INTEGRATION010_REPORT.md": "20b265caa4e7e946c602d9d8093987e9ef9bc0b028e58e33875cef10a4e642bf",
+    "NAV003_REPORT.md": "98c02ebab8b5375d606c440ee6cdd54b492ea6d82daff0e67caf2d52d86c4cd8",
+    "NAV004_REPORT.md": "0e074a3ffba76e232f2da93b3f5abfa0bcc32fa37bb83c37f74624afafe6e9c7",
+    "NAV005_REPORT.md": "15a8983b713dabdd9664fc5df65a52daf3c978db91b1a9f0c7e87eb27de96397",
+    "NAV006_REPORT.md": "734df914769504ad2cbfb84d71d625bedeab3d45ed5e458c45deda0654c52c1f",
+    "NAV006_STATUS.json": "5f57ed2b6a5c26b57b6af904d184b8122aa3e89ff4143fee718fe4a8cd82f4c9",
+    "REPAIR009B_REPORT.md": "bc3f33650b16a27d722817ca636cb6f47606174f9d0755ed40fc21d8b292e41c"
+  },
+  "local_project_source_inventory": {
+    "files": [
+      {
+        "path": "validation_005/src/causaveri_nav005/__init__.py",
+        "sha256": "832969c25b200bcbc61e460b251b1e9e604a1bafa7d10b22fa672d6f89989a76"
+      },
+      {
+        "path": "validation_005/src/causaveri_nav005/inventory.py",
+        "sha256": "9fcc240cc43580cc2d617c030705fed9d2717132791b69d5554bc4c83f26abb2"
+      },
+      {
+        "path": "validation_005/src/causaveri_nav005/runner.py",
+        "sha256": "23cc7668e549255cbaf80acb4d190dd1434da95847a3277609aa239a78bac3ab"
+      },
+      {
+        "path": "validation_006/src/causaveri_nav006/__init__.py",
+        "sha256": "50578d29450121a6ada1b53dc6761dbb64c9987c67b29886485572ddf2ccbe5c"
+      },
+      {
+        "path": "validation_006/src/causaveri_nav006/integration.py",
+        "sha256": "b821d1acfd40a106384c7376c4974da0a1d038f33b00a7fb04fbb1b25074acdf"
+      },
+      {
+        "path": "validation_006/src/causaveri_nav006/runner.py",
+        "sha256": "9ff3435ae74953e6cd8540abfe263deb8e753905bcf73cfe46e8eed0ec1ce642"
+      },
+      {
+        "path": "validation_007b/src/causaveri_nav007b/__init__.py",
+        "sha256": "2ac0fbe0cdd6d905bb03fa245b77647b8e660095a131f1618eb5ff687476344b"
+      },
+      {
+        "path": "validation_007b/src/causaveri_nav007b/runner.py",
+        "sha256": "a0f633f71b79b108fe002601b96f3a2f3c122086de9b4c7a019cdef125d05521"
+      },
+      {
+        "path": "validation_007b/src/causaveri_nav007b/tiles.py",
+        "sha256": "c3c58526b222a1a28099233a1f857b809987c74dee4855d205c4b057fe9ab9f5"
+      },
+      {
+        "path": "validation_008/src/causaveri_causal008/__init__.py",
+        "sha256": "a6928cd87ba0a19c4ab60e4271b985a35360d743932488119d647929a8f95cb7"
+      },
+      {
+        "path": "validation_008/src/causaveri_causal008/experiment.py",
+        "sha256": "f0743406795cbb744680d0236e7594adb2c020e6b0ceb423af1ca8dbde3c448e"
+      },
+      {
+        "path": "validation_008/src/causaveri_causal008/models.py",
+        "sha256": "9284382b3a7790c33051c11aaac02c85e3c0a05b71a6107ee0578fd66940cb6e"
+      },
+      {
+        "path": "validation_008/src/causaveri_causal008/simulator.py",
+        "sha256": "697409cbd931033c79117020a3c93c4c2fc89936a6133ba06580e1514ade4420"
+      },
+      {
+        "path": "validation_009/src/causaveri_plan009/__init__.py",
+        "sha256": "eadacd1cb5a34c4d194f4468aedc66073319091627f19954bc20f91b31fa1134"
+      },
+      {
+        "path": "validation_009/src/causaveri_plan009/planner.py",
+        "sha256": "28b7a83af388bc9793411e4294304f387f62a9c464562c04c937c1c279cbe081"
+      },
+      {
+        "path": "validation_009/src/causaveri_plan009/runner.py",
+        "sha256": "25851f45d03b1867342d619e59fae318318590f1cf3d94effdba898bbe1dfcc9"
+      },
+      {
+        "path": "validation_009b/src/causaveri_repair009b/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "validation_009b/src/causaveri_repair009b/recovery.py",
+        "sha256": "8987ad3c4a6eded20eb9223c069ddeed4038485629d0fd4c60e79978f821a159"
+      },
+      {
+        "path": "validation_010/src/causaveri_integrate010/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "validation_010/src/causaveri_integrate010/pipeline.py",
+        "sha256": "beeddee46a96fd9c8f26c3418e221f07d7e576eab7ad02a547cbce5ed15eca02"
+      },
+      {
+        "path": "validation_011/src/causaveri_bench011/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "validation_011/src/causaveri_bench011/bundle.py",
+        "sha256": "0b0a62bf1eedd493b0ca2901b89afe24f278b28161acb5c36347f94fb3f3fb43"
+      },
+      {
+        "path": "validation_011/src/causaveri_bench011/statistics.py",
+        "sha256": "efc7c849cfb316c37697c6c2aa898f65a76d45405ad7961add85d6a56595e2d5"
+      },
+      {
+        "path": "validation_011b/src/causaveri_audit011b/__init__.py",
+        "sha256": "7bba7725ee407508a730a58f62c33df5b920bbe15643b527453cae9a1d70cd9c"
+      },
+      {
+        "path": "validation_011b/src/causaveri_audit011b/doors.py",
+        "sha256": "59a52d03bcac49f758ab7f5edc82567f2b225747b5fd012fcb51ff1c9fcc9ddf"
+      },
+      {
+        "path": "validation_011b/src/causaveri_audit011b/runner.py",
+        "sha256": "90b55538dcf47c03d2e04f56757689bd19213b72127154a599e69d03a09f340b"
+      },
+      {
+        "path": "validation_012/src/causaveri_audit012/__init__.py",
+        "sha256": "ba6932ad16a8c559cab15bb3f206ba8cf9ad038ab3f401cf59a3c35f37dbfc8f"
+      },
+      {
+        "path": "validation_012/src/causaveri_audit012/audit.py",
+        "sha256": "e7b6bc4b28d71f0d84b19f335fabb8448ebb3a00d940ad610684a54ea95bd3fe"
+      }
+    ],
+    "missing_source_dirs": []
+  },
+  "references_last_checked": "2026-11-19"
+}

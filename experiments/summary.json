@@ -1,0 +1,32 @@
+{
+  "direct": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "successes": 4
+  },
+  "full": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "successes": 4
+  },
+  "no_causal": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "successes": 4
+  },
+  "no_memory": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "successes": 4
+  },
+  "no_uncertainty": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "successes": 4
+  }
+}

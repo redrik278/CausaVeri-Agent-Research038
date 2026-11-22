@@ -1,0 +1,412 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 3300007,
+    "policy": "six_screened_rgb",
+    "success": 1,
+    "steps": 20,
+    "terminated": 1,
+    "truncated": 0,
+    "requested_cap": 600,
+    "native_cap": 576,
+    "blocked_forward": 0,
+    "runtime_seconds": 0.125,
+    "model_calls": 3,
+    "model_cache_hits": 2637,
+    "model_cache_size": 3,
+    "verified_failures": 0,
+    "verified_successes": 2,
+    "visual_n": 20,
+    "visual_correct": 20,
+    "visual_front_accuracy": 1.0,
+    "observation": "RGB local image + mission + own action history",
+    "vlm_used_for_decision": false,
+    "identified_scm": false,
+    "roles": 6,
+    "out_of_support_counts": {
+      "untrained_object_color": 4
+    },
+    "prediction_count": 14,
+    "prediction_ood": 2,
+    "model_brier_supported": 0.0,
+    "adapted_brier_supported": 0.0,
+    "ended_by_deadlock": 0
+  },
+  "agent_status": {
+    "roles": [
+      "perception",
+      "spatial_memory",
+      "learned_dynamics",
+      "counterfactual_planning",
+      "verification",
+      "coordination"
+    ],
+    "perception_mode": "rgb",
+    "dynamics": {
+      "calls": 3,
+      "cache_hits": 2637,
+      "cache_size": 3,
+      "unsupported_counts": {
+        "untrained_object_color": 4
+      }
+    },
+    "verification": {
+      "verified": 2,
+      "successes": 2,
+      "failures": 0,
+      "unverifiable": 18
+    },
+    "recovery_events": {
+      "unsupported_prediction": 2,
+      "successful_toggle": 2
+    },
+    "front_exact_template_fraction": 1.0
+  },
+  "trajectory": [
+    {
+      "t": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 2,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 3,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 4,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 5,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 6,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 7,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 8,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 9,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 10,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 1.0,
+      "model_queried": true
+    },
+    {
+      "t": 11,
+      "action": 2,
+      "reason": "explore_frontier",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 0.777778,
+      "epistemic_sd": 0.3849,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.777778,
+      "model_queried": false
+    },
+    {
+      "t": 12,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 13,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 14,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 15,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 16,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 17,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 18,
+      "action": 1,
+      "reason": "navigate_goal_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 19,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.96875,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    }
+  ],
+  "prediction_diagnostics": [
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 5,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    },
+    {
+      "action": 2,
+      "predicted_probability": 0.777778,
+      "adapted_probability": 0.777778,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 5,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    }
+  ]
+}

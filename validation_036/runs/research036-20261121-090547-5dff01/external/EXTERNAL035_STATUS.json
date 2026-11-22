@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "state": "NOT_EVALUATED",
+  "independent_sources_verified": false,
+  "external_visual_generalization_supported": false,
+  "self_reported_sources": 0,
+  "n_images": 0,
+  "note": "No independent external annotated image dataset supplied"
+}

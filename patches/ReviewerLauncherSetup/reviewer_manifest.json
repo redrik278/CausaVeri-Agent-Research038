@@ -1,0 +1,35 @@
+{
+  "application": "CausaVeri desktop reviewer launcher",
+  "launcher_version": "048",
+  "project_root": "G:\\CausaVeri-Agent",
+  "research_freeze": "research038-20261121-120250-32b79e",
+  "original_app_modified": false,
+  "requires_local_model_installation": true,
+  "files": [
+    {
+      "name": "CausaVeri-START.cmd",
+      "sha256": "c57eaead50259f137f4d37ed546c0552cd0b7edd96d65e2dd47f325d3b62d2f4",
+      "bytes": 729
+    },
+    {
+      "name": "CausaVeri-STOP.cmd",
+      "sha256": "c15865e54979a523b45a836b9f5878f4976104bbe643a960238e0a07e3cae5ab",
+      "bytes": 629
+    },
+    {
+      "name": "Start-Reviewer.ps1",
+      "sha256": "65e57e724deafcbf7286d872ea3903e125f0afcf353ab46134d00403f00f1dcc",
+      "bytes": 2734
+    },
+    {
+      "name": "CausaVeri.ico",
+      "sha256": "2172f1a17d9b49f076f1ae8de78e304b8d0f3d41a93c49d294a7cbeb6627e9d4",
+      "bytes": 25434
+    },
+    {
+      "name": "README-REVIEWERS.txt",
+      "sha256": "1a3a7d877dfab9e6ac154b142dc5c3b75f129ddc7640e4f8eb6cec3edaa6831b",
+      "bytes": 2524
+    }
+  ]
+}

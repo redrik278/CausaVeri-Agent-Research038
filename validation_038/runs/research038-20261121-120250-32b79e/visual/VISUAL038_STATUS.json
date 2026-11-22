@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "independent_mechanism_claim": false,
+  "model_connected": true,
+  "policy_summary": {
+    "qwen_rgb_only": {
+      "episodes": 6,
+      "mean_actions": 81.5,
+      "success_rate": 0.16666666666666666,
+      "successes": 1
+    },
+    "qwen_rgb_with_guard": {
+      "episodes": 6,
+      "mean_actions": 80.83333333333333,
+      "success_rate": 0.16666666666666666,
+      "successes": 1
+    }
+  },
+  "qwen_only_action_calls": 489,
+  "qwen_only_episodes": 6,
+  "qwen_only_successes": 1,
+  "real_world_camera_claim": false,
+  "rgb_only_qwen_no_pose_or_symbolic_state": true,
+  "state": "EVALUATED",
+  "task_failures": []
+}

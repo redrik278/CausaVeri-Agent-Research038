@@ -1,0 +1,333 @@
+{
+  "summary": {
+    "env_id": "BabyAI-UnlockPickup-v0",
+    "seed": 51000,
+    "policy": "random",
+    "success": 0,
+    "steps": 35,
+    "total_reward": 0.0,
+    "vlm_calls": 0,
+    "invalid_model_actions": 0,
+    "repeated_observations": 18,
+    "runtime_seconds": 0.078,
+    "perception": "genuine_RGBImgPartialObsWrapper local view; LLM gets no global map",
+    "causal_planner_transferred": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 1,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 2,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 3,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 4,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 5,
+      "action": 3,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 6,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 8,
+      "action": 3,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 10,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 11,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 12,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 13,
+      "action": 3,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 14,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 15,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 16,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 18,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 19,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 20,
+      "action": 1,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 21,
+      "action": 4,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 22,
+      "action": 1,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 23,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 24,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 25,
+      "action": 3,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 26,
+      "action": 3,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 27,
+      "action": 1,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 28,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 29,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 30,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 31,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 32,
+      "action": 4,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 33,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    },
+    {
+      "step": 34,
+      "action": 1,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": null,
+      "model_response_excerpt": "",
+      "model_latency_seconds": 0
+    }
+  ]
+}

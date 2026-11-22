@@ -1,0 +1,43 @@
+{
+  "audit_date": "2026-11-19",
+  "scope": "Targeted non-systematic novelty scan of selected primary publication pages and one publisher abstract; not an exhaustive priority claim",
+  "sources": [
+    {
+      "id": "babyai2019", "title": "BabyAI: A Platform to Study the Sample Efficiency of Grounded Language Learning", "authors": "Chevalier-Boisvert et al.", "year": 2019, "venue": "ICLR", "url": "https://openreview.net/pdf?id=rJeXCo0cYX", "verified_source": "ICLR PDF/publisher listing", "relevance": "Pre-existing language-grounded BabyAI tasks and baselines", "priority": "benchmark foundation"
+    },
+    {
+      "id": "minigrid2023", "title": "Minigrid & Miniworld: Modular & Customizable Reinforcement Learning Environments for Goal-Oriented Tasks", "authors": "Chevalier-Boisvert et al.", "year": 2023, "venue": "NeurIPS Datasets and Benchmarks", "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/e8916198466e8ef218a2185a491b49fa-Abstract.html", "verified_source": "NeurIPS proceedings abstract", "relevance": "MiniGrid is an established customizable benchmark, not a new contribution", "priority": "benchmark foundation"
+    },
+    {
+      "id": "causalworld2021", "title": "CausalWorld: A Robotic Manipulation Benchmark for Causal Structure and Transfer Learning", "authors": "Ahmed et al.", "year": 2021, "venue": "ICLR", "url": "https://mlanthology.org/iclr/2021/ahmed2021iclr-causalworld/", "verified_source": "ICLR record", "relevance": "Controlled interventions and transfer benchmarking predate this project", "priority": "intervention benchmark"
+    },
+    {
+      "id": "cdl2022", "title": "Causal Dynamics Learning for Task-Independent State Abstraction", "authors": "Wang, Xiao, Xu, Zhu and Stone", "year": 2022, "venue": "ICML", "url": "https://proceedings.mlr.press/v162/wang22ae.html", "verified_source": "PMLR primary paper page", "relevance": "Causal dependency selection and generalization to unseen states are established", "priority": "critical causal baseline"
+    },
+    {
+      "id": "dreamerv3_2025", "title": "Mastering diverse control tasks through world models", "authors": "Hafner et al.", "year": 2025, "venue": "Nature", "url": "https://doi.org/10.1038/s41586-025-08744-2", "verified_source": "Nature article listing", "relevance": "Strong broader world-model reference, not automatically a feasible like-for-like baseline on RTX 5060", "priority": "world model context"
+    },
+    {
+      "id": "caasl2024", "title": "Amortized Active Causal Induction with Deep Reinforcement Learning", "authors": "Annadani, Tigas, Bauer and Foster", "year": 2024, "venue": "NeurIPS", "url": "https://papers.nips.cc/paper_files/paper/2024/hash/4e2c6423d724370b36c3a7612f25b78c-Abstract-Conference.html", "verified_source": "NeurIPS proceedings abstract", "relevance": "Adaptive intervention design is already studied", "priority": "active intervention baseline"
+    },
+    {
+      "id": "wm3c2025", "title": "Modeling Unseen Environments with Language-guided Composable Causal Components in Reinforcement Learning", "authors": "Xinyue Wang and Biwei Huang", "year": 2025, "venue": "ICLR", "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/79d86433c2acd12b6fa98553435d226e-Abstract-Conference.html", "verified_source": "ICLR proceedings abstract", "relevance": "Direct novelty challenge: language-guided compositional causal world modeling and adaptation", "priority": "critical comparison"
+    },
+    {
+      "id": "csr2025", "title": "Towards Generalizable Reinforcement Learning via Causality-Guided Self-Adaptive Representations", "authors": "Yang et al.", "year": 2025, "venue": "ICLR", "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/83c230118e9f6688ba8f20bfef99e6da-Abstract-Conference.html", "verified_source": "ICLR proceedings abstract", "relevance": "Causality-guided adaptation to changed environments is prior art", "priority": "critical shift comparison"
+    },
+    {
+      "id": "causaldreamer2025", "title": "Causal dreamer for partially observable model-based reinforcement learning", "authors": "Gao et al.", "year": 2025, "venue": "Neurocomputing 652:131012", "url": "https://www.sciencedirect.com/science/article/pii/S0925231225016844", "verified_source": "Publisher search extract; full text not accessible in this audit", "relevance": "Very close prior study: causal dynamics and counterfactual reasoning on partially observable RL including BabyAI", "priority": "CRITICAL direct baseline"
+    },
+    {
+      "id": "fioc2025", "title": "Learning Interactive World Model for Object-Centric Reinforcement Learning", "authors": "Fan Feng, Phillip Lippe and Sara Magliacane", "year": 2025, "venue": "NeurIPS", "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8187faaf6759ef6d4e93293339bc656e-Abstract-Conference.html", "verified_source": "NeurIPS proceedings abstract", "relevance": "Interaction-aware modular world modeling and hierarchical control are established", "priority": "critical world model comparison"
+    },
+    {
+      "id": "reflexion2023", "title": "Reflexion: Language Agents with Verbal Reinforcement Learning", "authors": "Shinn et al.", "year": 2023, "venue": "NeurIPS", "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html", "verified_source": "NeurIPS proceedings abstract", "relevance": "Memory and feedback-driven language-agent iteration are not automatically novel", "priority": "agent memory context"
+    },
+    {
+      "id": "voyager2024", "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models", "authors": "Guanzhi Wang et al.", "year": 2024, "venue": "Transactions on Machine Learning Research", "url": "https://ut-austin-rpl.github.io/publications/2024/03/14/wang-tmlr24-voyager/", "verified_source": "Author institution publication page", "relevance": "Self-evolving skills, feedback and embodied LLM agents predate this project", "priority": "agent integration context"
+    }
+  ],
+  "venue_quality_note": "A JCR Q1 label is year/category-specific and must be checked for the exact target journal in Clarivate JCR before submission; no target selected in this package. https://supportcenter.clarivate.com/s/article/Journal-Citation-Reports-Quartile-rankings-and-other-metrics?language=en_US"
+}

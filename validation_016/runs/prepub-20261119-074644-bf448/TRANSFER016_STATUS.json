@@ -1,0 +1,10 @@
+{
+  "babyai_detail": {
+    "completed": false,
+    "error": "ModuleNotFoundError: No module named 'causaveri_decision013'",
+    "traceback": "Traceback (most recent call last):\n  File \"G:\\CausaVeri-Agent\\validation_015\\src\\causaveri_prepub\\runner.py\", line 425, in run\n    transfer=run_babyai(root,run_id,args.babyai_seeds,args.babyai_train_seeds,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"G:\\CausaVeri-Agent\\validation_015\\src\\causaveri_prepub\\runner.py\", line 372, in run_babyai\n    from causaveri_adapt014.babyai_transfer import run as run_014,parse as parse_014\n  File \"G:\\CausaVeri-Agent\\validation_014\\src\\causaveri_adapt014\\babyai_transfer.py\", line 16, in <module>\n    from .experiment import json_out,csv_out,avg,cluster_ci\n  File \"G:\\CausaVeri-Agent\\validation_014\\src\\causaveri_adapt014\\experiment.py\", line 12, in <module>\n    from causaveri_decision013.mechanisms import RouteWorld,FAMILIES,mechanics_probability\nModuleNotFoundError: No module named 'causaveri_decision013'\n"
+  },
+  "completed": false,
+  "method_continuity_only": true,
+  "new_two_gate_weights_transferred": false
+}

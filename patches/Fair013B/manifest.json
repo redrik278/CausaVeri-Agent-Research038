@@ -1,0 +1,33 @@
+{
+  "patch": "013B",
+  "schema_version": 1,
+  "installer_sha256": "0d8b9b8363ea7f1181f4fda6823486914cbe70f7d20533928655cd494fd517f6",
+  "files": [
+    {
+      "path": "payload/validation_013b/docs/README.md",
+      "sha256": "ebbfca7e2bf284debdda1263f857c12310763c7debd109106ba3a2a4f1a23ca6"
+    },
+    {
+      "path": "payload/validation_013b/src/causaveri_fair013b/__init__.py",
+      "sha256": "bcdf378161253a4ebdfac5ff750b02e9be4ba81b7adfbc53e48ed48ceb6d5f33"
+    },
+    {
+      "path": "payload/validation_013b/src/causaveri_fair013b/experiment.py",
+      "sha256": "a52836eecf7e74817664d2d4761f6576c99d443f7bf8ffca75ca426ada7138cc"
+    },
+    {
+      "path": "payload/validation_013b/src/causaveri_fair013b/models.py",
+      "sha256": "fb595139b472b9f16a6e66ff053e76074d76cf07130c9ea1c4f5a93a211e0737"
+    },
+    {
+      "path": "payload/validation_013b/tests/test_fair013b.py",
+      "sha256": "d9d34778a427d56aded24a3d8aa620c5e3d1dbc5336bf682b7f31f6f64ae22f9"
+    }
+  ],
+  "additive": true,
+  "requires": [
+    "validation_013",
+    "validation_011b"
+  ],
+  "not_submission_ready": true
+}

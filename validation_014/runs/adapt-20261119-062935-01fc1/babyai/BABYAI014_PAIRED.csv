@@ -1,0 +1,17 @@
+action_override_delta,environment,regime,seed,steps_delta,success_delta
+0,BabyAI-Unlock-v0,normal,6400000,0,0
+0,BabyAI-Unlock-v0,normal,6400001,0,0
+0,BabyAI-Unlock-v0,normal,6400002,0,0
+0,BabyAI-Unlock-v0,normal,6400003,0,0
+1,BabyAI-Unlock-v0,valid_delayed_door,6400000,1,0
+1,BabyAI-Unlock-v0,valid_delayed_door,6400001,1,0
+0,BabyAI-Unlock-v0,valid_delayed_door,6400002,0,0
+1,BabyAI-Unlock-v0,valid_delayed_door,6400003,1,0
+0,BabyAI-UnlockPickup-v0,normal,6400000,0,0
+0,BabyAI-UnlockPickup-v0,normal,6400001,0,0
+0,BabyAI-UnlockPickup-v0,normal,6400002,0,0
+0,BabyAI-UnlockPickup-v0,normal,6400003,0,0
+1,BabyAI-UnlockPickup-v0,valid_delayed_door,6400000,1,0
+1,BabyAI-UnlockPickup-v0,valid_delayed_door,6400001,1,0
+1,BabyAI-UnlockPickup-v0,valid_delayed_door,6400002,1,0
+1,BabyAI-UnlockPickup-v0,valid_delayed_door,6400003,1,0

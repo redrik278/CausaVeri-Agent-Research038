@@ -1,0 +1,70 @@
+{
+  "patch": "Research036",
+  "installer_sha256": "80893a97e016c0bfbe85d9f81a0c4ea8bba80d680361ffa038a1f0a7ff4609cb",
+  "files": [
+    {
+      "path": "payload/validation_036/docs/PROTOCOL036.md",
+      "sha256": "b7fcf405027dc43ac09aa8f59f903e8ac36d97c1e3ed25ed77c22d6e74e331df"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/__init__.py",
+      "sha256": "c1d94986bdd42abb7a7c7a44e0513e32d683534a504c849bb5c795e0be737cd9"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/experiment.py",
+      "sha256": "cd5ac44357dcbf3e3d5d2348d7cb2811a445f2a22eeb27e40aa4e42d4c746b53"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/gates.py",
+      "sha256": "f86222f674267cba74b7338902dc5a59015aada4ebd23a21e4514947daa49585"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/main.py",
+      "sha256": "8f5eedc0df8bb90d2b566439475e6194b09806c617b696c71a9ec0bd61263f14"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/models.py",
+      "sha256": "36ed0f10bee9d5fbc57c713811e39173e3696820d692cb2814f1b3d630d957e0"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/physics.py",
+      "sha256": "60e45d8f707b7bf7506fe5faa7333b63ef94075c6b62fd9dc5d44379dbc62af6"
+    },
+    {
+      "path": "payload/validation_036/src/causaveri036/vision.py",
+      "sha256": "4f979e8a5eba78799613dd3c1a643f7ed757e852e86e9f855ae6bc8d0753938f"
+    },
+    {
+      "path": "payload/validation_036/tests/test_gates036.py",
+      "sha256": "af42c48c0ce39f45a1b6c44af415588ac6ae27936fa1743f3ddca318c604b7f7"
+    },
+    {
+      "path": "payload/validation_036/tests/test_models036.py",
+      "sha256": "9a57bcc116f08ca280b1b5aaa7a8628ce76496f420a0441b9ec456b0c1b7607f"
+    },
+    {
+      "path": "payload/validation_036/tests/test_native036.py",
+      "sha256": "529f5ac428df0866b938bf1d324c15d390c390b9e191aa9f15a18cb426b568cf"
+    },
+    {
+      "path": "payload/validation_036/tests/test_physics036.py",
+      "sha256": "f425b6cd61664cae5c67b95400e57054ff0f70e54c23c6117dcc583c336a964d"
+    },
+    {
+      "path": "payload/validation_036/tests/test_qwen_closedloop036.py",
+      "sha256": "5dc455d64bb6a05a2050e933796751fcbc623ce5763ada9de41617b7c971e349"
+    },
+    {
+      "path": "payload/validation_036/tests/test_runner036.py",
+      "sha256": "4e247244dd752466476828c620907382b22364b89053aa474e7b92fcc7d041f7"
+    },
+    {
+      "path": "payload/validation_036/tests/test_vision036.py",
+      "sha256": "7c76b7169e70dc695b124cc2edd906a917213fac02ed7f5313961dd3d4feb8de"
+    }
+  ],
+  "prior_sources_modified": false,
+  "previous_PPO_retrained": false,
+  "manuscript_generated": false,
+  "scientific_claims_guaranteed": false
+}

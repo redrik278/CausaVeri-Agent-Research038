@@ -1,0 +1,18 @@
+{
+  "completed": false,
+  "upstream_source": "https://github.com/lcswillems/rl-starter-files.git",
+  "upstream_commit": "317da04a9a6fb26506bbd7f6c7c7e10fc0de86e0",
+  "algorithm": "official_upstream_rl_starter_files_ppo",
+  "published_babyai_1_1_replication": false,
+  "matched_modified_mechanism_tasks": false,
+  "neural_agent_evaluated": false,
+  "network_permission": true,
+  "runs": [],
+  "limitations": [
+    "Upstream PPO includes two standard tasks and native two-route mechanism train/held-out task",
+    "Two-route PPO receives public symbolic egocentric observation, while CausaVeri has known layout/localization; not information matched",
+    "No matched neural-versus-CausaVeri superiority inference",
+    "Paper-specific BabyAI 1.1 IL/PPO baseline is a separate, version-locked legacy protocol"
+  ],
+  "blocked_reason": "torch_ac import failed after installation; inspect exact logs"
+}

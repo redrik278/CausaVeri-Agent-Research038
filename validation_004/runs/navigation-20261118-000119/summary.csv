@@ -1,0 +1,17 @@
+environment,policy,n,success_rate,avg_steps,avg_blocked_forward,deadlock_count,truncation_count
+BabyAI-GoToRedBallGrey-v0,intervention_model,12,1.0,6.583,0.0,0,0
+BabyAI-GoToRedBallGrey-v0,prerequisite_intervention,12,1.0,6.583,0.0,0,0
+BabyAI-GoToRedBallGrey-v0,prerequisite_map,12,1.0,6.583,0.0,0,0
+BabyAI-GoToRedBallGrey-v0,stateful_map,12,1.0,6.583,0.0,0,0
+BabyAI-GoToRedBallNoDists-v0,intervention_model,12,1.0,6.5,0.0,0,0
+BabyAI-GoToRedBallNoDists-v0,prerequisite_intervention,12,1.0,6.5,0.0,0,0
+BabyAI-GoToRedBallNoDists-v0,prerequisite_map,12,1.0,6.5,0.0,0,0
+BabyAI-GoToRedBallNoDists-v0,stateful_map,12,1.0,6.5,0.0,0,0
+BabyAI-Unlock-v0,intervention_model,12,0.666667,92.75,0.0,0,0
+BabyAI-Unlock-v0,prerequisite_intervention,12,0.833333,75.167,0.0,0,0
+BabyAI-Unlock-v0,prerequisite_map,12,0.833333,76.583,0.0,0,0
+BabyAI-Unlock-v0,stateful_map,12,0.666667,95.333,0.0,0,0
+BabyAI-UnlockPickup-v0,intervention_model,12,0.0,72.0,0.0,0,12
+BabyAI-UnlockPickup-v0,prerequisite_intervention,12,0.0,72.0,0.0,0,12
+BabyAI-UnlockPickup-v0,prerequisite_map,12,0.0,72.0,0.0,0,12
+BabyAI-UnlockPickup-v0,stateful_map,12,0.0,72.0,0.0,0,12

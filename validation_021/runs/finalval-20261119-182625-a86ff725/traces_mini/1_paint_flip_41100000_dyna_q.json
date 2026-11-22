@@ -1,0 +1,48 @@
+{
+  "decisions": [
+    {
+      "action": "move",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "short",
+      "pos": [
+        1,
+        3,
+        0
+      ],
+      "scores": {
+        "detour": 11.0,
+        "short": 11.0
+      },
+      "t": 0
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "short",
+      "pos": [
+        2,
+        2,
+        0
+      ],
+      "scores": {
+        "detour": 11.0,
+        "short": 7.0
+      },
+      "t": 4
+    }
+  ],
+  "feedback": [
+    {
+      "attempt_before": 0,
+      "elapsed": 0,
+      "gate": "short",
+      "opened": 1
+    }
+  ]
+}

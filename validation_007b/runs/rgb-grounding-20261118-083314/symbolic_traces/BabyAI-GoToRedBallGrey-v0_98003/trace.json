@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 98003,
+    "policy": "symbolic_inventory_map",
+    "success": 1,
+    "steps": 9,
+    "vlm_calls": 0,
+    "truncated": 0,
+    "runtime_seconds": 0.016
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier"
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier"
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 5,
+      "action": 0,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 8,
+      "action": 1,
+      "reason": "navigate_mission_target"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "run_id": "research037-20261121-103124-4f0aea",
+  "protocol": {
+    "repeats": 5,
+    "seeds": 10,
+    "budget": 110,
+    "bootstrap": 900,
+    "babyai_seeds": 3,
+    "intervention_seeds": 8,
+    "rgb_train": 9,
+    "qwen_seeds": 2,
+    "qwen_steps": 110,
+    "external_dataset": "",
+    "qwen_requested": true,
+    "training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+    "novel_rule_families": [
+      "cooldown_hazard",
+      "cross_probe",
+      "pulse_hold",
+      "two_cause"
+    ],
+    "native_test_seed_prefix": 370000000,
+    "visual_test_seed_prefix": 373000000,
+    "custom_rules_author_independent": false,
+    "no_hidden_mechanism_labels_to_planner": true,
+    "published_PPO_fully_matched": false,
+    "manuscript_in_scope": false,
+    "predeclared_before_evaluating_new_test_seeds": true
+  },
+  "stages": {
+    "prior_evidence_and_fairness": {
+      "completed": true,
+      "source_036_run": "research036-20261121-090547-5dff01",
+      "source_036_status_sha256": "6eb72421b641e906d277071115f37aa1123447546458bd95dc500a320e6a32a5",
+      "original_036_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+      "reused_prior_PPO": true,
+      "retrained_previous_PPO": false,
+      "published_PPO_observation_matched": false,
+      "neural42_is_small_hazard_predictor_not_published_PPO": true,
+      "matched_public_information_for_42_parameter_hazard_predictors": true,
+      "matched_neural_training_compute": false,
+      "published_benchmark_fairness_demonstrated": false,
+      "external_source_provenance_verified": false,
+      "external_independent_mechanism_design_verified": false
+    },
+    "new_mechanisms": {
+      "completed": true,
+      "native_policy_episodes": 1000,
+      "native_paired_settings": 200,
+      "babyai_policy_episodes": 75,
+      "new_procedural_rule_families": [
+        "cooldown_hazard",
+        "cross_probe",
+        "pulse_hold",
+        "two_cause"
+      ],
+      "matched_42_scalar_models": true,
+      "equal_functional_capacity_or_compute": false,
+      "developer_created_mechanisms": true,
+      "independent_external_benchmark": false,
+      "native_verifier_violations": 0,
+      "stats": {
+        "n_primary_matched_settings": 200,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic42",
+          "neural42",
+          "frozen42",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic42": {
+            "cost_delta": {
+              "mean": -1.115,
+              "repeat_cluster_ci95": [
+                -1.41,
+                -0.82
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neural42": {
+            "cost_delta": {
+              "mean": -58.445,
+              "repeat_cluster_ci95": [
+                -69.555,
+                -46.835
+              ]
+            },
+            "success_delta": {
+              "mean": 0.155,
+              "repeat_cluster_ci95": [
+                0.11,
+                0.195
+              ]
+            }
+          },
+          "frozen42": {
+            "cost_delta": {
+              "mean": -223.88,
+              "repeat_cluster_ci95": [
+                -224.365,
+                -223.375
+              ]
+            },
+            "success_delta": {
+              "mean": 0.75,
+              "repeat_cluster_ci95": [
+                0.75,
+                0.75
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": -69.9,
+              "repeat_cluster_ci95": [
+                -70.575,
+                -69.09
+              ]
+            },
+            "success_delta": {
+              "mean": 0.25,
+              "repeat_cluster_ci95": [
+                0.25,
+                0.25
+              ]
+            }
+          }
+        }
+      },
+      "babyai_stats": {
+        "n_primary_matched_settings": 15,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic42",
+          "neural42",
+          "frozen42",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic42": {
+            "cost_delta": {
+              "mean": -20.0,
+              "repeat_cluster_ci95": [
+                -57.6,
+                -1.0
+              ]
+            },
+            "success_delta": {
+              "mean": 0.06667,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.2
+              ]
+            }
+          },
+          "neural42": {
+            "cost_delta": {
+              "mean": -85.73333,
+              "repeat_cluster_ci95": [
+                -102.26667,
+                -54.4
+              ]
+            },
+            "success_delta": {
+              "mean": 0.26667,
+              "repeat_cluster_ci95": [
+                0.13333,
+                0.33333
+              ]
+            }
+          },
+          "frozen42": {
+            "cost_delta": {
+              "mean": -197.06667,
+              "repeat_cluster_ci95": [
+                -198.13333,
+                -195.33333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.66667,
+              "repeat_cluster_ci95": [
+                0.66667,
+                0.66667
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": -95.46667,
+              "repeat_cluster_ci95": [
+                -97.93333,
+                -92.66667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.33333,
+              "repeat_cluster_ci95": [
+                0.33333,
+                0.33333
+              ]
+            }
+          }
+        }
+      },
+      "policy_summary": {
+        "guarded": {
+          "episodes": 200,
+          "success_rate": 1,
+          "mean_actions": 27.535
+        },
+        "generic42": {
+          "episodes": 200,
+          "success_rate": 1,
+          "mean_actions": 28.65
+        },
+        "neural42": {
+          "episodes": 200,
+          "success_rate": 0.845,
+          "mean_actions": 51.88
+        },
+        "frozen42": {
+          "episodes": 200,
+          "success_rate": 0.25,
+          "mean_actions": 86.415
+        },
+        "heuristic": {
+          "episodes": 200,
+          "success_rate": 0.75,
+          "mean_actions": 42.435
+        }
+      }
+    },
+    "controlled_interventions": {
+      "completed": true,
+      "native_intervention_pairs": 80,
+      "positive_control_mean_effect": 1,
+      "negative_control_mean_effect": 0,
+      "positive_control_effect_detected": true,
+      "negative_control_unchanged": true,
+      "true_randomized_treatment_assignment": false,
+      "matched_seed_clone_comparison": true,
+      "mechanism_engineered_by_developer": true,
+      "independent_scm_identification": false,
+      "treatment": "wait N native steps after initial failed toggle, then retry"
+    },
+    "visual": {
+      "completed": true,
+      "qwen_requested": true,
+      "real_qwen_connected": true,
+      "qwen_runtime_error": null,
+      "policy_summary": {
+        "qwen_rgb_only": {
+          "episodes": 4,
+          "successes": 2,
+          "success_rate": 0.5,
+          "mean_steps": 57
+        },
+        "qwen_rgb_with_guard": {
+          "episodes": 4,
+          "successes": 1,
+          "success_rate": 0.25,
+          "mean_steps": 71.5
+        },
+        "qwen_semantic_rgb_template": {
+          "episodes": 4,
+          "successes": 2,
+          "success_rate": 0.5,
+          "mean_steps": 56
+        },
+        "renderer_rgb_template_only": {
+          "episodes": 4,
+          "successes": 2,
+          "success_rate": 0.5,
+          "mean_steps": 56
+        }
+      },
+      "qwen_only_successes": 2,
+      "qwen_only_action_calls": 514,
+      "qwen_semantic_action_changes": 0,
+      "qwen_guard_overrides": 89,
+      "template_supervised_on_renderer_labels": true,
+      "external_camera_generalization_tested": false,
+      "qwen_alone_not_credited_for_hybrid_successes": true
+    },
+    "external": {
+      "completed": true,
+      "state": "NOT_EVALUATED",
+      "independent_sources_verified": false,
+      "external_visual_generalization_supported": false,
+      "self_reported_sources": 0,
+      "n_images": 0,
+      "note": "No independent external annotated image dataset supplied"
+    }
+  },
+  "errors": {},
+  "execution_complete": true,
+  "all_objectives_supported": false,
+  "scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "scientific_gates": {
+    "better_than_capacity_count_matched_generic": true,
+    "better_than_simple_heuristic": true,
+    "better_than_frozen": true,
+    "qwen_only_autonomy_demonstrated": true,
+    "external_image_provenance_independently_verified": false,
+    "published_ppo_observation_and_budget_fair": false,
+    "structural_causal_model_identified": false,
+    "externally_independent_mechanisms": false,
+    "better_than_both_generic_and_heuristic": true,
+    "all_supported": false
+  }
+}

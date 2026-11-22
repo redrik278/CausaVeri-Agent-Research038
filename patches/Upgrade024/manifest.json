@@ -1,0 +1,59 @@
+{
+  "patch": "024",
+  "manifest_version": 1,
+  "installer_sha256": "f59a20b721abc5c69399f21d33c0701c593787a3b31618b314e5c238147851cf",
+  "files": [
+    {
+      "path": "payload/validation_024/docs/SCIENTIFIC_PROTOCOL024.md",
+      "sha256": "280afcb9f2627cee2d3102e54c11431a903f68e91c61e6757b49b318891f9276"
+    },
+    {
+      "path": "payload/validation_024/evidence/BABYAI022_EPISODES.csv",
+      "sha256": "afb8d31d96fa7beaa0b9034c7d66bebe69c362a8b543f9ee89ef8074cb723586"
+    },
+    {
+      "path": "payload/validation_024/evidence/EPISODES020.csv",
+      "sha256": "7cadfebfdb453757c3f82267a023c48fe021337dc75646c6b25fd71e29b8cc1a"
+    },
+    {
+      "path": "payload/validation_024/evidence/MINIGRID021_EPISODES.csv",
+      "sha256": "4d827c6e0fb5e88f70a8af4839dca29761f5398d7fdc82359d1575ce31bd0bd4"
+    },
+    {
+      "path": "payload/validation_024/evidence/PAIRED020.csv",
+      "sha256": "03178219ad95494f625276f51daa7b6af546fc07fd15f30ffa7e4d5d82b91ba3"
+    },
+    {
+      "path": "payload/validation_024/evidence/PREDICTION023_COMMON_HISTORY.csv",
+      "sha256": "09892988f643f8080f41473bd3c9059b268185a59ed03df29aac8cd4cfcd8464"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/__init__.py",
+      "sha256": "3c9de1fd9ad5d14401e4644b77951692086e6297509602cd7813d04af3296418"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/audit.py",
+      "sha256": "bdf3d6992dacaf8204f342e6a8d7625ae430b77f806876476e7a87888bba0639"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/baseline_env.py",
+      "sha256": "c85e57678a1eae7f19f0aae165e68cd8655fd14614b8346330a6609db1cc9c06"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/neural.py",
+      "sha256": "e76d5fdc035afa099a05cb58a03b039512345f6906721cca52dc03370086998f"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/run.py",
+      "sha256": "3aa9dacf57fea6df239855a737df8d93c4fb3df3560ec1225ac235e759110046"
+    },
+    {
+      "path": "payload/validation_024/src/causaveri_upgrade024/vision.py",
+      "sha256": "1087cb37ad736d5f4fb15e466743c85ab027fa822f1248c40236b3f82ead6d99"
+    },
+    {
+      "path": "payload/validation_024/tests/test_upgrade024.py",
+      "sha256": "9f9cc108c41a789d0d5075b308bd4937d8771729f74385997ddcfc50c756df43"
+    }
+  ]
+}

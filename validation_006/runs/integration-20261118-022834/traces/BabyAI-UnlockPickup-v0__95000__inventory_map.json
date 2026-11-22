@@ -1,0 +1,557 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 95000,
+    "policy": "inventory_map",
+    "success": 1,
+    "steps": 24,
+    "deadlock": 0,
+    "truncated": 0,
+    "terminated": 1,
+    "blocked_forward": 0,
+    "unchanged_views": 0,
+    "reward": 0.7,
+    "vlm_calls": 0,
+    "vlm_valid": 0,
+    "vlm_transport_errors": 0,
+    "vlm_evaluable": 0,
+    "vlm_front_matches_symbolic": 0,
+    "vlm_action_vetoes": 0,
+    "native_step_cap": 72,
+    "runtime_seconds": 0.078,
+    "public_symbolic_map": true,
+    "real_local_vlm_in_policy": false,
+    "learned_outcome_model": false,
+    "identified_structural_causal_model": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "explore_frontier",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        1,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        1,
+        4
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "explore_frontier",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        1,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        1,
+        4
+      ]
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        1,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        2,
+        4
+      ]
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        2,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        3,
+        4
+      ]
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        3,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 5,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        3
+      ]
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        3
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        2
+      ]
+    },
+    {
+      "step": 8,
+      "action": 3,
+      "planned_action": 3,
+      "reason": "pickup_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        2
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        2
+      ]
+    },
+    {
+      "step": 9,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        2
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        2
+      ]
+    },
+    {
+      "step": 10,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        2
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        2
+      ]
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        2
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        3
+      ]
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        3
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 13,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 14,
+      "action": 5,
+      "planned_action": 5,
+      "reason": "toggle_prerequisite_door",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 15,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_drop_site",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 16,
+      "action": 4,
+      "planned_action": 4,
+      "reason": "drop_prerequisite_key",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 17,
+      "action": 1,
+      "planned_action": 1,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        4,
+        4
+      ]
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        4,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        5,
+        4
+      ]
+    },
+    {
+      "step": 19,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        5,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        6,
+        4
+      ]
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        6,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        7,
+        4
+      ]
+    },
+    {
+      "step": 21,
+      "action": 0,
+      "planned_action": 0,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        7,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        7,
+        4
+      ]
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "planned_action": 2,
+      "reason": "navigate_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before_for_scoring_only": [
+        7,
+        4
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        7,
+        3
+      ]
+    },
+    {
+      "step": 23,
+      "action": 3,
+      "planned_action": 3,
+      "reason": "pickup_mission_target",
+      "vetoed": false,
+      "model_forward_prob": 0.0,
+      "model_disagreement": 0.0,
+      "vlm_front": null,
+      "vlm_valid": false,
+      "vlm_matches_symbolic": null,
+      "blocked_forward": false,
+      "reward": 0.7,
+      "oracle_pos_before_for_scoring_only": [
+        7,
+        3
+      ],
+      "oracle_pos_after_for_scoring_only": [
+        7,
+        3
+      ]
+    }
+  ]
+}

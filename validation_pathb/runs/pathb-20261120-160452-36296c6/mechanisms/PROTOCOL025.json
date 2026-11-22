@@ -1,0 +1,39 @@
+{
+  "engine": "minigrid",
+  "repeats": 5,
+  "seeds_per_repeat": 12,
+  "train_episodes_per_repeat": 35,
+  "budget": 110,
+  "rate": 0.55,
+  "families": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch",
+    "paint_original",
+    "paint_flip"
+  ],
+  "primary_families": [
+    "shift_attempt",
+    "shift_clock",
+    "ood_cooldown",
+    "ood_stochastic",
+    "ood_switch"
+  ],
+  "policies": [
+    "structured",
+    "generic",
+    "frozen",
+    "heuristic"
+  ],
+  "model_parameters_each": 8,
+  "heldout_independent_seed_space": true,
+  "native_minigrid_physics": true,
+  "access": "known route map and start pose + public observations and action history",
+  "no_hidden_mechanism_labels_to_policy": true,
+  "mechanism_identification": "explicit 4-hypothesis model comparison; not verified SCM identification",
+  "normalization": "failures cost steps + 2*budget",
+  "clustering": "repeat-only exploratory bootstrap",
+  "strong_published_neural_baseline": "not included in THIS mechanism arm"
+}

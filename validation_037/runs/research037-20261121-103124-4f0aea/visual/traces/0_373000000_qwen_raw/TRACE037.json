@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "controller": "qwen_rgb_only",
+    "env": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 373000000,
+    "success": 1,
+    "steps": 6,
+    "qwen_action_calls": 6,
+    "valid_qwen_actions": 6,
+    "invalid_qwen_actions": 0,
+    "transport_errors": 0,
+    "safety_overrides": 0,
+    "rgb_view_changes": 2,
+    "model_action_required_for_every_step": true,
+    "raw_qwen_only": true,
+    "symbolic_or_pose_policy_input": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": true,
+      "stuck_forward_streak": 0
+    },
+    {
+      "step": 1,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 1
+    },
+    {
+      "step": 2,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 2
+    },
+    {
+      "step": 3,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 3
+    },
+    {
+      "step": 4,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 4
+    },
+    {
+      "step": 5,
+      "proposed": 1,
+      "action": 1,
+      "override": false,
+      "rgb_changed": true,
+      "stuck_forward_streak": 0
+    }
+  ],
+  "sample_errors": []
+}

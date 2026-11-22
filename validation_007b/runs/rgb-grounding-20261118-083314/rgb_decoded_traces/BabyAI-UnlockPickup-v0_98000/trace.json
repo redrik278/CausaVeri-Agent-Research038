@@ -1,0 +1,230 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 98000,
+    "policy": "trained_rgb_tile_planner",
+    "success": 1,
+    "steps": 21,
+    "truncated": 0,
+    "terminated": 1,
+    "deadlock": 0,
+    "blocked_forward": 0,
+    "vlm_calls": 0,
+    "runtime_seconds": 0.063,
+    "observation_used_for_decision": "rendered RGB + mission + own action history",
+    "symbolic_input_at_test": false,
+    "training_uses_public_symbolic_labels": true
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 0,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 1,
+      "reason": "navigate_drop_site",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 4,
+      "reason": "drop_prerequisite_key",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 19,
+      "action": 1,
+      "reason": "navigate_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 20,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.7375
+    }
+  ]
+}

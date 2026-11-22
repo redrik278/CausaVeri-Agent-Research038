@@ -1,0 +1,124 @@
+{
+  "run_id": "phase2-20261120-184905-df3ef27",
+  "completed_execution": true,
+  "stages": {
+    "mechanisms": {
+      "completed": true,
+      "native_evidence": true,
+      "comparisons": {
+        "cost_delta_generic": {
+          "mean": 0.36333,
+          "ci95": [
+            0.05333,
+            0.84333
+          ]
+        },
+        "cost_delta_frozen": {
+          "mean": -32.31,
+          "ci95": [
+            -36.50333,
+            -28.22667
+          ]
+        },
+        "cost_delta_heuristic": {
+          "mean": -14.13667,
+          "ci95": [
+            -21.97,
+            -8.59
+          ]
+        },
+        "success_delta_generic": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "success_delta_frozen": {
+          "mean": 0.10667,
+          "ci95": [
+            0.09333,
+            0.12
+          ]
+        }
+      },
+      "model_sizes": {
+        "adaptive": 20,
+        "generic": 8
+      },
+      "file": "mechanisms/MECHANISM028_STATUS.json"
+    },
+    "neural": {
+      "completed": true,
+      "reused": true,
+      "matched_neural": false,
+      "file": "neural/NEURAL032_STATUS.json"
+    },
+    "vision": {
+      "completed": true,
+      "qwen_policy_successes": 0,
+      "qwen_only_n": 8,
+      "template_successes": 11,
+      "hybrid_accepted_qwen_actions": 0,
+      "file": "vision/VISION025_STATUS.json",
+      "blocker": null
+    }
+  },
+  "errors": {},
+  "publication_gate": "AUTHOR_REVIEW_NO_GO",
+  "proven_all_original_objectives": false,
+  "protocol": {
+    "stages": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "engine": "minigrid",
+    "mode": "all",
+    "train_test_separate_seed_prefixes": true,
+    "repeats": 5,
+    "seeds": 12,
+    "train_episodes_per_repeat": 35,
+    "budget": 110,
+    "babyai_seeds_per_repeat": 3,
+    "bootstrap": 700,
+    "qwen_episodes_per_environment_variant": 2,
+    "qwen_step_cap": 25,
+    "qwen_visual_variants": [
+      "original",
+      "lighting_shift",
+      "palette_shift"
+    ],
+    "neural_mode": "reuse",
+    "neural_seeds": 3,
+    "adaptive_parameter_count": 20,
+    "generic_parameter_count": 8,
+    "equal_capacity_comparison": false,
+    "no_privileged_hidden_mechanism_to_policy": true,
+    "public_map_and_start_pose": true,
+    "rgb_action_policy_is_separate_from_mechanism_world_model": true,
+    "predeclared_gate": "Online adaptation must beat generic and frozen on heldout; Qwen only success; capacity-and-observation matched neural; external vision; independently replicated causal identification.",
+    "not_claiming_automatic_scientific_success": true
+  },
+  "scientific_flags": {
+    "heldout_adaptive_beats_generic_on_cost": false,
+    "heldout_adaptive_does_not_reduce_success": true,
+    "online_adaptive_beats_frozen": true,
+    "paint_negative_control_passed": true,
+    "native_heldout_physics": true,
+    "qwen_only_autonomy_supported": false,
+    "external_visual_generalization_supported": false,
+    "formal_causal_identification_supported": false,
+    "neural_multi_seed_executed": true,
+    "fully_matched_published_neural_baseline": false,
+    "integrated_six_role_software": true,
+    "direct_rgb_to_mechanism_planner": false,
+    "capacity_matched_adaptive_vs_generic": false,
+    "all_objectives_achieved": false,
+    "publication_gate": "AUTHOR_REVIEW_NO_GO"
+  },
+  "output_inventory_count": 125
+}

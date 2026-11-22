@@ -1,0 +1,18 @@
+{
+  "patch": "009",
+  "completed": true,
+  "live_external_babyai": true,
+  "world_model_used_in_planner": true,
+  "model_selected_different_actions": true,
+  "three_step_information_macro": true,
+  "screened_vs_unmasked_common_steps": 995,
+  "screened_vs_unmasked_action_disagreements": 0,
+  "normal_and_custom_modified_door_mechanics": true,
+  "test_observation": "public MiniGrid symbolic partial encoding",
+  "fully_multimodal_six_agent_transfer": false,
+  "identified_causal_SCM": false,
+  "stochastic_individual_counterfactuals": false,
+  "published_baselines": false,
+  "calibrated_uncertainty": false,
+  "ready_for_submission": false
+}

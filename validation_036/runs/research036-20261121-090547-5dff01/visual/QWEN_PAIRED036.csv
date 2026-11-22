@@ -1,0 +1,9 @@
+environment,seed,controller,success,steps,qwen_calls,valid_qwen_actions,invalid_qwen_actions,rule_based_action_overrides,visual_changes,terminated,truncated,pose_or_symbolic_decision_input,raw_qwen_only,scientific_attribution
+BabyAI-GoToRedBallGrey-v0,363000000,qwen_rgb_history_only,0,64,64,64,0,0,5,0,1,False,True,Qwen-only decisions
+BabyAI-GoToRedBallGrey-v0,363000000,qwen_rgb_collision_guard,0,64,64,64,0,19,24,0,1,False,False,Hybrid successes not credited as Qwen-only
+BabyAI-GoToRedBallGrey-v0,363000347,qwen_rgb_history_only,0,64,64,64,0,0,1,0,1,False,True,Qwen-only decisions
+BabyAI-GoToRedBallGrey-v0,363000347,qwen_rgb_collision_guard,0,64,64,64,0,21,22,0,1,False,False,Hybrid successes not credited as Qwen-only
+BabyAI-Unlock-v0,363010000,qwen_rgb_history_only,0,110,110,110,0,0,0,0,0,False,True,Qwen-only decisions
+BabyAI-Unlock-v0,363010000,qwen_rgb_collision_guard,0,110,110,110,0,36,36,0,0,False,False,Hybrid successes not credited as Qwen-only
+BabyAI-Unlock-v0,363010347,qwen_rgb_history_only,0,110,110,110,0,0,5,0,0,False,True,Qwen-only decisions
+BabyAI-Unlock-v0,363010347,qwen_rgb_collision_guard,0,110,110,110,0,32,44,0,0,False,False,Hybrid successes not credited as Qwen-only

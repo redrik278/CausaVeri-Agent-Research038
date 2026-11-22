@@ -1,0 +1,29 @@
+{
+  "scope": "new developer-authored procedural rule families; not external independent benchmark",
+  "training_data": "immutable 034 intervention history audited in 036",
+  "test_rule_families": [
+    "cooldown_hazard",
+    "cross_probe",
+    "pulse_hold",
+    "two_cause"
+  ],
+  "repeat_clusters": 5,
+  "test_seeds_per_family_per_repeat": 10,
+  "budget": 110,
+  "test_seed_prefix": 370000000,
+  "babyai_seed_prefix": 371000000,
+  "policy_models": [
+    "guarded",
+    "generic42",
+    "neural42",
+    "frozen42",
+    "heuristic"
+  ],
+  "model_learned_scalars": 42,
+  "heuristic_included": true,
+  "predeclared_before_run": true,
+  "public_map_and_start_pose_available_to_all": true,
+  "physics_state_or_family_id_available_to_policy": false,
+  "identified_scm": false,
+  "external_benchmark_independent": false
+}

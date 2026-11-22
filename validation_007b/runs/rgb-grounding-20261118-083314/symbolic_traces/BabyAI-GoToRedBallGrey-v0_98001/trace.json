@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 98001,
+    "policy": "symbolic_inventory_map",
+    "success": 1,
+    "steps": 3,
+    "vlm_calls": 0,
+    "truncated": 0,
+    "runtime_seconds": 0.016
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 1,
+      "action": 1,
+      "reason": "navigate_mission_target"
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_mission_target"
+    }
+  ]
+}

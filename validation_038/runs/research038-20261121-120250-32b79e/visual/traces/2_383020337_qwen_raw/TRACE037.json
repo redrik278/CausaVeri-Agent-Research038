@@ -1,0 +1,901 @@
+{
+  "summary": {
+    "controller": "qwen_rgb_only",
+    "env": "BabyAI-GoToDoor-v0",
+    "seed": 383020337,
+    "success": 0,
+    "steps": 110,
+    "qwen_action_calls": 110,
+    "valid_qwen_actions": 110,
+    "invalid_qwen_actions": 0,
+    "transport_errors": 0,
+    "safety_overrides": 0,
+    "rgb_view_changes": 0,
+    "model_action_required_for_every_step": true,
+    "raw_qwen_only": true,
+    "symbolic_or_pose_policy_input": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 1
+    },
+    {
+      "step": 1,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 2
+    },
+    {
+      "step": 2,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 3
+    },
+    {
+      "step": 3,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 4
+    },
+    {
+      "step": 4,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 5
+    },
+    {
+      "step": 5,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 6
+    },
+    {
+      "step": 6,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 7
+    },
+    {
+      "step": 7,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 8
+    },
+    {
+      "step": 8,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 9
+    },
+    {
+      "step": 9,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 10
+    },
+    {
+      "step": 10,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 11
+    },
+    {
+      "step": 11,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 12
+    },
+    {
+      "step": 12,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 13
+    },
+    {
+      "step": 13,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 14
+    },
+    {
+      "step": 14,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 15
+    },
+    {
+      "step": 15,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 16
+    },
+    {
+      "step": 16,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 17
+    },
+    {
+      "step": 17,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 18
+    },
+    {
+      "step": 18,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 19
+    },
+    {
+      "step": 19,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 20
+    },
+    {
+      "step": 20,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 21
+    },
+    {
+      "step": 21,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 22
+    },
+    {
+      "step": 22,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 23
+    },
+    {
+      "step": 23,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 24
+    },
+    {
+      "step": 24,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 25
+    },
+    {
+      "step": 25,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 26
+    },
+    {
+      "step": 26,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 27
+    },
+    {
+      "step": 27,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 28
+    },
+    {
+      "step": 28,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 29
+    },
+    {
+      "step": 29,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 30
+    },
+    {
+      "step": 30,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 31
+    },
+    {
+      "step": 31,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 32
+    },
+    {
+      "step": 32,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 33
+    },
+    {
+      "step": 33,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 34
+    },
+    {
+      "step": 34,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 35
+    },
+    {
+      "step": 35,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 36
+    },
+    {
+      "step": 36,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 37
+    },
+    {
+      "step": 37,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 38
+    },
+    {
+      "step": 38,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 39
+    },
+    {
+      "step": 39,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 40
+    },
+    {
+      "step": 40,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 41
+    },
+    {
+      "step": 41,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 42
+    },
+    {
+      "step": 42,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 43
+    },
+    {
+      "step": 43,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 44
+    },
+    {
+      "step": 44,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 45
+    },
+    {
+      "step": 45,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 46
+    },
+    {
+      "step": 46,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 47
+    },
+    {
+      "step": 47,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 48
+    },
+    {
+      "step": 48,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 49
+    },
+    {
+      "step": 49,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 50
+    },
+    {
+      "step": 50,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 51
+    },
+    {
+      "step": 51,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 52
+    },
+    {
+      "step": 52,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 53
+    },
+    {
+      "step": 53,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 54
+    },
+    {
+      "step": 54,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 55
+    },
+    {
+      "step": 55,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 56
+    },
+    {
+      "step": 56,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 57
+    },
+    {
+      "step": 57,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 58
+    },
+    {
+      "step": 58,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 59
+    },
+    {
+      "step": 59,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 60
+    },
+    {
+      "step": 60,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 61
+    },
+    {
+      "step": 61,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 62
+    },
+    {
+      "step": 62,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 63
+    },
+    {
+      "step": 63,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 64
+    },
+    {
+      "step": 64,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 65
+    },
+    {
+      "step": 65,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 66
+    },
+    {
+      "step": 66,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 67
+    },
+    {
+      "step": 67,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 68
+    },
+    {
+      "step": 68,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 69
+    },
+    {
+      "step": 69,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 70
+    },
+    {
+      "step": 70,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 71
+    },
+    {
+      "step": 71,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 72
+    },
+    {
+      "step": 72,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 73
+    },
+    {
+      "step": 73,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 74
+    },
+    {
+      "step": 74,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 75
+    },
+    {
+      "step": 75,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 76
+    },
+    {
+      "step": 76,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 77
+    },
+    {
+      "step": 77,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 78
+    },
+    {
+      "step": 78,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 79
+    },
+    {
+      "step": 79,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 80
+    },
+    {
+      "step": 80,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 81
+    },
+    {
+      "step": 81,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 82
+    },
+    {
+      "step": 82,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 83
+    },
+    {
+      "step": 83,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 84
+    },
+    {
+      "step": 84,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 85
+    },
+    {
+      "step": 85,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 86
+    },
+    {
+      "step": 86,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 87
+    },
+    {
+      "step": 87,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 88
+    },
+    {
+      "step": 88,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 89
+    },
+    {
+      "step": 89,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 90
+    },
+    {
+      "step": 90,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 91
+    },
+    {
+      "step": 91,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 92
+    },
+    {
+      "step": 92,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 93
+    },
+    {
+      "step": 93,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 94
+    },
+    {
+      "step": 94,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 95
+    },
+    {
+      "step": 95,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 96
+    },
+    {
+      "step": 96,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 97
+    },
+    {
+      "step": 97,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 98
+    },
+    {
+      "step": 98,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 99
+    },
+    {
+      "step": 99,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 100
+    },
+    {
+      "step": 100,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 101
+    },
+    {
+      "step": 101,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 102
+    },
+    {
+      "step": 102,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 103
+    },
+    {
+      "step": 103,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 104
+    },
+    {
+      "step": 104,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 105
+    },
+    {
+      "step": 105,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 106
+    },
+    {
+      "step": 106,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 107
+    },
+    {
+      "step": 107,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 108
+    },
+    {
+      "step": 108,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 109
+    },
+    {
+      "step": 109,
+      "proposed": 2,
+      "action": 2,
+      "override": false,
+      "rgb_changed": false,
+      "stuck_forward_streak": 110
+    }
+  ],
+  "sample_errors": []
+}

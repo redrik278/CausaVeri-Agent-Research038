@@ -1,0 +1,41 @@
+{
+  "completed": true,
+  "qwen_enabled": true,
+  "new_family_rgb_evaluated": true,
+  "rgb_policy_uses_known_map_and_start_pose": true,
+  "rgb_decoder_renderer_supervised": true,
+  "external_visual_generalization": false,
+  "raw_qwen_task_success": false,
+  "qwen_action_changes": 0,
+  "qwen_only_episode_successes": 0,
+  "qwen_only_action_calls": 348,
+  "qwen_accepted_actions": 0,
+  "qwen_available": true,
+  "qwen_runtime_blocker": null,
+  "n_rgb_episodes": 75,
+  "qwen_only_episodes": 4,
+  "qwen_only_evaluated": true,
+  "policy_summaries": {
+    "rgb_generic20": {
+      "episodes": 30,
+      "success_rate": 1,
+      "mean_steps": 26.766666666666666,
+      "wrong_rgb_outcomes": 0,
+      "missing_rgb_outcomes": 0
+    },
+    "rgb_guarded": {
+      "episodes": 30,
+      "success_rate": 1,
+      "mean_steps": 26.833333333333332,
+      "wrong_rgb_outcomes": 0,
+      "missing_rgb_outcomes": 0
+    },
+    "rgb_qwen_guarded": {
+      "episodes": 15,
+      "success_rate": 1,
+      "mean_steps": 26.266666666666666,
+      "wrong_rgb_outcomes": 0,
+      "missing_rgb_outcomes": 0
+    }
+  }
+}

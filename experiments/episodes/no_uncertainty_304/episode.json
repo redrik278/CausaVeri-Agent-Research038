@@ -1,0 +1,500 @@
+{
+  "outcome": {
+    "seed": 304,
+    "mode": "no_uncertainty",
+    "success": 1,
+    "steps": 15,
+    "runtime_seconds": 6.208,
+    "VLM_calls": 4,
+    "perception_mode": "real_local_VLM",
+    "total_reward": 0.86
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "belief": {
+        "x": 0,
+        "y": 3,
+        "key_x": 1,
+        "key_y": 2,
+        "has_key": 0,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "up",
+      "reason": "find_key",
+      "uncertainty": 0.056306831948129125,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_000.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_000.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_000.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "VLM_plus_RGB_guard",
+        "vlm_observation": {
+          "x": 0,
+          "y": 3,
+          "key_x": 1,
+          "key_y": 2,
+          "door_open": 0,
+          "key_color": 0
+        },
+        "vlm_rgb_disagreement": true
+      },
+      "approved": true
+    },
+    {
+      "step": 1,
+      "belief": {
+        "x": 0,
+        "y": 1,
+        "key_x": 1,
+        "key_y": 1,
+        "has_key": 0,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "right",
+      "reason": "find_key",
+      "uncertainty": 0.05938062218792238,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_001.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_001.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_001.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 2,
+      "belief": {
+        "x": 1,
+        "y": 1,
+        "key_x": 1,
+        "key_y": 1,
+        "has_key": 0,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "pickup",
+      "reason": "pickup",
+      "uncertainty": 0.07304373724817702,
+      "risk": 0.0,
+      "event": "key_picked",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_002.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_002.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_002.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 3,
+      "belief": {
+        "x": 1,
+        "y": 1,
+        "key_x": 1,
+        "key_y": 1,
+        "has_key": 1,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "down",
+      "reason": "approach_door",
+      "uncertainty": 0.039119945741911896,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_003.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_003.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_003.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "key_picked",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 4,
+      "belief": {
+        "x": 2,
+        "y": 3,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "up",
+      "reason": "approach_door",
+      "uncertainty": 0.021606490501179042,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_004.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_004.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_004.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "VLM_plus_RGB_guard",
+        "vlm_observation": {
+          "x": 2,
+          "y": 3,
+          "key_x": 2,
+          "key_y": 3,
+          "door_open": 0,
+          "key_color": 0
+        },
+        "vlm_rgb_disagreement": true
+      },
+      "approved": true
+    },
+    {
+      "step": 5,
+      "belief": {
+        "x": 1,
+        "y": 1,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "down",
+      "reason": "approach_door",
+      "uncertainty": 0.02004933308317088,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_005.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_005.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_005.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 6,
+      "belief": {
+        "x": 1,
+        "y": 2,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "right",
+      "reason": "approach_door",
+      "uncertainty": 0.013975424859373694,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_006.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_006.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_006.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 7,
+      "belief": {
+        "x": 2,
+        "y": 2,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 0,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "unlock",
+      "reason": "unlock",
+      "uncertainty": 0.00931694990624913,
+      "risk": 0.0,
+      "event": "door_unlocked",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_007.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_007.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_007.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 8,
+      "belief": {
+        "x": 2,
+        "y": 3,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "up",
+      "reason": "reach_goal",
+      "uncertainty": 0.03108882231265994,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_008.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_008.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_008.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "door_unlocked",
+        "perception_mode": "VLM_plus_RGB_guard",
+        "vlm_observation": {
+          "x": 2,
+          "y": 3,
+          "key_x": 2,
+          "key_y": 3,
+          "door_open": 1,
+          "key_color": 0
+        },
+        "vlm_rgb_disagreement": true
+      },
+      "approved": true
+    },
+    {
+      "step": 9,
+      "belief": {
+        "x": 2,
+        "y": 1,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "down",
+      "reason": "reach_goal",
+      "uncertainty": 0.061813574820477904,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_009.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_009.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_009.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 10,
+      "belief": {
+        "x": 2,
+        "y": 2,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "right",
+      "reason": "reach_goal",
+      "uncertainty": 0.01816207893141947,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_010.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_010.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_010.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 11,
+      "belief": {
+        "x": 3,
+        "y": 2,
+        "key_x": 2,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "right",
+      "reason": "reach_goal",
+      "uncertainty": 0.02185018433687816,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_011.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_011.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_011.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 12,
+      "belief": {
+        "x": 4,
+        "y": 3,
+        "key_x": 5,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "up",
+      "reason": "reach_goal",
+      "uncertainty": 0.09432948643701995,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_012.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_012.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_012.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "VLM_plus_RGB_guard",
+        "vlm_observation": {
+          "x": 4,
+          "y": 3,
+          "key_x": 5,
+          "key_y": 3,
+          "door_open": 1,
+          "key_color": 0
+        },
+        "vlm_rgb_disagreement": true
+      },
+      "approved": true
+    },
+    {
+      "step": 13,
+      "belief": {
+        "x": 4,
+        "y": 1,
+        "key_x": 5,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "down",
+      "reason": "reach_goal",
+      "uncertainty": 0.08159086409086154,
+      "risk": 0.0,
+      "event": "moved",
+      "reward": -0.01,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_013.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_013.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_013.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    },
+    {
+      "step": 14,
+      "belief": {
+        "x": 4,
+        "y": 2,
+        "key_x": 5,
+        "key_y": 3,
+        "has_key": 1,
+        "door_open": 1,
+        "at_goal": 0,
+        "key_color": 0
+      },
+      "action": "right",
+      "reason": "reach_goal",
+      "uncertainty": 0.022438186696393768,
+      "risk": 0.0,
+      "event": "goal_reached",
+      "reward": 1.0,
+      "evidence": {
+        "image_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_014.png",
+        "audio_path": "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\audio_014.wav",
+        "video_reference": [
+          "G:\\CausaVeri-Agent\\experiments\\episodes\\no_uncertainty_304\\frame_014.png"
+        ],
+        "instruction": "Find the colored key, unlock the door, reach the green goal.",
+        "audio_event": "silence",
+        "perception_mode": "temporally_propagated_RGB_guard"
+      },
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "source_evaluation_statuses": [
+    {
+      "path": "validation_024\\evalfix_runs\\evalfix-20261120-132629-22552\\NEURAL024_EVALFIX_STATUS.json",
+      "status_sha256": "1df686ed46202b2697287bf812cc30307dd4159624754e094ea938b8e1b7444b",
+      "reported_completed": true
+    }
+  ],
+  "prior_ppo_weights_modified_or_retrained": false,
+  "prior_ppo_fairness_metadata": {
+    "same_task": true,
+    "same_observations": false,
+    "same_budget": false,
+    "published_algorithm_replication": true,
+    "identical_action_interface": false,
+    "independent_seeds": true,
+    "checkpoint_provenance": true
+  },
+  "published_neural_baseline_fairly_matched": false,
+  "new_42_scalar_neural_hazard_predictor_is_not_published_ppo": true,
+  "blocker_for_scientific_comparison": "Prior PPO used partial symbolic views and different learning budget; local known-map planning has different information. Fair published neural-agent superiority requires a new observation/budget-matched implementation and external validation."
+}

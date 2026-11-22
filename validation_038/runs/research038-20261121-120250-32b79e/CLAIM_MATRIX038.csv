@@ -1,0 +1,11 @@
+claim,state,evidence,limitations
+Online mixture vs generic42,SUPPORTED_ON_LOCKED_INTERNAL_BENCHMARK,native/NATIVE038_STATUS.json; evidence/PRIOR037_ROBUSTNESS038.json,"Parameter-count matched only; custom rules, known map, exploratory repeat intervals, multiple comparisons"
+Online mixture vs heuristic,SUPPORTED_ON_LOCKED_INTERNAL_BENCHMARK,native/NATIVE038_STATUS.json,Success penalties may dominate; consult penalty sweep and leave-family-out
+Online mixture vs frozen,SUPPORTED_ON_LOCKED_INTERNAL_BENCHMARK,native/NATIVE038_STATUS.json,Frozen policy failures incur declared penalty
+Controlled intervention responses,SUPPORTED_ENGINEERED_PHYSICS,causal/CAUSAL038_STATUS.json,Not full SCM discovery or independent design
+Unknown SCM identification,NOT_ESTABLISHED,causal/CAUSAL038_STATUS.json,Closed-set interventional fingerprints cannot identify a general SCM
+Qwen-only RGB navigation,LIMITED_SUCCESS,visual/VISUAL038_STATUS.json,Official MiniGrid RGB simulation; check per-task counts and long-horizon failures
+Independent external camera generalization,NOT_ESTABLISHED,external/EXTERNAL035_STATUS.json,Requires independent real camera labels and human provenance confirmation
+Independently authored causal-mechanism tests,NOT_ESTABLISHED,native/LOCKED_PROTOCOL038.json,"Farama tasks are official navigation benchmarks, not new causal gate-rule definitions"
+Fair published PPO comparison,NOT_ESTABLISHED,fairness/FAIRNESS037_STATUS.json,Previous PPO information access and training budgets unmatched
+Full six-role agentic autonomy,NOT_ESTABLISHED,visual/VISUAL038_STATUS.json,Prior role-level integration != end-to-end autonomous success on independent tasks

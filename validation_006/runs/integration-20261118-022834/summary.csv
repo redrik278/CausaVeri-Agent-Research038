@@ -1,0 +1,10 @@
+blocked_forwards,environment,mean_runtime_seconds,mean_steps,n,policy,success_rate,vlm_calls,vlm_evaluable,vlm_front_matches_symbolic
+0,BabyAI-GoToRedBallGrey-v0,0.021,5.333,3,inventory_map,1.0,0,0,0
+0,BabyAI-GoToRedBallGrey-v0,0.015,5.333,3,outcome_ensemble,1.0,0,0,0
+0,BabyAI-GoToRedBallGrey-v0,1.532,5.333,3,outcome_ensemble_vlm,1.0,4,2,0
+0,BabyAI-Unlock-v0,0.49,64.0,3,inventory_map,1.0,0,0,0
+0,BabyAI-Unlock-v0,1.375,64.0,3,outcome_ensemble,1.0,0,0,0
+0,BabyAI-Unlock-v0,2.771,64.0,3,outcome_ensemble_vlm,1.0,23,20,9
+0,BabyAI-UnlockPickup-v0,0.052,21.0,3,inventory_map,1.0,0,0,0
+0,BabyAI-UnlockPickup-v0,0.156,21.0,3,outcome_ensemble,1.0,0,0,0
+0,BabyAI-UnlockPickup-v0,1.188,21.0,3,outcome_ensemble_vlm,1.0,22,17,3

@@ -1,0 +1,17 @@
+controller,env,seed,success,steps,qwen_semantic_calls,qwen_changed_actions,qwen_errors,test_time_symbolic_input,template_uses_training_symbolic_labels,raw_qwen_only,qwen_action_calls,valid_qwen_actions,invalid_qwen_actions,transport_errors,safety_overrides,rgb_view_changes,model_action_required_for_every_step,symbolic_or_pose_policy_input
+renderer_rgb_template_only,BabyAI-GoToRedBallGrey-v0,373000000,1,2,0,0,0,False,True,False,,,,,,,,
+qwen_rgb_only,BabyAI-GoToRedBallGrey-v0,373000000,1,6,,,,,,True,6,6,0,0,0,2,True,False
+qwen_rgb_with_guard,BabyAI-GoToRedBallGrey-v0,373000000,0,64,,,,,,False,64,64,0,0,20,23,True,False
+qwen_semantic_rgb_template,BabyAI-GoToRedBallGrey-v0,373000000,1,2,1,0,0,False,True,False,,,,,,,,
+renderer_rgb_template_only,BabyAI-GoToRedBallGrey-v0,373000337,1,2,0,0,0,False,True,False,,,,,,,,
+qwen_rgb_only,BabyAI-GoToRedBallGrey-v0,373000337,1,2,,,,,,True,2,2,0,0,0,2,True,False
+qwen_rgb_with_guard,BabyAI-GoToRedBallGrey-v0,373000337,1,2,,,,,,False,2,2,0,0,0,2,True,False
+qwen_semantic_rgb_template,BabyAI-GoToRedBallGrey-v0,373000337,1,2,1,0,0,False,True,False,,,,,,,,
+renderer_rgb_template_only,BabyAI-Unlock-v0,373010000,0,110,0,0,0,False,True,False,,,,,,,,
+qwen_rgb_only,BabyAI-Unlock-v0,373010000,0,110,,,,,,True,110,110,0,0,0,34,True,False
+qwen_rgb_with_guard,BabyAI-Unlock-v0,373010000,0,110,,,,,,False,110,110,0,0,36,38,True,False
+qwen_semantic_rgb_template,BabyAI-Unlock-v0,373010000,0,110,12,0,0,False,True,False,,,,,,,,
+renderer_rgb_template_only,BabyAI-Unlock-v0,373010337,0,110,0,0,0,False,True,False,,,,,,,,
+qwen_rgb_only,BabyAI-Unlock-v0,373010337,0,110,,,,,,True,110,110,0,0,0,5,True,False
+qwen_rgb_with_guard,BabyAI-Unlock-v0,373010337,0,110,,,,,,False,110,110,0,0,33,42,True,False
+qwen_semantic_rgb_template,BabyAI-Unlock-v0,373010337,0,110,11,0,0,False,True,False,,,,,,,,

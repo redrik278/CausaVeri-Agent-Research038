@@ -1,0 +1,86 @@
+{
+  "candidate_families_developer_authored": true,
+  "completed": true,
+  "developer_known_ground_truth_not_passed_to_policy": true,
+  "eight_minus_zero_effects": {
+    "cooldown_hazard": 1,
+    "cross_probe": 0,
+    "pulse_hold": -0.16,
+    "two_cause": 0
+  },
+  "families": [
+    "cooldown_hazard",
+    "cross_probe",
+    "pulse_hold",
+    "two_cause"
+  ],
+  "formal_unknown_scm_identified": false,
+  "identification_claim": "closed-set intervention response characterization only",
+  "matched_seed_groups": 100,
+  "native_intervention_trials": 300,
+  "negative_controls_included": true,
+  "not_randomized_population_trial": true,
+  "outcomes": {
+    "cooldown_hazard": {
+      "0": {
+        "n": 25,
+        "open_rate": 0
+      },
+      "4": {
+        "n": 25,
+        "open_rate": 1
+      },
+      "8": {
+        "n": 25,
+        "open_rate": 1
+      }
+    },
+    "cross_probe": {
+      "0": {
+        "n": 25,
+        "open_rate": 0
+      },
+      "4": {
+        "n": 25,
+        "open_rate": 0
+      },
+      "8": {
+        "n": 25,
+        "open_rate": 0
+      }
+    },
+    "pulse_hold": {
+      "0": {
+        "n": 25,
+        "open_rate": 0.52
+      },
+      "4": {
+        "n": 25,
+        "open_rate": 0.24
+      },
+      "8": {
+        "n": 25,
+        "open_rate": 0.36
+      }
+    },
+    "two_cause": {
+      "0": {
+        "n": 25,
+        "open_rate": 0
+      },
+      "4": {
+        "n": 25,
+        "open_rate": 0
+      },
+      "8": {
+        "n": 25,
+        "open_rate": 0
+      }
+    }
+  },
+  "waits": [
+    0,
+    4,
+    8
+  ]
+}

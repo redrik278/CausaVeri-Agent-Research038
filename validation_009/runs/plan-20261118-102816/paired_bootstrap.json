@@ -1,0 +1,172 @@
+[
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "policy": "screened_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "regime": "normal",
+    "policy": "unmasked_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "policy": "screened_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "delayed_door",
+    "policy": "unmasked_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "policy": "screened_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "policy": "unmasked_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 0.0,
+    "ci_steps": [
+      0.0,
+      0.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "policy": "screened_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 4.0,
+    "ci_steps": [
+      4.0,
+      4.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "delayed_door",
+    "policy": "unmasked_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 4.0,
+    "ci_steps": [
+      4.0,
+      4.0
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "policy": "screened_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 2.5,
+    "ci_steps": [
+      2.0,
+      3.5
+    ],
+    "exploratory": true
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "policy": "unmasked_risk",
+    "n": 4,
+    "delta_success": 0.0,
+    "ci_success": [
+      0.0,
+      0.0
+    ],
+    "delta_steps": 2.5,
+    "ci_steps": [
+      2.0,
+      3.5
+    ],
+    "exploratory": true
+  }
+]

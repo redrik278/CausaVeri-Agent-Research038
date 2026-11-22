@@ -1,0 +1,59 @@
+{
+  "completed": true,
+  "vlm_backend": "real_local_llama_cpp_qwen3vl",
+  "model_id": "G:\\CausaVeri-Agent\\models\\Qwen3-VL-4B-Q4\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+  "rgb_only_policy": true,
+  "symbolic_observations_sent_to_model": false,
+  "heldout_seed_disjoint": true,
+  "calibration_model_trained": false,
+  "n_grounding_calls": 72,
+  "n_action_calls": 60,
+  "available": true,
+  "renderer_variants": [
+    "original",
+    "lighting_shift",
+    "palette_shift"
+  ],
+  "n_grounding_cases": 12,
+  "grounding_by_variant": {
+    "original": {
+      "full": {
+        "n": 12,
+        "accuracy": 0.25,
+        "valid": 12
+      },
+      "crop": {
+        "n": 12,
+        "accuracy": 0.5,
+        "valid": 12
+      }
+    },
+    "lighting_shift": {
+      "full": {
+        "n": 12,
+        "accuracy": 0.1667,
+        "valid": 12
+      },
+      "crop": {
+        "n": 12,
+        "accuracy": 0.3333,
+        "valid": 12
+      }
+    },
+    "palette_shift": {
+      "full": {
+        "n": 12,
+        "accuracy": 0.0833,
+        "valid": 12
+      },
+      "crop": {
+        "n": 12,
+        "accuracy": 0.4167,
+        "valid": 12
+      }
+    }
+  },
+  "n_action_episodes": 4,
+  "action_successes": 0,
+  "action_errors": 0
+}

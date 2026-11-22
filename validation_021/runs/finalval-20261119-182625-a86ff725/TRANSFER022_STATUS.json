@@ -1,0 +1,56 @@
+{
+  "completed": true,
+  "identity_violations": 0,
+  "metrics": {
+    "cost_delta_dyna": {
+      "mean": 1.56,
+      "repeat_ci95_exploratory": [
+        0.37333,
+        3.01333
+      ]
+    },
+    "cost_delta_generic": {
+      "mean": 2.92,
+      "repeat_ci95_exploratory": [
+        1.18667,
+        4.65333
+      ]
+    },
+    "cost_delta_heuristic": {
+      "mean": -15.493333333333334,
+      "repeat_ci95_exploratory": [
+        -29.56,
+        -2.24
+      ]
+    },
+    "success_delta_generic": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "native_babyai": true,
+  "paired_settings": 75,
+  "per_family": [
+    {
+      "cost_delta_generic": 2.36,
+      "family": "ood_cooldown",
+      "n": 25
+    },
+    {
+      "cost_delta_generic": 0.52,
+      "family": "ood_stochastic",
+      "n": 25
+    },
+    {
+      "cost_delta_generic": 5.88,
+      "family": "shift_clock",
+      "n": 25
+    }
+  ],
+  "policy_episodes": 525,
+  "symbolic_egocentric_observation_not_rgb": true,
+  "trained_checkpoint_reused_directly_from_mini": true
+}

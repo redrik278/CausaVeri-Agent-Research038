@@ -1,0 +1,29 @@
+{
+  "patch": "011B",
+  "name": "CausaVeri-Agent-Validity011B",
+  "installer_sha256": "11d90eaf2911079210fbdc8ba50fab84399d0467fbbfe0211ce4bea48cb14224",
+  "files": [
+    {
+      "path": "payload/validation_011b/docs/README.md",
+      "sha256": "21c32f99a436a741bff6ff7cb59b8cef6d1c28495bb2f462dd2d380859492667"
+    },
+    {
+      "path": "payload/validation_011b/src/causaveri_audit011b/__init__.py",
+      "sha256": "7bba7725ee407508a730a58f62c33df5b920bbe15643b527453cae9a1d70cd9c"
+    },
+    {
+      "path": "payload/validation_011b/src/causaveri_audit011b/doors.py",
+      "sha256": "59a52d03bcac49f758ab7f5edc82567f2b225747b5fd012fcb51ff1c9fcc9ddf"
+    },
+    {
+      "path": "payload/validation_011b/src/causaveri_audit011b/runner.py",
+      "sha256": "90b55538dcf47c03d2e04f56757689bd19213b72127154a599e69d03a09f340b"
+    },
+    {
+      "path": "payload/validation_011b/tests/test_audit011b.py",
+      "sha256": "874aa2a04717a7b768a62d25c72a4d1f1bdba0ccf8ba2b0a8d70f98b0fe6e558"
+    }
+  ],
+  "preserve_existing": true,
+  "requires_prior": "009B+010+011"
+}

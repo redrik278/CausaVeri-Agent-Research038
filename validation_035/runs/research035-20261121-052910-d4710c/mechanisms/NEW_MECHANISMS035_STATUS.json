@@ -1,0 +1,226 @@
+{
+  "completed": true,
+  "family_names": [
+    "refractory_wait",
+    "pulse_window",
+    "cross_gate_probe"
+  ],
+  "new_mechanism_definitions_introduced_in_this_package": true,
+  "mechanism_families_not_in_earlier_034_benchmark": true,
+  "independent_of_research_development_process": false,
+  "custom_native_action_gate_overlay": true,
+  "native_simulator_engine": "minigrid",
+  "native_door_identity_preserved": true,
+  "prior_training_records_reused": true,
+  "train_model_parameters": {
+    "guarded": 42,
+    "generic20": 20,
+    "mlp20": 20,
+    "guarded20": 20,
+    "frozen": 42,
+    "heuristic": 0
+  },
+  "same_number_trainable_parameters_all_arms": false,
+  "pretrained_feedback_counts": {
+    "0": 95,
+    "1": 85,
+    "2": 93,
+    "3": 84,
+    "4": 89
+  },
+  "policy_access": "known map and starting pose, public history/outcomes",
+  "n_episode_rows": 900,
+  "n_modified_babyai_rows": 90,
+  "n_matched_settings": 150,
+  "mini": {
+    "n_primary_matched_settings": 150,
+    "n_repeat_clusters": 5,
+    "arms": [
+      "guarded",
+      "generic20",
+      "mlp20",
+      "guarded20",
+      "frozen",
+      "heuristic"
+    ],
+    "comparisons": {
+      "generic20": {
+        "cost_delta": {
+          "mean": -5.41333,
+          "repeat_cluster_ci95": [
+            -16.72,
+            0.46
+          ]
+        },
+        "success_delta": {
+          "mean": 0.02,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.06
+          ]
+        }
+      },
+      "mlp20": {
+        "cost_delta": {
+          "mean": -60.88,
+          "repeat_cluster_ci95": [
+            -75.07333,
+            -44.07333
+          ]
+        },
+        "success_delta": {
+          "mean": 0.16667,
+          "repeat_cluster_ci95": [
+            0.1,
+            0.22
+          ]
+        }
+      },
+      "guarded20": {
+        "cost_delta": {
+          "mean": -9.28,
+          "repeat_cluster_ci95": [
+            -24.42667,
+            -1.63333
+          ]
+        },
+        "success_delta": {
+          "mean": 0.02667,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.08
+          ]
+        }
+      },
+      "frozen": {
+        "cost_delta": {
+          "mean": -198.24,
+          "repeat_cluster_ci95": [
+            -198.46,
+            -198.02
+          ]
+        },
+        "success_delta": {
+          "mean": 0.66667,
+          "repeat_cluster_ci95": [
+            0.66667,
+            0.66667
+          ]
+        }
+      },
+      "heuristic": {
+        "cost_delta": {
+          "mean": -96.54667,
+          "repeat_cluster_ci95": [
+            -96.98667,
+            -96.19333
+          ]
+        },
+        "success_delta": {
+          "mean": 0.33333,
+          "repeat_cluster_ci95": [
+            0.33333,
+            0.33333
+          ]
+        }
+      }
+    }
+  },
+  "babyai": {
+    "n_primary_matched_settings": 15,
+    "n_repeat_clusters": 5,
+    "arms": [
+      "guarded",
+      "generic20",
+      "mlp20",
+      "guarded20",
+      "frozen",
+      "heuristic"
+    ],
+    "comparisons": {
+      "generic20": {
+        "cost_delta": {
+          "mean": 0.33333,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.8
+          ]
+        },
+        "success_delta": {
+          "mean": 0.0,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "mlp20": {
+        "cost_delta": {
+          "mean": -85.13333,
+          "repeat_cluster_ci95": [
+            -103.0,
+            -52.2
+          ]
+        },
+        "success_delta": {
+          "mean": 0.26667,
+          "repeat_cluster_ci95": [
+            0.13333,
+            0.33333
+          ]
+        }
+      },
+      "guarded20": {
+        "cost_delta": {
+          "mean": -2.0,
+          "repeat_cluster_ci95": [
+            -2.53333,
+            -1.46667
+          ]
+        },
+        "success_delta": {
+          "mean": 0.0,
+          "repeat_cluster_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "frozen": {
+        "cost_delta": {
+          "mean": -197.26667,
+          "repeat_cluster_ci95": [
+            -198.53333,
+            -196.2
+          ]
+        },
+        "success_delta": {
+          "mean": 0.66667,
+          "repeat_cluster_ci95": [
+            0.66667,
+            0.66667
+          ]
+        }
+      },
+      "heuristic": {
+        "cost_delta": {
+          "mean": -95.06667,
+          "repeat_cluster_ci95": [
+            -97.13333,
+            -93.06667
+          ]
+        },
+        "success_delta": {
+          "mean": 0.33333,
+          "repeat_cluster_ci95": [
+            0.33333,
+            0.33333
+          ]
+        }
+      }
+    }
+  },
+  "frozen_versus_structured_model_valid": true,
+  "mlp_neural_predictor_not_published_ppo_agent": true,
+  "scm_causal_identification": false
+}

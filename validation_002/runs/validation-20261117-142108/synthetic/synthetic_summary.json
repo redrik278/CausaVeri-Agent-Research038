@@ -1,0 +1,133 @@
+{
+  "description": "Matched synthetic KeyDoor world. Baseline direct planner includes hand-coded 6x5 map rules; not a published agent benchmark. All numeric comparisons are reference RGB unless noted.",
+  "eval_seeds": 24,
+  "live_vlm_seeds": 2,
+  "modes": {
+    "normal:direct": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_runtime_seconds": 2.2747916666666668
+    },
+    "normal:masked_full": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_runtime_seconds": 2.5917499999999998
+    },
+    "normal:unmasked_dynamics": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_runtime_seconds": 2.6523333333333334
+    },
+    "normal:no_memory": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_runtime_seconds": 2.534708333333333
+    },
+    "normal:no_uncertainty": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.0,
+      "mean_runtime_seconds": 2.704416666666667
+    },
+    "jam:direct": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.458333333333334,
+      "mean_runtime_seconds": 2.4940833333333337
+    },
+    "jam:masked_full": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.458333333333334,
+      "mean_runtime_seconds": 3.324125
+    },
+    "jam:unmasked_dynamics": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.458333333333334,
+      "mean_runtime_seconds": 3.699875
+    },
+    "jam:no_memory": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.458333333333334,
+      "mean_runtime_seconds": 3.4935000000000005
+    },
+    "jam:no_uncertainty": {
+      "n": 24,
+      "success_rate": 1.0,
+      "mean_steps": 10.458333333333334,
+      "mean_runtime_seconds": 3.40775
+    }
+  },
+  "paired_differences": {
+    "normal:masked_minus_direct": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "normal:masked_minus_unmasked_dynamics": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "normal:masked_minus_no_memory": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "normal:masked_minus_no_uncertainty": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "jam:masked_minus_direct": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "jam:masked_minus_unmasked_dynamics": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "jam:masked_minus_no_memory": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "jam:masked_minus_no_uncertainty": {
+      "paired_n": 24,
+      "mean_difference_A_minus_B": 0.0,
+      "bootstrap_95pct_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

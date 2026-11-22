@@ -1,0 +1,27 @@
+{
+  "repeats": 5,
+  "seeds": 10,
+  "budget": 110,
+  "bootstrap": 900,
+  "babyai_seeds": 3,
+  "intervention_seeds": 8,
+  "rgb_train": 9,
+  "qwen_seeds": 2,
+  "qwen_steps": 110,
+  "external_dataset": "",
+  "qwen_requested": true,
+  "training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+  "novel_rule_families": [
+    "cooldown_hazard",
+    "cross_probe",
+    "pulse_hold",
+    "two_cause"
+  ],
+  "native_test_seed_prefix": 370000000,
+  "visual_test_seed_prefix": 373000000,
+  "custom_rules_author_independent": false,
+  "no_hidden_mechanism_labels_to_planner": true,
+  "published_PPO_fully_matched": false,
+  "manuscript_in_scope": false,
+  "predeclared_before_evaluating_new_test_seeds": true
+}

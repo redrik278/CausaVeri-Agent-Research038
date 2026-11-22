@@ -1,0 +1,2540 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 91010,
+    "policy": "random",
+    "success": 0,
+    "steps": 140,
+    "blocked_forward": 1,
+    "repeat_observation": 84,
+    "vlm_calls": 0,
+    "time_seconds": 0.094,
+    "unique_visited_positions": 11,
+    "cause_model_used": 0,
+    "map_source": "none",
+    "privileged_oracle_used_for_action_selection": false,
+    "full_six_agent_controller_transferred": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 1,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 2,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 3,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 4,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 6,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 7,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 8,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 10,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 11,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 12,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 13,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 14,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 15,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 16,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 17,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 19,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 21,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 22,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 23,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 24,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 25,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 26,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 27,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 28,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        9,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 29,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 30,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 31,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 32,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 33,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 34,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 35,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 36,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 37,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 38,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 39,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 40,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        10,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        10,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 42,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 43,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 44,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 45,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        16
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 46,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 47,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 48,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 49,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 50,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 51,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 52,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 53,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 54,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 55,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 56,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 57,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 58,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 59,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 60,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 61,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 62,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 63,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 64,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 65,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 66,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 67,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 68,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 69,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 70,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 71,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 72,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 73,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 74,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 75,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 76,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 77,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 78,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 79,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        13,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 80,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 81,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 82,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 83,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 84,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 85,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        11,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 86,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 87,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 88,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 89,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 90,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 91,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 92,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 93,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 94,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 95,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 96,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        17
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 97,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        17
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 98,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 99,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 100,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 101,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 102,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 103,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 104,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 105,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        16
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 106,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        16
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 107,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 3,
+      "oracle_action_blocked": true,
+      "belief_pos": null
+    },
+    {
+      "step": 108,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 3,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 109,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 110,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 111,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 112,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        11,
+        15
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 2,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 113,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        15
+      ],
+      "oracle_pos_after": [
+        11,
+        15
+      ],
+      "oracle_dir_before": 2,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 114,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        15
+      ],
+      "oracle_pos_after": [
+        11,
+        15
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 115,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        15
+      ],
+      "oracle_pos_after": [
+        11,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 116,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        11,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 117,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 118,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 119,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 120,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        12,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 121,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        12,
+        15
+      ],
+      "oracle_pos_after": [
+        13,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 122,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        15
+      ],
+      "oracle_pos_after": [
+        13,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 123,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        15
+      ],
+      "oracle_pos_after": [
+        13,
+        15
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 124,
+      "action": 2,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        15
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 125,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 126,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 127,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 128,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 129,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 130,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 131,
+      "action": 5,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 132,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 133,
+      "action": 4,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 134,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 135,
+      "action": 0,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 136,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 0,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 137,
+      "action": 1,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 0,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 138,
+      "action": 3,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    },
+    {
+      "step": 139,
+      "action": 6,
+      "reason": "random",
+      "reward": 0.0,
+      "oracle_pos_before": [
+        13,
+        16
+      ],
+      "oracle_pos_after": [
+        13,
+        16
+      ],
+      "oracle_dir_before": 1,
+      "oracle_dir_after": 1,
+      "oracle_action_blocked": false,
+      "belief_pos": null
+    }
+  ]
+}

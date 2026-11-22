@@ -1,0 +1,92 @@
+{
+  "patch": "024R-RENDER",
+  "run_id": "renderfix-20261120-110540-25412",
+  "completed": false,
+  "trained": true,
+  "evaluated": false,
+  "preflight": {
+    "cuda_available": true,
+    "torch_version": "2.11.0+cu128",
+    "environments": {
+      "CausaVeri-MechTrain024-v0": {
+        "reset": true,
+        "step": true,
+        "observation_keys": [
+          "direction",
+          "image",
+          "mission"
+        ]
+      },
+      "CausaVeri-MechHeldout024-v0": {
+        "reset": true,
+        "step": true,
+        "observation_keys": [
+          "direction",
+          "image",
+          "mission"
+        ]
+      }
+    }
+  },
+  "original_two_standard_baselines_reused": true,
+  "original_ppo_code_unmodified": true,
+  "original_environment_code_unmodified": true,
+  "input_neural_run": "upgrade024-20261120-085359-cb2fe6",
+  "original_neural_status": "G:\\CausaVeri-Agent\\validation_024\\runs\\upgrade024-20261120-085359-cb2fe6\\neural\\NEURAL024_STATUS.json",
+  "train_environment": "CausaVeri-MechTrain024-v0",
+  "heldout_environment": "CausaVeri-MechHeldout024-v0",
+  "frames_target": 80000,
+  "eval_episodes_target": 40,
+  "seed": 1,
+  "comparison_not_fully_observation_or_training_budget_matched": true,
+  "scientific_gate": "NO_GENERAL_CAUSAL_SUPERIORITY",
+  "upstream_commit": "317da04a9a6fb26506bbd7f6c7c7e10fc0de86e0",
+  "model": "CV024_RenderCompat_Mech_seed1_-25412",
+  "train_command": [
+    "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from causaveri_neural024_renderfix.compat import register; register(); import runpy; runpy.run_module('scripts.train',run_name='__main__')",
+    "--algo",
+    "ppo",
+    "--env",
+    "CausaVeri-MechTrain024-v0",
+    "--model",
+    "CV024_RenderCompat_Mech_seed1_-25412",
+    "--frames",
+    "80000",
+    "--procs",
+    "1",
+    "--recurrence",
+    "4",
+    "--seed",
+    "1",
+    "--save-interval",
+    "10"
+  ],
+  "train_result": {
+    "returncode": 0,
+    "log": "G:\\CausaVeri-Agent\\validation_024\\renderfix_runs\\renderfix-20261120-110540-25412\\train_native_mechanism.log"
+  },
+  "eval_command": [
+    "G:\\CausaVeri-Agent\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from causaveri_neural024_renderfix.compat import register; register(); import runpy; runpy.run_module('scripts.evaluate',run_name='__main__')",
+    "--env",
+    "CausaVeri-MechHeldout024-v0",
+    "--model",
+    "CV024_RenderCompat_Mech_seed1_-25412",
+    "--episodes",
+    "40",
+    "--procs",
+    "1",
+    "--memory",
+    "--argmax",
+    "--seed",
+    "924001"
+  ],
+  "eval_result": {
+    "returncode": 1,
+    "log": "G:\\CausaVeri-Agent\\validation_024\\renderfix_runs\\renderfix-20261120-110540-25412\\evaluate_heldout_mechanism.log"
+  },
+  "blocker": "RuntimeError: Held-out evaluation failed; inspect evaluate_heldout_mechanism.log"
+}

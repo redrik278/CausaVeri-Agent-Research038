@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "source_036_run": "research036-20261121-090547-5dff01",
+  "source_036_status_sha256": "6eb72421b641e906d277071115f37aa1123447546458bd95dc500a320e6a32a5",
+  "original_036_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "reused_prior_PPO": true,
+  "retrained_previous_PPO": false,
+  "published_PPO_observation_matched": false,
+  "neural42_is_small_hazard_predictor_not_published_PPO": true,
+  "matched_public_information_for_42_parameter_hazard_predictors": true,
+  "matched_neural_training_compute": false,
+  "published_benchmark_fairness_demonstrated": false,
+  "external_source_provenance_verified": false,
+  "external_independent_mechanism_design_verified": false
+}

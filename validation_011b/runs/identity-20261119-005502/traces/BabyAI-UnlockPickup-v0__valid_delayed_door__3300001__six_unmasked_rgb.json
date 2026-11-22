@@ -1,0 +1,556 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "valid_delayed_door",
+    "seed": 3300001,
+    "policy": "six_unmasked_rgb",
+    "success": 1,
+    "steps": 25,
+    "terminated": 1,
+    "truncated": 0,
+    "requested_cap": 600,
+    "native_cap": 72,
+    "blocked_forward": 0,
+    "runtime_seconds": 0.11,
+    "model_calls": 7,
+    "model_cache_hits": 2930,
+    "model_cache_size": 7,
+    "verified_failures": 2,
+    "verified_successes": 4,
+    "visual_n": 25,
+    "visual_correct": 25,
+    "visual_front_accuracy": 1.0,
+    "observation": "RGB local image + mission + own action history",
+    "vlm_used_for_decision": false,
+    "identified_scm": false,
+    "roles": 6,
+    "out_of_support_counts": {
+      "untrained_object_color": 17,
+      "unknown_held_key_color": 4,
+      "unknown_front_type": 1
+    },
+    "prediction_count": 18,
+    "prediction_ood": 6,
+    "model_brier_supported": 0.05041155144033333,
+    "adapted_brier_supported": 0.05041155144033333,
+    "ended_by_deadlock": 0,
+    "toggle_actions": 3,
+    "toggle_success_effects": 1,
+    "n_grid_doors_open": 1,
+    "n_verifier_doors_open": 0,
+    "n_verifier_doors": 0,
+    "n_verifier_doors_missing": 0,
+    "verifier_identity_preserved": true,
+    "initial_verifier_refs": 0,
+    "post_install_verifier_refs": 0,
+    "simulator_injected_toggle_attempts": 3,
+    "simulator_injected_failures": 2,
+    "opened_tracked_door_without_success": 0,
+    "valid_for_delayed_door_benchmark": true
+  },
+  "agent_status": {
+    "roles": [
+      "perception",
+      "spatial_memory",
+      "learned_dynamics",
+      "counterfactual_planning",
+      "verification",
+      "coordination"
+    ],
+    "perception_mode": "rgb",
+    "dynamics": {
+      "calls": 7,
+      "cache_hits": 2930,
+      "cache_size": 7,
+      "unsupported_counts": {
+        "untrained_object_color": 17,
+        "unknown_held_key_color": 4,
+        "unknown_front_type": 1
+      }
+    },
+    "verification": {
+      "verified": 6,
+      "successes": 4,
+      "failures": 2,
+      "unverifiable": 19
+    },
+    "recovery_events": {
+      "unsupported_prediction": 6,
+      "failed_toggle": 2,
+      "successful_toggle": 1
+    },
+    "front_exact_template_fraction": 1.0
+  },
+  "trajectory": [
+    {
+      "t": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 1,
+      "action": 0,
+      "reason": "navigate_prerequisite_key",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 2,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 3,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 4,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 0.904762,
+      "epistemic_sd": 0.164957,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.904762,
+      "model_queried": true
+    },
+    {
+      "t": 5,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 6,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 7,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 8,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 9,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 10,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 11,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 12,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": 0.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.0,
+      "model_queried": true
+    },
+    {
+      "t": 13,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": 0.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.0,
+      "model_queried": false
+    },
+    {
+      "t": 14,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 0.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.0,
+      "model_queried": false
+    },
+    {
+      "t": 15,
+      "action": 1,
+      "reason": "navigate_drop_site",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 16,
+      "action": 4,
+      "reason": "drop_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 0.222222,
+      "epistemic_sd": 0.3849,
+      "unsupported": [],
+      "adapted_probability": 0.222222,
+      "model_queried": true
+    },
+    {
+      "t": 17,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 18,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 0.777778,
+      "epistemic_sd": 0.3849,
+      "unsupported": [
+        "untrained_object_color"
+      ],
+      "adapted_probability": 0.777778,
+      "model_queried": false
+    },
+    {
+      "t": 19,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 20,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 21,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 22,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": 1.0,
+      "epistemic_sd": 0.0,
+      "unsupported": [],
+      "adapted_probability": 1.0,
+      "model_queried": false
+    },
+    {
+      "t": 23,
+      "action": 1,
+      "reason": "navigate_mission_target",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 24,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "actual_effect_scoring_only": true,
+      "reward": 0.6875,
+      "predicted_probability": 0.5,
+      "epistemic_sd": 0.5,
+      "unsupported": [
+        "unknown_front_type"
+      ],
+      "adapted_probability": 0.5,
+      "model_queried": false
+    }
+  ],
+  "prediction_diagnostics": [
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 3,
+      "predicted_probability": 0.904762,
+      "adapted_probability": 0.904762,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 5,
+      "predicted_probability": 0.0,
+      "adapted_probability": 0.0,
+      "actual_effect_offline": 0,
+      "unsupported": true
+    },
+    {
+      "action": 5,
+      "predicted_probability": 0.0,
+      "adapted_probability": 0.0,
+      "actual_effect_offline": 0,
+      "unsupported": true
+    },
+    {
+      "action": 5,
+      "predicted_probability": 0.0,
+      "adapted_probability": 0.0,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    },
+    {
+      "action": 4,
+      "predicted_probability": 0.222222,
+      "adapted_probability": 0.222222,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 0.777778,
+      "adapted_probability": 0.777778,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 2,
+      "predicted_probability": 1.0,
+      "adapted_probability": 1.0,
+      "actual_effect_offline": 1,
+      "unsupported": false
+    },
+    {
+      "action": 3,
+      "predicted_probability": 0.5,
+      "adapted_probability": 0.5,
+      "actual_effect_offline": 1,
+      "unsupported": true
+    }
+  ],
+  "intervention_diagnostic": {
+    "before": {
+      "n_grid_doors": 1,
+      "n_verifier_doors": 0,
+      "n_verifier_doors_still_in_grid": 0,
+      "n_verifier_doors_open": 0,
+      "n_grid_doors_open": 0,
+      "n_injected_toggle_attempts": 0,
+      "n_injected_failures": 0
+    },
+    "immediately_after_install": {
+      "n_grid_doors": 1,
+      "n_verifier_doors": 0,
+      "n_verifier_doors_still_in_grid": 0,
+      "n_verifier_doors_open": 0,
+      "n_grid_doors_open": 0,
+      "n_injected_toggle_attempts": 0,
+      "n_injected_failures": 0
+    },
+    "after_episode": {
+      "n_grid_doors": 1,
+      "n_verifier_doors": 0,
+      "n_verifier_doors_still_in_grid": 0,
+      "n_verifier_doors_open": 0,
+      "n_grid_doors_open": 1,
+      "n_injected_toggle_attempts": 3,
+      "n_injected_failures": 2
+    },
+    "note": "Offline simulator identity inspection; never an agent input"
+  }
+}

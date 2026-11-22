@@ -1,0 +1,119 @@
+{
+  "run_id": "research034-20261120-203642-f53375",
+  "execution_complete": false,
+  "stages": {
+    "offline_replay": {
+      "completed": true,
+      "n_predictions": 4464,
+      "n_shared_contexts": 1488,
+      "metrics": {
+        "guarded": {
+          "n": 1488,
+          "brier": 0.199279,
+          "logloss": 0.588314
+        },
+        "generic20": {
+          "n": 1488,
+          "brier": 0.201802,
+          "logloss": 0.594199
+        },
+        "generic8": {
+          "n": 1488,
+          "brier": 0.208361,
+          "logloss": 0.62475
+        }
+      },
+      "causal_effect_proven": false,
+      "novel_heldout_data": false,
+      "existing_data_were_used_in_prior_phase2_analysis": true,
+      "missing_elapsed_gap_in_source": true,
+      "scientific_role": "Post-hoc diagnostic; not a new independent held-out planning result."
+    },
+    "native": {
+      "completed": false,
+      "state": "BLOCKED",
+      "blocker": "RuntimeError: Existing validation_021 and validation_pathb source are required: No module named 'causaveri_decision020'"
+    },
+    "interventions": {
+      "completed": false,
+      "state": "BLOCKED",
+      "blocker": "ModuleNotFoundError: No module named 'causaveri_decision020'"
+    },
+    "rgb_integration": {
+      "completed": false,
+      "state": "BLOCKED",
+      "blocker": "ModuleNotFoundError: No module named 'causaveri_nav'"
+    },
+    "neural_fairness": {
+      "completed": true,
+      "existing_multi_seed_ppo_executed": true,
+      "prior_ppo_retraining_requested": false,
+      "prior_ppo_multi_seed_reused": true,
+      "same_training_frames_as_mechanism_learner": false,
+      "same_observation_access_as_mechanism_learner": false,
+      "new_native_generic20_predictor_access_matched": true,
+      "strong_published_neural_fair_comparison_complete": false,
+      "scientific_role": "Neural evidence provenance audit. New generic20 is NOT a published neural PPO replication.",
+      "blocker": "Need a strong PPO/world-model agent trained and evaluated with same public map, pose, action and interaction budgets, multiple seeds; unsupported by prior checkpoints."
+    },
+    "external_visual": {
+      "state": "NOT_EVALUATED",
+      "generalization_proven": false,
+      "n_images": 0,
+      "verified_sources": 0,
+      "reason": "No independent external annotated image dataset supplied",
+      "completed": false,
+      "note": "No claim of external generalization"
+    }
+  },
+  "errors": {
+    "native": "RuntimeError: Existing validation_021 and validation_pathb source are required: No module named 'causaveri_decision020'",
+    "interventions": "ModuleNotFoundError: No module named 'causaveri_decision020'",
+    "rgb_integration": "ModuleNotFoundError: No module named 'causaveri_nav'",
+    "qwen": "Qwen was requested but no real new raw-Qwen action calls were recorded"
+  },
+  "protocol": {
+    "name": "CausaVeri independent technical campaign 034",
+    "manuscript_writing": false,
+    "run_id": "research034-20261120-203642-f53375",
+    "new_evaluation_seed_prefixes": [
+      98200000,
+      98500000,
+      98700000,
+      98980000,
+      99200000
+    ],
+    "training_source": "immutable Phase2 TRAINING028.csv from prior run",
+    "heldout_mechanisms_previously_exposed_in_project": true,
+    "repeats": 5,
+    "seeds": 10,
+    "budget": 110,
+    "babyai_seeds": 3,
+    "rgb_seeds": 2,
+    "vision_train": 9,
+    "qwen_requested": true,
+    "raw_qwen_step_limit": 25,
+    "external_dataset_path": "",
+    "mode": "all",
+    "causal_model_capacity": "guarded and noncausal each store 20 floating scalars, but different hypothesis classes",
+    "no_tuning_after_evaluation": true,
+    "neural_published_match_not_supplied": true,
+    "external_generalization_requires_independently sourced annotated imagery": true,
+    "publishable_scientific_advantage_not_guaranteed": true
+  },
+  "all_scientific_goals_achieved": false,
+  "scientific_flags": {
+    "new_native_evaluation": false,
+    "guarded_better_than_generic20": false,
+    "online_better_than_frozen": false,
+    "integrated_rgb_actions": false,
+    "qwen_only_success": false,
+    "external_visual_data_evaluated": false,
+    "fair_published_neural": false,
+    "causal_identification": false,
+    "unseen_mechanism_families": false,
+    "all_goals": false,
+    "note": "Only independent evidence can set these flags. Native matched seeds are not new mechanism families."
+  },
+  "scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS"
+}

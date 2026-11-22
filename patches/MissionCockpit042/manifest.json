@@ -1,0 +1,112 @@
+{
+  "application": "CausaVeri Mission Cockpit",
+  "version": "042",
+  "purpose": "One-click, automatically supervised Qwen3-VL local model and approval-gated simulator",
+  "research_freeze": "research038-20261121-120250-32b79e",
+  "frozen_evidence_sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+  "simulator_only": true,
+  "real_robot_connected": false,
+  "real_slam_connected": false,
+  "no_new_experiments": true,
+  "no_manuscript_writing": true,
+  "installer_sha256": "e487c170a5a13e20d0b7e10c641f26735a9d826fa5ecfc18ca78464f87efd4c9",
+  "stop_sha256": "447793618c7f00e8370c1390cded71d226284020afe98b367942473021f484ff",
+  "shortcut_sha256": "71eade814d514b0514844f1d67912b488e6d042808a630d530c72fded9846fa4",
+  "files": [
+    {
+      "path": "payload/agentstudio/__init__.py",
+      "sha256": "39fc29194a448ff04ee82aaebc3c24ecf326fc8b9acb54816a008586d8589207",
+      "bytes": 105
+    },
+    {
+      "path": "payload/agentstudio/core.py",
+      "sha256": "9bb9eaf053f2570c54e888802c5aa45a3e5f74b35f668db7fa094c6ab5eae9fc",
+      "bytes": 9593
+    },
+    {
+      "path": "payload/agentstudio/server.py",
+      "sha256": "c79199b1433753139af85a40f2e875b64594a17a96592564eb887f09d8669ea3",
+      "bytes": 11839
+    },
+    {
+      "path": "payload/cockpit/__init__.py",
+      "sha256": "b7b740a6ad7f9dbd9bbe2c14b15797cae8548122700683df3084821b5a9f1137",
+      "bytes": 71
+    },
+    {
+      "path": "payload/cockpit/orchestrator.py",
+      "sha256": "06df0b77c98222e28b0c1c5c4eea9886a164ad3c0b1dc1d5012fb3004d47b725",
+      "bytes": 8160
+    },
+    {
+      "path": "payload/cockpit/qwen_manager.py",
+      "sha256": "8be4ab215e9a945668a1c3a5b03b012a553aa3531bdc4c0673d6c33db9451bd5",
+      "bytes": 11317
+    },
+    {
+      "path": "payload/cockpit/sim.py",
+      "sha256": "2a05171efc0724f77a6ba22c715e7c7dca30dd9e11bb335c5aa86cc3282c9b2f",
+      "bytes": 4893
+    },
+    {
+      "path": "payload/cockpit/web.py",
+      "sha256": "d93a28934aa4ed7141effaffe41dfa39d970a93b5b3cae3421529cae41c574cb",
+      "bytes": 6327
+    },
+    {
+      "path": "payload/evidence/Research038-Final-Results.zip",
+      "sha256": "46e9dd9ec4a4f7a444f6512f9e4604636a7b60c0bd9085ad4e5de66f8059d861",
+      "bytes": 172249
+    },
+    {
+      "path": "payload/server.py",
+      "sha256": "aca71465635647ecba683d6d0ef518fe334e956f1d94cb5e5eacc20de8b42f95",
+      "bytes": 2410
+    },
+    {
+      "path": "payload/static/app.css",
+      "sha256": "10799d66534b035b8440af90dfc146b5dde9f5666e9989d857be773622f88cb5",
+      "bytes": 18093
+    },
+    {
+      "path": "payload/static/app.js",
+      "sha256": "ffdd5f399c3b171ff1bce99622393a55d48758eba713cd09019d2273063a29f7",
+      "bytes": 23471
+    },
+    {
+      "path": "payload/static/index.html",
+      "sha256": "acb0138f771c5a00370df19ba98cd1c98cc8dd5b6bc7d17d33a55a292abc71c8",
+      "bytes": 16325
+    },
+    {
+      "path": "payload/tests/test_agentstudio.py",
+      "sha256": "22d43489e9a88acd01786478931ab52d6d5b2acb42356ad3b2917ad34dd6f2f4",
+      "bytes": 4857
+    },
+    {
+      "path": "payload/tests/test_autostart_integration042.py",
+      "sha256": "7ea051f2c99612c5562a8a048dd0410de16ccb04fa8e1cbe53528a5b2c84094e",
+      "bytes": 1848
+    },
+    {
+      "path": "payload/tests/test_cockpit.py",
+      "sha256": "47198feb03a32e5b99ab8bd29d7f4183605a1a966f5b4eb11d0de4b06a1d4dcf",
+      "bytes": 9091
+    },
+    {
+      "path": "payload/tests/test_qwen_manager042.py",
+      "sha256": "da1f2f1ab6fa53a95c255ff9ce0129130d7d89a313dee19eff5ad6aaf6e22829",
+      "bytes": 3945
+    },
+    {
+      "path": "payload/tests/test_qwen_process_smoke042.py",
+      "sha256": "e3e9ae47a3dcd3d2235429aeb0753a81e6705be0d0dba1f6495a2d4ce19379a1",
+      "bytes": 2556
+    },
+    {
+      "path": "payload/tests/test_visual041.py",
+      "sha256": "cc5681234b878d01c37f4faf4a042f1de5dcb68d2493d250255085031b0bbd7b",
+      "bytes": 1442
+    }
+  ]
+}

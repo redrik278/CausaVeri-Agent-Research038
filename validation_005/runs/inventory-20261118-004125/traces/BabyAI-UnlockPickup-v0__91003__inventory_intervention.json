@@ -1,0 +1,494 @@
+{
+  "summary": {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "seed": 91003,
+    "policy": "inventory_intervention",
+    "success": 1,
+    "steps": 21,
+    "decisions": 21,
+    "blocked_forward": 0,
+    "unchanged_views": 0,
+    "turns": 8,
+    "interactions": 4,
+    "deadlock": 0,
+    "terminated": 1,
+    "truncated": 0,
+    "native_step_cap": 72,
+    "requested_step_cap": 140,
+    "real_model_calls": 0,
+    "source": "MiniGrid public symbolic partial observation",
+    "uses_hidden_state_for_actions": false,
+    "uses_ensemble_causal_world_model": false,
+    "intervention_conditioned_forward_cost": 1,
+    "runtime_seconds": 0.031,
+    "drop_attempts": 1,
+    "confirmed_drops": 1,
+    "rejected_drops": 0,
+    "target_pickup_rejections": 0,
+    "inventory_policy": true
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        3
+      ],
+      "oracle_pos_after": [
+        2,
+        3
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        3
+      ],
+      "oracle_pos_after": [
+        2,
+        3
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        3
+      ],
+      "oracle_pos_after": [
+        2,
+        2
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        -1
+      ]
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        2
+      ],
+      "oracle_pos_after": [
+        2,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 4,
+      "action": 0,
+      "reason": "navigate_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        1
+      ],
+      "oracle_pos_after": [
+        2,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 5,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        1
+      ],
+      "oracle_pos_after": [
+        2,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": false,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 6,
+      "action": 0,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        1
+      ],
+      "oracle_pos_after": [
+        2,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 7,
+      "action": 0,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        1
+      ],
+      "oracle_pos_after": [
+        2,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        0,
+        -2
+      ]
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        1
+      ],
+      "oracle_pos_after": [
+        3,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        1,
+        -2
+      ]
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        3,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        2,
+        -2
+      ]
+    },
+    {
+      "step": 10,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        2,
+        -2
+      ]
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "navigate_drop_site",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "Key",
+      "belief_holding_before": true,
+      "belief_pos": [
+        2,
+        -2
+      ]
+    },
+    {
+      "step": 12,
+      "action": 4,
+      "reason": "drop_prerequisite_key",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        1
+      ],
+      "oracle_carry_before": "Key",
+      "oracle_carry_after": "None",
+      "belief_holding_before": true,
+      "belief_pos": [
+        2,
+        -2
+      ]
+    },
+    {
+      "step": 13,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        4,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        2,
+        -2
+      ]
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        1
+      ],
+      "oracle_pos_after": [
+        5,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        3,
+        -2
+      ]
+    },
+    {
+      "step": 15,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        1
+      ],
+      "oracle_pos_after": [
+        6,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        4,
+        -2
+      ]
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        6,
+        1
+      ],
+      "oracle_pos_after": [
+        7,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        5,
+        -2
+      ]
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        7,
+        1
+      ],
+      "oracle_pos_after": [
+        8,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        6,
+        -2
+      ]
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        8,
+        1
+      ],
+      "oracle_pos_after": [
+        9,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        7,
+        -2
+      ]
+    },
+    {
+      "step": 19,
+      "action": 1,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        9,
+        1
+      ],
+      "oracle_pos_after": [
+        9,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "None",
+      "belief_holding_before": false,
+      "belief_pos": [
+        7,
+        -2
+      ]
+    },
+    {
+      "step": 20,
+      "action": 3,
+      "reason": "pickup_mission_target",
+      "blocked_forward": false,
+      "reward": 0.7375,
+      "oracle_pos_before": [
+        9,
+        1
+      ],
+      "oracle_pos_after": [
+        9,
+        1
+      ],
+      "oracle_carry_before": "None",
+      "oracle_carry_after": "Box",
+      "belief_holding_before": false,
+      "belief_pos": [
+        7,
+        -2
+      ]
+    }
+  ]
+}

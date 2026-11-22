@@ -1,0 +1,40 @@
+{
+  "completed": true,
+  "qwen_requested": true,
+  "renderer_supervised_decoder": true,
+  "visual_known_route_map_and_pose": true,
+  "raw_qwen_decisions_separate_from_collision_guard": true,
+  "external_camera_generalization": false,
+  "qwen_only_successes": 0,
+  "qwen_only_calls": 348,
+  "qwen_available": true,
+  "qwen_runtime_error": null,
+  "n_native_rgb_episodes": 75,
+  "n_qwen_episodes": 8,
+  "qwen_hybrid_successes": 0,
+  "qwen_hybrid_calls": 348,
+  "qwen_hybrid_overrides": 108,
+  "qwen_gate_action_changes": 0,
+  "policy_summaries": {
+    "generic42_rgb": {
+      "n": 30,
+      "success": 30,
+      "mean_steps": 18.533333333333335,
+      "qwen_action_changes": 0
+    },
+    "mixture42_rgb": {
+      "n": 30,
+      "success": 30,
+      "mean_steps": 18.466666666666665,
+      "qwen_action_changes": 0
+    },
+    "qwen_guarded_rgb": {
+      "n": 15,
+      "success": 15,
+      "mean_steps": 20,
+      "qwen_action_changes": 0
+    }
+  },
+  "image_only_qwen_decisions": true,
+  "external_images_evaluated_here": false
+}

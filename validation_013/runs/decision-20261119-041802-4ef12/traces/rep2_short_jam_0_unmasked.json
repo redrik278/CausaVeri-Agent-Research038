@@ -1,0 +1,450 @@
+{
+  "nonoracle_agent_has_hidden_mode": false,
+  "offline_counterfactuals_are_simulator_truth": true,
+  "summary": {
+    "budget": 40,
+    "completed": 1,
+    "episode_seed": 0,
+    "failed_risky_actions": 2,
+    "family": "short_jam",
+    "feedback_updates": 8,
+    "gates": 8,
+    "initial_action": "short",
+    "policy": "unmasked",
+    "predictive_queries": 16,
+    "repeat": 2,
+    "risky_actions": 8,
+    "seed": 71210000,
+    "selected_action_brier": 0.175771,
+    "selected_action_prediction_n": 8,
+    "selected_action_supported_n": 6,
+    "total_cost": 40,
+    "unsupported_queries": 6
+  },
+  "trajectory": [
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.54,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 2,
+          "p_true": 0.76,
+          "success": true
+        }
+      },
+      "index": 0,
+      "mechanism_offline_not_policy_input": "normal",
+      "policy_action": "short",
+      "public_observation": {
+        "index": 0,
+        "load": "high",
+        "long": {
+          "material": "steel",
+          "paint": "red"
+        },
+        "remaining_budget": 40,
+        "remaining_gates": 8,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "steel",
+          "paint": "red"
+        }
+      },
+      "public_outcome": {
+        "action": "short",
+        "budget_exceeded": false,
+        "cost": 2,
+        "done": false,
+        "success": 1,
+        "total_cost": 2
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.8141592920353983,
+        "supported": true,
+        "training_count_exact": 111
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.54,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.76,
+          "success": false
+        }
+      },
+      "index": 1,
+      "mechanism_offline_not_policy_input": "normal",
+      "policy_action": "short",
+      "public_observation": {
+        "index": 1,
+        "load": "high",
+        "long": {
+          "material": "steel",
+          "paint": "red"
+        },
+        "remaining_budget": 38,
+        "remaining_gates": 7,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "steel",
+          "paint": "red"
+        }
+      },
+      "public_outcome": {
+        "action": "short",
+        "budget_exceeded": false,
+        "cost": 10,
+        "done": false,
+        "success": 0,
+        "total_cost": 12
+      },
+      "selected_prediction": {
+        "online_count": 2.0,
+        "p": 0.8606194690265487,
+        "supported": true,
+        "training_count_exact": 111
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.88,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.66,
+          "success": false
+        }
+      },
+      "index": 2,
+      "mechanism_offline_not_policy_input": "normal",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 2,
+        "load": "low",
+        "long": {
+          "material": "wood",
+          "paint": "blue"
+        },
+        "remaining_budget": 28,
+        "remaining_gates": 6,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "glass",
+          "paint": "gray"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 4,
+        "done": false,
+        "success": 1,
+        "total_cost": 16
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.9152542372881355,
+        "supported": true,
+        "training_count_exact": 116
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.74,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.52,
+          "success": false
+        }
+      },
+      "index": 3,
+      "mechanism_offline_not_policy_input": "normal",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 3,
+        "load": "high",
+        "long": {
+          "material": "wood",
+          "paint": "blue"
+        },
+        "remaining_budget": 24,
+        "remaining_gates": 5,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "glass",
+          "paint": "gray"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 4,
+        "done": false,
+        "success": 1,
+        "total_cost": 20
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.7256637168141594,
+        "supported": true,
+        "training_count_exact": 111
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.74,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.18,
+          "success": false
+        }
+      },
+      "index": 4,
+      "mechanism_offline_not_policy_input": "short_jam",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 4,
+        "load": "high",
+        "long": {
+          "material": "wood",
+          "paint": "gray"
+        },
+        "remaining_budget": 20,
+        "remaining_gates": 4,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "wood",
+          "paint": "gray"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 4,
+        "done": false,
+        "success": 1,
+        "total_cost": 24
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.875,
+        "supported": true,
+        "training_count_exact": 6
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.54,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.03,
+          "success": false
+        }
+      },
+      "index": 5,
+      "mechanism_offline_not_policy_input": "short_jam",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 5,
+        "load": "high",
+        "long": {
+          "material": "steel",
+          "paint": "blue"
+        },
+        "remaining_budget": 16,
+        "remaining_gates": 3,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "glass",
+          "paint": "red"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 4,
+        "done": false,
+        "success": 1,
+        "total_cost": 28
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.6097883597883598,
+        "supported": false,
+        "training_count_exact": 3
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 4,
+          "p_true": 0.74,
+          "success": true
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.03,
+          "success": false
+        }
+      },
+      "index": 6,
+      "mechanism_offline_not_policy_input": "short_jam",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 6,
+        "load": "high",
+        "long": {
+          "material": "wood",
+          "paint": "gray"
+        },
+        "remaining_budget": 12,
+        "remaining_gates": 2,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "glass",
+          "paint": "red"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 4,
+        "done": false,
+        "success": 1,
+        "total_cost": 32
+      },
+      "selected_prediction": {
+        "online_count": 2.0,
+        "p": 0.90625,
+        "supported": true,
+        "training_count_exact": 6
+      }
+    },
+    {
+      "all_potential_outcomes_offline_not_policy_input": {
+        "long": {
+          "cost": 8,
+          "p_true": 0.38,
+          "success": false
+        },
+        "safe": {
+          "cost": 6,
+          "p_true": 1.0,
+          "success": true
+        },
+        "short": {
+          "cost": 10,
+          "p_true": 0.03,
+          "success": false
+        }
+      },
+      "index": 7,
+      "mechanism_offline_not_policy_input": "short_jam",
+      "policy_action": "long",
+      "public_observation": {
+        "index": 7,
+        "load": "high",
+        "long": {
+          "material": "glass",
+          "paint": "red"
+        },
+        "remaining_budget": 8,
+        "remaining_gates": 1,
+        "safe": {
+          "known_cost": 6
+        },
+        "short": {
+          "material": "glass",
+          "paint": "red"
+        }
+      },
+      "public_outcome": {
+        "action": "long",
+        "budget_exceeded": false,
+        "cost": 8,
+        "done": true,
+        "success": 0,
+        "total_cost": 40
+      },
+      "selected_prediction": {
+        "online_count": 0.0,
+        "p": 0.6097883597883598,
+        "supported": false,
+        "training_count_exact": 3
+      }
+    }
+  ]
+}

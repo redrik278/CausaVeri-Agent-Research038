@@ -1,0 +1,23 @@
+{
+  "patch": "024N-WIN",
+  "description": "Targeted Windows torch-ac fork to spawn compatibility; original PPO only; no vision/audit rerun",
+  "installer_sha256": "7d1d01cfe02b3cf665863234cddbf34d5a780b7ac84421d4be5b2770bb46a97a",
+  "files": [
+    {
+      "path": "Patch-TorchAC-Windows.py",
+      "sha256": "a81c5063763e51dab7b76c99a0f2c10477b40a4f620aa79386a6994870a1469c"
+    },
+    {
+      "path": "Preflight-TorchAC-Windows.py",
+      "sha256": "9c220f3ed659e859bd093ea2c4978e9aaf66b5c7d7fe253a81bbc3d6ad9ee24b"
+    },
+    {
+      "path": "tests/test_wincompat024.py",
+      "sha256": "fd47b06cfc0c2b8bc1d24ad18a7f5f2fe9f0da04b700d969a52b9027d3319d0b"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8f66284941513431fee63510f220d9bacee49e3167506a1fd1694656831c5eed"
+    }
+  ]
+}

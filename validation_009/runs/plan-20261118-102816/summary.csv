@@ -1,0 +1,16 @@
+environment,mean_blocked,mean_deviations,mean_latency_seconds,mean_prediction_brier,mean_steps,n,n_prediction_ood,policy,regime,success_rate
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,0.0077,,7.0,4,0,inventory_baseline,normal,1.0
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,14.2147,0.0,7.0,4,16,screened_risk,normal,1.0
+BabyAI-GoToRedBallGrey-v0,0.0,0.0,13.879,0.0,7.0,4,16,unmasked_risk,normal,1.0
+BabyAI-Unlock-v0,0.0,0.0,0.4062,,140.0,4,0,inventory_baseline,delayed_door,0.0
+BabyAI-Unlock-v0,0.0,8.5,1163.4688,0.10298,140.0,4,341,screened_risk,delayed_door,0.0
+BabyAI-Unlock-v0,0.0,8.5,1136.3398,0.10625,140.0,4,341,unmasked_risk,delayed_door,0.0
+BabyAI-Unlock-v0,0.0,0.0,0.1603,,57.75,4,0,inventory_baseline,normal,0.75
+BabyAI-Unlock-v0,0.0,0.0,721.6365,0.014,57.75,4,158,screened_risk,normal,0.75
+BabyAI-Unlock-v0,0.0,0.0,570.449,0.01545,57.75,4,158,unmasked_risk,normal,0.75
+BabyAI-UnlockPickup-v0,0.0,0.0,0.0312,,19.75,4,0,inventory_baseline,delayed_door,1.0
+BabyAI-UnlockPickup-v0,0.0,2.0,61.6875,0.17472,23.75,4,49,screened_risk,delayed_door,1.0
+BabyAI-UnlockPickup-v0,0.0,2.0,62.1055,0.18179,23.75,4,49,unmasked_risk,delayed_door,1.0
+BabyAI-UnlockPickup-v0,0.0,0.0,0.0195,,17.75,4,0,inventory_baseline,normal,1.0
+BabyAI-UnlockPickup-v0,0.0,1.25,55.094,0.20696,20.25,4,43,screened_risk,normal,1.0
+BabyAI-UnlockPickup-v0,0.0,1.25,52.363,0.21533,20.25,4,43,unmasked_risk,normal,1.0

@@ -1,0 +1,19 @@
+{
+  "project": "CausaVeri-Agent Path B consolidated campaign",
+  "execution_engine": "minigrid",
+  "mode": "all",
+  "mechanism_repeats": 5,
+  "mechanism_seeds_per_family_per_repeat": 12,
+  "mechanism_training_episodes_per_repeat": 35,
+  "vision_training_episodes_per_environment": 9,
+  "vision_heldout_seeds_per_environment": 3,
+  "qwen_action_seeds_per_environment_per_variant": 2,
+  "neural_training_seeds": 3,
+  "neural_frames_per_seed": 80000,
+  "neural_eval_episodes_per_seed": 40,
+  "predeclared_no_go": "General causal superiority unless robust matched effects including frozen; Qwen performance and matched published neural comparisons separately required.",
+  "registered_before_execution": true,
+  "no_external_data_or_vision_claim_from_renderer_simulation": true,
+  "no_automatic_scientific_superiority_from_successful_code_execution": true,
+  "fixed_public_map_is_privileged_for_planning": true
+}

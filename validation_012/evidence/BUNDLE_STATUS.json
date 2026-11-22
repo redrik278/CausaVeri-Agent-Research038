@@ -1,0 +1,34 @@
+{
+  "bundle": "009B+010+011",
+  "run": "bundle-20261118-191042",
+  "stages": {
+    "009b": {
+      "completed": true,
+      "episodes": 20,
+      "report": "G:\\CausaVeri-Agent\\validation_009b\\runs\\bundle-20261118-191042\\REPAIR009B_REPORT.md"
+    },
+    "010": {
+      "completed": true,
+      "episodes": 30,
+      "report": "G:\\CausaVeri-Agent\\validation_010\\runs\\bundle-20261118-191042\\INTEGRATION010_REPORT.md"
+    },
+    "011": {
+      "completed": true,
+      "episodes": 200,
+      "report": "G:\\CausaVeri-Agent\\validation_011\\runs\\bundle-20261118-191042\\BENCHMARK011_REPORT.md"
+    }
+  },
+  "completed": true,
+  "ready_for_submission": false,
+  "started_utc": "2026-11-18T13:11:35Z",
+  "qwen_audit": {
+    "requested_calls": 3,
+    "attempted_calls": 0,
+    "available": false,
+    "n_correct": 0,
+    "n_evaluable": 0,
+    "independent_of_policy": true,
+    "error": "Local server not available: ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=18888): Max retries exceeded with url: /v1/models (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=18888): Failed to establish a new connection: [WinError 10061] No connection co"
+  },
+  "finished_utc": "2026-11-18T13:14:15Z"
+}

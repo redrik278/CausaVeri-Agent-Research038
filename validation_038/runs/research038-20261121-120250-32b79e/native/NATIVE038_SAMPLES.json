@@ -1,0 +1,4410 @@
+{
+  "cooldown_hazard/frozen42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 31,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 32,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 40,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 41,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 42,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 43,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 44,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 45,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 46,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 47,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 48,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 49,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 50,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 51,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 52,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 53,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 54,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 55,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 56,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 57,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 58,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 59,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 60,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 61,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 62,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 63,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 64,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 65,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 66,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 67,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 68,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 69,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 70,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 71,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 72,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 73,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 74,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 75,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 76,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 77,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 78,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 79,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 80,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 81,
+      "truth_for_audit_only": 0
+    }
+  ],
+  "cooldown_hazard/generic42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 35,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "cooldown_hazard/guarded": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 34,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "cooldown_hazard/heuristic": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 31,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 32,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 40,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 41,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 42,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 43,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 44,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 45,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 46,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 47,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 48,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 49,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 50,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 51,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 52,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 53,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 54,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 55,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 56,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 57,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 58,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 59,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 60,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 61,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 62,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 63,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 64,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 65,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 66,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 67,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 68,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 69,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 70,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 71,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 72,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 73,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 74,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 75,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 76,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 77,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 78,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 79,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 80,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 81,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 82,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 83,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 84,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 85,
+      "truth_for_audit_only": 0
+    }
+  ],
+  "cooldown_hazard/neural42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 40,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 41,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 42,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 43,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 44,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 45,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 46,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 47,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 48,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 49,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 50,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 51,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 52,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 53,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 54,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 55,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 56,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 57,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 58,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 59,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 60,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 61,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 62,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 63,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 64,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 65,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 66,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 67,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 68,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 69,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 70,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 71,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 76,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 77,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 78,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 79,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 80,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 81,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 82,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 83,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 84,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 85,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 86,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 87,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 88,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 89,
+      "truth_for_audit_only": 0
+    }
+  ],
+  "cross_probe/frozen42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 31,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 32,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 40,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 41,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 42,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 43,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 44,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 45,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 46,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 47,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 48,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 49,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 50,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 51,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 52,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 53,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 54,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 55,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 56,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 57,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 58,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 59,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 60,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 61,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 62,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 63,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 64,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 65,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 66,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 67,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 68,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 69,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 70,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 71,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 72,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 73,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 74,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 75,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 76,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 77,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 78,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 79,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 80,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 81,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 82,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 83,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 84,
+      "truth_for_audit_only": 0
+    }
+  ],
+  "cross_probe/generic42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 23,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "cross_probe/guarded": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "cross_probe/heuristic": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "cross_probe/neural42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 31,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 40,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "pulse_hold/frozen42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "pulse_hold/generic42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "pulse_hold/guarded": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "pulse_hold/heuristic": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 23,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "pulse_hold/neural42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "two_cause/frozen42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 29,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 30,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 31,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 32,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 40,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 41,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 42,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 43,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 44,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 45,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 46,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 47,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 48,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 49,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 50,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 51,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 52,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 53,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 54,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 55,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 56,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 57,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 58,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 59,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 60,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 61,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 62,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 63,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 64,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 65,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 66,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 67,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 68,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 69,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 70,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 71,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 72,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 73,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 74,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 75,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 76,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 77,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 78,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 79,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 80,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 81,
+      "truth_for_audit_only": 0
+    }
+  ],
+  "two_cause/generic42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 23,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "two_cause/guarded": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 22,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "two_cause/heuristic": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 16,
+      "truth_for_audit_only": 1
+    }
+  ],
+  "two_cause/neural42": [
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 2,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 3,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 4,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 5,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 6,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 7,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 8,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 9,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 10,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 11,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 12,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 13,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 14,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 15,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 16,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 17,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 18,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 19,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 20,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 21,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 22,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 23,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 24,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 25,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 26,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 27,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "short",
+      "step": 28,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 33,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 34,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 35,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 36,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 37,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 38,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 0,
+      "gate": "detour",
+      "step": 39,
+      "truth_for_audit_only": 0
+    },
+    {
+      "action": "toggle",
+      "feedback": 1,
+      "gate": "detour",
+      "step": 40,
+      "truth_for_audit_only": 1
+    }
+  ]
+}

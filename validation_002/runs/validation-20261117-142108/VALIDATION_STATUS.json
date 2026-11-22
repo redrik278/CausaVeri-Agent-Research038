@@ -1,0 +1,15 @@
+{
+  "original_14_pipeline_stages_completed_previously": true,
+  "episode_disjoint_dynamics_evaluation": true,
+  "synthetic_intervention_shift_evaluated": true,
+  "matched_noncausal_dynamics_baseline": true,
+  "synthetic_closed_loop_ablations": true,
+  "external_babyai_diagnostic": true,
+  "external_full_causal_agent_transfer": false,
+  "sufficient_multi_environment_replication": false,
+  "independently_identified_causal_graph": false,
+  "matched_strong_published_baselines": false,
+  "systematic_2026_novelty_review": false,
+  "perception_probabilities_calibrated": false,
+  "high_impact_Q1_submission_ready": false
+}

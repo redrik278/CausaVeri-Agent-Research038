@@ -1,0 +1,12 @@
+﻿{
+    "actual_013b_model_transferred_to_babyai":  false,
+    "verifier_identity_preserved":  true,
+    "screened_vs_unmasked_action_differences":  0,
+    "prior_run_report":  "G:\\CausaVeri-Agent\\validation_011b\\runs\\transfer013b-20261119-050752-d9233\\BENCHMARK011B_REPORT.md",
+    "diagnostic_type":  "independent_seeds_existing_011B_models",
+    "completed":  true,
+    "warning":  "Do not pool this 011B continuity diagnostic with 013B mechanism-choice results.",
+    "status":  "continuity_only",
+    "patch":  "013B",
+    "episodes":  40
+}

@@ -1,0 +1,29 @@
+{
+  "research": "CausaVeri-Agent 036",
+  "training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+  "repeats": 5,
+  "seeds": 10,
+  "budget": 110,
+  "babyai_seeds": 3,
+  "bootstrap": 900,
+  "rgb_seeds": 2,
+  "qwen_seeds": 2,
+  "qwen_steps": 110,
+  "qwen_calls": 3,
+  "vision_train": 9,
+  "new_family_names": [
+    "alternating_latch",
+    "cross_gate_latch",
+    "epoch_reset"
+  ],
+  "native_seed_prefix": 360000000,
+  "babyai_seed_prefix": 361000000,
+  "vision_seed_prefix": 362000000,
+  "qwen_seed_prefix": 363000000,
+  "predeclared_before_outcomes": true,
+  "family_design_independent_of_developer": false,
+  "models": "robust42 vs generic42 vs neural42, cloned frozen42 and heuristic",
+  "Qwen_only_and_Qwen_plus_collision_guard_separate": true,
+  "manuscript_written": false,
+  "old_PPO_retraining": false
+}

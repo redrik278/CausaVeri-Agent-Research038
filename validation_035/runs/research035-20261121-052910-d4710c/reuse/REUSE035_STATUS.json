@@ -1,0 +1,17 @@
+{
+  "completed": true,
+  "prior_recovery_id": "research034-recovery-20261120-205647-ba2427",
+  "prior_status_sha256": "b960ea9cd3e44e5d24e1ea09ada167f97f5f3b30fa87586352d5b8707590712a",
+  "reused_existing_results": true,
+  "reran_completed_034": false,
+  "original_034_stage_successes": {
+    "native": true,
+    "interventions": true,
+    "rgb_integration": true
+  },
+  "previous_ppos_are_not_observation_matched": true,
+  "neural_training_performed_this_campaign": false,
+  "matched_small_neural_history_predictor_evaluated_in_native": true,
+  "published_neural_agent_fairly_reproduced": false,
+  "reason": "Previously trained PPO had different observations and budgets. New 20-scalar MLP is a matched predictive control, NOT published PPO."
+}

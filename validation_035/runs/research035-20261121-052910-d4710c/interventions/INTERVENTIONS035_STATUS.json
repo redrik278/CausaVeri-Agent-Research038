@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "families": [
+    "refractory_wait",
+    "pulse_window",
+    "cross_gate_probe"
+  ],
+  "n_pairs": 150,
+  "n_pairs_by_family": {
+    "refractory_wait": 50,
+    "pulse_window": 50,
+    "cross_gate_probe": 50
+  },
+  "mean_wait4_minus_no_wait": 0.333333,
+  "exploratory_cluster_ci95": [
+    0.33333,
+    0.33333
+  ],
+  "positive_and_negative_control_pass": true,
+  "actual_controlled_effect_observed": true,
+  "identified_structural_causal_model": false,
+  "interpretation": "Randomized-seed paired potential outcomes in engineered native MiniGrid action gating; not latent discovery."
+}

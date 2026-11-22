@@ -1,0 +1,250 @@
+{
+  "status": "diagnostic_completed",
+  "n_episodes": 192,
+  "n_training_episodes": 100,
+  "train_seed_start": 81000,
+  "test_seed_start": 91000,
+  "pilot_n_seeds_per_policy_env": 12,
+  "model_used": "Patch 003 empirical action-conditioned forward cost, not an identified SCM",
+  "policy_observations": "standard public MiniGrid symbolic partial images and mission text",
+  "oracle_diagnostics_only": true,
+  "real_vlm_used": false,
+  "full_six_agent_transfer": false,
+  "publication_ready": false,
+  "summary": [
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "prerequisite_intervention",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "prerequisite_map",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "prerequisite_intervention",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "prerequisite_map",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "success_rate": 0.666667,
+      "avg_steps": 92.75,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "prerequisite_intervention",
+      "n": 12,
+      "success_rate": 0.833333,
+      "avg_steps": 75.167,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "prerequisite_map",
+      "n": 12,
+      "success_rate": 0.833333,
+      "avg_steps": 76.583,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "success_rate": 0.666667,
+      "avg_steps": 95.333,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 0
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 12
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "prerequisite_intervention",
+      "n": 12,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 12
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "prerequisite_map",
+      "n": 12,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 12
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "deadlock_count": 0,
+      "truncation_count": 12
+    }
+  ],
+  "paired_bootstrap": [
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "comparison": "prerequisite_map - stateful_map",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "comparison": "prerequisite_map - stateful_map",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "comparison": "prerequisite_map - stateful_map",
+      "n": 12,
+      "success_difference": 0.166667,
+      "ci95_low": 0.0,
+      "ci95_high": 0.416667,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "comparison": "prerequisite_map - stateful_map",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "comparison": "prerequisite_intervention - intervention_model",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "comparison": "prerequisite_intervention - intervention_model",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "comparison": "prerequisite_intervention - intervention_model",
+      "n": 12,
+      "success_difference": 0.166667,
+      "ci95_low": 0.0,
+      "ci95_high": 0.416667,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "comparison": "prerequisite_intervention - intervention_model",
+      "n": 12,
+      "success_difference": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "note": "Exploratory paired bootstrap; not definitive with small n"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "completed": true,
+  "qwen_requested": true,
+  "qwen_evaluated": true,
+  "native_rgb_feedback_in_causal_model": true,
+  "n_episodes": 140,
+  "arms": {
+    "rgb_guarded": {
+      "episodes": 40,
+      "success_rate": 1,
+      "mean_steps": 15.2,
+      "missing_rgb_outcomes": 0,
+      "incorrect_rgb_outcomes": 0,
+      "qwen_calls": 0,
+      "qwen_accepted": 0,
+      "qwen_changed_decisions": 0
+    },
+    "rgb_generic20": {
+      "episodes": 40,
+      "success_rate": 1,
+      "mean_steps": 15.05,
+      "missing_rgb_outcomes": 0,
+      "incorrect_rgb_outcomes": 0,
+      "qwen_calls": 0,
+      "qwen_accepted": 0,
+      "qwen_changed_decisions": 0
+    },
+    "rgb_frozen": {
+      "episodes": 40,
+      "success_rate": 0.7,
+      "mean_steps": 40.75,
+      "missing_rgb_outcomes": 0,
+      "incorrect_rgb_outcomes": 0,
+      "qwen_calls": 0,
+      "qwen_accepted": 0,
+      "qwen_changed_decisions": 0
+    },
+    "rgb_qwen_guarded": {
+      "episodes": 20,
+      "success_rate": 1,
+      "mean_steps": 16.6,
+      "missing_rgb_outcomes": 0,
+      "incorrect_rgb_outcomes": 0,
+      "qwen_calls": 52,
+      "qwen_accepted": 0,
+      "qwen_changed_decisions": 0
+    }
+  },
+  "qwen_client_available": true,
+  "qwen_blocker": null,
+  "decoder_training_uses_symbolic_labels": true,
+  "decoder_test_receives_only_rgb": true,
+  "known_public_map_and_start_pose": true,
+  "localization_derived_from_rgb": false,
+  "external_visual_generalization": false,
+  "raw_qwen_episodes": 2,
+  "raw_qwen_successes": 0,
+  "raw_qwen_action_calls": 50,
+  "qwen_only_autonomy_demonstrated": false,
+  "scientific_claim": "RGB->gate-outcome->adaptive model->route choice, known map; template trained with simulator labels"
+}

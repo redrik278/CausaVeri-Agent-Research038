@@ -1,0 +1,59 @@
+{
+  "patch": "021-023",
+  "version": "1.0.0",
+  "installation": "additive",
+  "installer_sha256": "d48407b78ef87830bd7bb5bd645d8515ac8f5146810ea79f5beed6242d5396d2",
+  "science_status": "No automatic causal-superiority or Q1-readiness claims",
+  "files": [
+    {
+      "path": "payload/validation_021/docs/INSTALL_AND_OUTPUTS.md",
+      "sha256": "48abaf24056c4efa2fb149e0d454ad1b2dcb764f4d0b6ea8c0c6940534a5247b",
+      "size": 954
+    },
+    {
+      "path": "payload/validation_021/docs/ORIGINAL_PATCH020_BELIEFS_SHA256.txt",
+      "sha256": "dae0ee238ac549439629963250c184a5a604aaa5fbb75e3de1b9ea4a27f7470f",
+      "size": 99
+    },
+    {
+      "path": "payload/validation_021/docs/SCIENTIFIC_PROTOCOL.md",
+      "sha256": "63df61c1be4c7e944500a8865994fc820ac798c8097d32d8ee200d3d00dd0af7",
+      "size": 4179
+    },
+    {
+      "path": "payload/validation_021/src/causaveri_finalval/__init__.py",
+      "sha256": "bfe1b8c7e8902261055d2db1181cc84f2eacb48a254e6636f5fc1618f28a99a0",
+      "size": 59
+    },
+    {
+      "path": "payload/validation_021/src/causaveri_finalval/agents.py",
+      "sha256": "8f562d2263a5573d6021317fef21d09e10902762fcc5715d440b1410fbdd6d18",
+      "size": 5509
+    },
+    {
+      "path": "payload/validation_021/src/causaveri_finalval/experiment.py",
+      "sha256": "360c8e10151143913d5431321d0ae2cd5acd6358eb8e8d39be02fdf1b0e3e481",
+      "size": 28372
+    },
+    {
+      "path": "payload/validation_021/src/causaveri_finalval/world.py",
+      "sha256": "0ff396b0ca115d294b3782a74137f9bc7a529ea8b22ad559cfb9b2d730c8a0a9",
+      "size": 10157
+    },
+    {
+      "path": "payload/validation_021/tests/test_finalval.py",
+      "sha256": "f01e0e23bc7609ed74c2857d04a007a79b09f78c60496718077ffbe398738627",
+      "size": 6809
+    },
+    {
+      "path": "payload/validation_021/vendor/causaveri_decision020/__init__.py",
+      "sha256": "4a54807160e323269382f9e1def1ff5681255d821a190f0ee275b5df0c8b6ee4",
+      "size": 115
+    },
+    {
+      "path": "payload/validation_021/vendor/causaveri_decision020/beliefs.py",
+      "sha256": "d7b8576e6afe859c7c47dab88efc7aa429571ef454fb2f0a7be63ae53d4be712",
+      "size": 3748
+    }
+  ]
+}

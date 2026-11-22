@@ -1,0 +1,76 @@
+{
+  "method": "Nested training-repeat-cluster bootstrap; exploratory. Matched policy episodes are not independent samples.",
+  "n_independent_training_repeats": 6,
+  "per_family": {
+    "load_penalty": {
+      "cost_ci95_exploratory": [
+        -0.483333,
+        0.138889
+      ],
+      "cost_difference": -0.088889,
+      "initial_action_differences": 2,
+      "n_matched_seed_blocks": 360,
+      "success_ci95_exploratory": [
+        -0.022222,
+        0.0
+      ],
+      "success_difference": -0.008333
+    },
+    "long_jam": {
+      "cost_ci95_exploratory": [
+        -0.105556,
+        0.272222
+      ],
+      "cost_difference": 0.055556,
+      "initial_action_differences": 4,
+      "n_matched_seed_blocks": 360,
+      "success_ci95_exploratory": [
+        -0.041667,
+        0.013889
+      ],
+      "success_difference": -0.008333
+    },
+    "paint_flip_only": {
+      "cost_ci95_exploratory": [
+        -0.316667,
+        0.105556
+      ],
+      "cost_difference": -0.05,
+      "initial_action_differences": 6,
+      "n_matched_seed_blocks": 360,
+      "success_ci95_exploratory": [
+        -0.011111,
+        0.022222
+      ],
+      "success_difference": 0.002778
+    },
+    "short_jam": {
+      "cost_ci95_exploratory": [
+        -0.477778,
+        0.311111
+      ],
+      "cost_difference": -0.044444,
+      "initial_action_differences": 5,
+      "n_matched_seed_blocks": 360,
+      "success_ci95_exploratory": [
+        -0.030556,
+        0.013889
+      ],
+      "success_difference": -0.005556
+    }
+  },
+  "primary": {
+    "cost_ci95_exploratory": [
+      -0.25,
+      0.135185
+    ],
+    "cost_difference": -0.025926,
+    "initial_action_differences": 11,
+    "n_matched_seed_blocks": 1080,
+    "success_ci95_exploratory": [
+      -0.02037,
+      0.003704
+    ],
+    "success_difference": -0.007407
+  }
+}

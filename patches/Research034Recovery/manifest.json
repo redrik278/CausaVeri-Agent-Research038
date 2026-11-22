@@ -1,0 +1,29 @@
+{
+  "patch": "Research034-ImportRecovery",
+  "installer_sha256": "57a6d94c7c45573f52bc74357b533b0659becb0ebbf0a7a02b69af899b17c2bc",
+  "files": [
+    {
+      "path": "src/recovery034/__init__.py",
+      "sha256": "789c00ef88f6f7643e1a6fb3ad6eba93c3cf1c814f7087d62f2d1a9caa9698a5"
+    },
+    {
+      "path": "src/recovery034/resume.py",
+      "sha256": "ed5f117880457ed28a7b0d89dcbc3aee11bab7bad6c707fff4091fa473aab3cd"
+    },
+    {
+      "path": "tests/test_recovery.py",
+      "sha256": "4e7b4b2a6acaa905f91df4213f075b746216737a907afed5510396dd1e872184"
+    }
+  ],
+  "prior_results_modified": false,
+  "prior_completed_stages_skipped": [
+    "offline_replay",
+    "neural_fairness"
+  ],
+  "recovered_tracks": [
+    "native",
+    "interventions",
+    "rgb_integration"
+  ],
+  "scientific_verdict_is_not_execution_status": true
+}

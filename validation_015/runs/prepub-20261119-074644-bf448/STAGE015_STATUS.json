@@ -1,0 +1,7 @@
+{
+  "causal_scm_identified": false,
+  "completed": true,
+  "distinct_settings": 480,
+  "engine": "minigrid",
+  "policy_episodes": 3840
+}

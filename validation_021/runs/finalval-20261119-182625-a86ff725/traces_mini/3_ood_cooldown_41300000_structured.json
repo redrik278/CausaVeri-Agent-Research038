@@ -1,0 +1,144 @@
+{
+  "decisions": [
+    {
+      "action": "move",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        1,
+        5,
+        0
+      ],
+      "scores": {
+        "detour": 16.0,
+        "short": 17.0
+      },
+      "t": 0
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 0,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 12.0,
+        "short": 15.0
+      },
+      "t": 4
+    },
+    {
+      "action": "wait",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 10.0,
+        "short": 15.0
+      },
+      "t": 5
+    },
+    {
+      "action": "wait",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 9.0,
+        "short": 15.0
+      },
+      "t": 6
+    },
+    {
+      "action": "wait",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 8.0,
+        "short": 15.0
+      },
+      "t": 7
+    },
+    {
+      "action": "wait",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 7.0,
+        "short": 15.0
+      },
+      "t": 8
+    },
+    {
+      "action": "toggle",
+      "attempts": {
+        "detour": 1,
+        "short": 0
+      },
+      "gate": "detour",
+      "pos": [
+        2,
+        4,
+        0
+      ],
+      "scores": {
+        "detour": 7.0,
+        "short": 15.0
+      },
+      "t": 9
+    }
+  ],
+  "feedback": [
+    {
+      "attempt_before": 0,
+      "elapsed": 0,
+      "gate": "detour",
+      "opened": 0
+    },
+    {
+      "attempt_before": 1,
+      "elapsed": 5,
+      "gate": "detour",
+      "opened": 1
+    }
+  ]
+}

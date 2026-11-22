@@ -1,0 +1,329 @@
+{
+  "members": [
+    {
+      "method": "Intervention-conditioned empirical forward dynamics with semantic Beta priors; not identified SCM",
+      "n_training_episodes": 30,
+      "n_forward_interventions": 855,
+      "contexts": [
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 352,
+          "trials": 352
+        },
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 104,
+          "trials": 104
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 226
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 101
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 0,
+          "successes": 3,
+          "trials": 3
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 1,
+          "successes": 1,
+          "trials": 1
+        },
+        {
+          "object_type": 4,
+          "door_state": 1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 3
+        },
+        {
+          "object_type": 4,
+          "door_state": 2,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 19
+        },
+        {
+          "object_type": 5,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 2
+        },
+        {
+          "object_type": 6,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 23
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 13
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 8
+        }
+      ]
+    },
+    {
+      "method": "Intervention-conditioned empirical forward dynamics with semantic Beta priors; not identified SCM",
+      "n_training_episodes": 30,
+      "n_forward_interventions": 825,
+      "contexts": [
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 301,
+          "trials": 301
+        },
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 145,
+          "trials": 145
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 207
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 108
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 0,
+          "successes": 1,
+          "trials": 1
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 1,
+          "successes": 1,
+          "trials": 1
+        },
+        {
+          "object_type": 4,
+          "door_state": 1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 5
+        },
+        {
+          "object_type": 4,
+          "door_state": 1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 1
+        },
+        {
+          "object_type": 4,
+          "door_state": 2,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 14
+        },
+        {
+          "object_type": 5,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 4
+        },
+        {
+          "object_type": 5,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 3
+        },
+        {
+          "object_type": 6,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 14
+        },
+        {
+          "object_type": 6,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 4
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 11
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 6
+        }
+      ]
+    },
+    {
+      "method": "Intervention-conditioned empirical forward dynamics with semantic Beta priors; not identified SCM",
+      "n_training_episodes": 30,
+      "n_forward_interventions": 890,
+      "contexts": [
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 278,
+          "trials": 278
+        },
+        {
+          "object_type": 1,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 221,
+          "trials": 221
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 212
+        },
+        {
+          "object_type": 2,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 110
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 0,
+          "successes": 7,
+          "trials": 7
+        },
+        {
+          "object_type": 4,
+          "door_state": 0,
+          "carrying_key": 1,
+          "successes": 2,
+          "trials": 2
+        },
+        {
+          "object_type": 4,
+          "door_state": 1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 5
+        },
+        {
+          "object_type": 4,
+          "door_state": 1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 7
+        },
+        {
+          "object_type": 4,
+          "door_state": 2,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 6
+        },
+        {
+          "object_type": 4,
+          "door_state": 2,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 1
+        },
+        {
+          "object_type": 5,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 5
+        },
+        {
+          "object_type": 5,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 16
+        },
+        {
+          "object_type": 6,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 5
+        },
+        {
+          "object_type": 6,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 5
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 0,
+          "successes": 0,
+          "trials": 9
+        },
+        {
+          "object_type": 7,
+          "door_state": -1,
+          "carrying_key": 1,
+          "successes": 0,
+          "trials": 1
+        }
+      ]
+    }
+  ],
+  "identified_causal_model": false,
+  "training_seed_start": 81000,
+  "notes": "Empirical forward model with semantic priors; not intervention-identifiable DAG"
+}

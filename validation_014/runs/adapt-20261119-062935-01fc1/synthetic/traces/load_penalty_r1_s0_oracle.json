@@ -1,0 +1,234 @@
+[
+  {
+    "gate": 0,
+    "observed_outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": false,
+      "success": 1,
+      "total_cost": 4
+    },
+    "public_observation": {
+      "index": 0,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "blue"
+      },
+      "remaining_budget": 40,
+      "remaining_gates": 8,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "blue"
+      }
+    },
+    "selected_action": "long"
+  },
+  {
+    "gate": 1,
+    "observed_outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 6
+    },
+    "public_observation": {
+      "index": 1,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 36,
+      "remaining_gates": 7,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "red"
+      }
+    },
+    "selected_action": "short"
+  },
+  {
+    "gate": 2,
+    "observed_outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 8
+    },
+    "public_observation": {
+      "index": 2,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 34,
+      "remaining_gates": 6,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "red"
+      }
+    },
+    "selected_action": "short"
+  },
+  {
+    "gate": 3,
+    "observed_outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 10,
+      "done": false,
+      "success": 0,
+      "total_cost": 18
+    },
+    "public_observation": {
+      "index": 3,
+      "load": "high",
+      "long": {
+        "material": "steel",
+        "paint": "red"
+      },
+      "remaining_budget": 32,
+      "remaining_gates": 5,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "red"
+      }
+    },
+    "selected_action": "short"
+  },
+  {
+    "gate": 4,
+    "observed_outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 20
+    },
+    "public_observation": {
+      "index": 4,
+      "load": "low",
+      "long": {
+        "material": "wood",
+        "paint": "gray"
+      },
+      "remaining_budget": 22,
+      "remaining_gates": 4,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_action": "short"
+  },
+  {
+    "gate": 5,
+    "observed_outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 10,
+      "done": false,
+      "success": 0,
+      "total_cost": 30
+    },
+    "public_observation": {
+      "index": 5,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "red"
+      },
+      "remaining_budget": 20,
+      "remaining_gates": 3,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_action": "short"
+  },
+  {
+    "gate": 6,
+    "observed_outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 36
+    },
+    "public_observation": {
+      "index": 6,
+      "load": "high",
+      "long": {
+        "material": "steel",
+        "paint": "blue"
+      },
+      "remaining_budget": 10,
+      "remaining_gates": 2,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_action": "safe"
+  },
+  {
+    "gate": 7,
+    "observed_outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": true,
+      "success": 1,
+      "total_cost": 40
+    },
+    "public_observation": {
+      "index": 7,
+      "load": "low",
+      "long": {
+        "material": "steel",
+        "paint": "gray"
+      },
+      "remaining_budget": 4,
+      "remaining_gates": 1,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "blue"
+      }
+    },
+    "selected_action": "long"
+  }
+]

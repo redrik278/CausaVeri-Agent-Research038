@@ -1,0 +1,7 @@
+environment,mean_runtime_seconds,mean_steps,n,policy,success_rate,total_vlm_calls
+BabyAI-GoToRedBallGrey-v0,0.012,4.5,4,symbolic_inventory_map,1.0,0
+BabyAI-GoToRedBallGrey-v0,0.008,4.5,4,trained_rgb_tile_planner,1.0,0
+BabyAI-Unlock-v0,0.113,37.75,4,symbolic_inventory_map,1.0,0
+BabyAI-Unlock-v0,0.172,37.75,4,trained_rgb_tile_planner,1.0,0
+BabyAI-UnlockPickup-v0,0.031,20.5,4,symbolic_inventory_map,1.0,0
+BabyAI-UnlockPickup-v0,0.067,20.5,4,trained_rgb_tile_planner,1.0,0

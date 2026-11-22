@@ -1,0 +1,148 @@
+{
+  "status": "evaluation_completed",
+  "n_episodes": 144,
+  "n_train_episodes": 100,
+  "n_training_forward_interventions": 2742,
+  "train_seed_range": [
+    81000,
+    81024
+  ],
+  "test_seed_range": [
+    91000,
+    91011
+  ],
+  "step_limit": 140,
+  "protocol": {
+    "model": "Intervention-conditioned empirical forward model with structured semantic priors",
+    "policy_observation": "standard MiniGrid local symbolic observation and mission text",
+    "privileged_state_used_in_training_labels": true,
+    "privileged_state_used_in_test_action_selection": false,
+    "full_causal_graph_identified": false,
+    "full_six_agent_transfer": false,
+    "vlm_tested_in_this_patch": false,
+    "published_baselines_reproduced": false,
+    "publication_ready": false
+  },
+  "summary": [
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583333333333333,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "random",
+      "n": 12,
+      "successes": 5,
+      "success_rate": 0.4166666666666667,
+      "avg_steps": 49.916666666666664,
+      "avg_blocked_forward": 2.0833333333333335,
+      "avg_repeated_observations": 29.416666666666668
+    },
+    {
+      "environment": "BabyAI-GoToRedBallGrey-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.583333333333333,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "random",
+      "n": 12,
+      "successes": 4,
+      "success_rate": 0.3333333333333333,
+      "avg_steps": 53.666666666666664,
+      "avg_blocked_forward": 1.9166666666666667,
+      "avg_repeated_observations": 32.5
+    },
+    {
+      "environment": "BabyAI-GoToRedBallNoDists-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "successes": 12,
+      "success_rate": 1.0,
+      "avg_steps": 6.5,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "successes": 8,
+      "success_rate": 0.6666666666666666,
+      "avg_steps": 92.75,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 9.5
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "random",
+      "n": 12,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_steps": 140.0,
+      "avg_blocked_forward": 5.333333333333333,
+      "avg_repeated_observations": 85.91666666666667
+    },
+    {
+      "environment": "BabyAI-Unlock-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "successes": 8,
+      "success_rate": 0.6666666666666666,
+      "avg_steps": 95.33333333333333,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 9.5
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "intervention_model",
+      "n": 12,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "random",
+      "n": 12,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 3.8333333333333335,
+      "avg_repeated_observations": 44.75
+    },
+    {
+      "environment": "BabyAI-UnlockPickup-v0",
+      "policy": "stateful_map",
+      "n": 12,
+      "successes": 0,
+      "success_rate": 0.0,
+      "avg_steps": 72.0,
+      "avg_blocked_forward": 0.0,
+      "avg_repeated_observations": 0.0
+    }
+  ]
+}

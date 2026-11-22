@@ -1,0 +1,251 @@
+'use strict';
+const $ = id => document.getElementById(id);
+const escapeHtml = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state=null, view='command', mapStyle='iso', selectedTrace=null, observationNotes=[], approvals=[], lastQwen=null;
+let busy=false;
+const ACTIONS=['Turn left','Turn right','Move forward','Pick up','Drop','Toggle gate','Done','Wait one step'];
+const roleIcons=['◎','⌖','◇','⬡','▣','▤'];
+function toast(message,error=false){const t=$('toast');t.textContent=message;t.className='visible'+(error?' error':'');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.className='',4600)}
+async function api(path,payload){
+ const options=payload===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)};
+ const res=await fetch(path,options);let data={};try{data=await res.json()}catch(e){throw Error('Server did not return valid JSON')}
+ if(!res.ok)throw Error(data.error||'HTTP '+res.status);return data;
+}
+async function operation(fn){if(busy)return;busy=true;try{await fn()}catch(e){toast(e.message||String(e),true)}finally{busy=false}}
+function download(name,content,mime='text/plain'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type:mime}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function selectPage(page){
+ view=page;
+ document.querySelectorAll('[data-page]').forEach(n=>n.classList.toggle('active',n.dataset.page===page));
+ document.querySelectorAll('.view').forEach(n=>n.classList.toggle('active',n.id==='page-'+page));
+ const titles={command:'Command Center',mesh:'Six-Agent Mesh',detective:'Mechanism Detective',visual:'Visual Copilot',steward:'Evidence Steward'};
+ $('crumb-title').textContent=titles[page]||page;
+ if(page==='command'){requestAnimationFrame(drawAll)}
+ if(page==='mesh')renderMesh();
+ if(page==='detective')refreshDiagnosis();
+ if(page==='steward'&&!$('evidence-results').children.length)queryEvidence();
+}
+async function fetchState(){
+ state=await api('/api/state');renderState(state);
+}
+function updateStatus(s){
+ const connected=!!s.integration?.qwen?.connected;
+ $('side-qwen').textContent=connected?'ONLINE':'OFFLINE';
+ $('side-qwen-dot').className='dot '+(connected?'green':'amber');
+ $('visual-qwen').textContent=connected?'● QWEN CONNECTED':'○ QWEN OFFLINE';
+ $('header-hashes').textContent=s.evidence.verified_files+'/39';
+}
+function renderState(s){
+ const a=s.arena,m=s.metrics,p=s.pending;
+ updateStatus(s);
+ $('metric-status').textContent=a.success?'COMPLETE':s.stopped?'STOPPED':p?'AWAITING':'ACTIVE';
+ $('metric-status').style.color=a.success?'#59e6bb':s.stopped?'#fc8a8a':'#e9f1f9';
+ $('metric-sub').textContent=a.success?'Goal reached':p?'Operator approval required':'Local demo arena';
+ $('metric-yaw').textContent=a.telemetry.heading_degrees+'°';
+ $('metric-battery').textContent=a.telemetry.battery_percent.toFixed(1)+'%';
+ $('metric-steps').textContent=String(m.executed_actions);
+ $('metric-decisions').textContent=m.agent_decisions+' agent proposals';
+ $('metric-gate').textContent=a.gate_open?'OPEN':a.gate_armed?'ARMED':'LOCKED';
+ $('metric-gate').style.color=a.gate_open?'#65dfbd':'#f1c078';
+ $('metric-gate-sub').textContent=a.gate_armed&&!a.gate_open?'Waits '+a.wait_count+'/4':'Controlled demo physics';
+ $('camera-coord').textContent=`POS ${String(a.position[0]).padStart(2,'0')},${String(a.position[1]).padStart(2,'0')} · HDG ${String(a.telemetry.heading_degrees).padStart(3,'0')}°`;
+ $('map-route').textContent=`Remaining route: ${Math.max(0,a.route.length-1)} cells`;
+ $('scene-caption').textContent=a.telemetry.last_action;
+ $('approve').disabled=!(p&&p.safe);
+ $('batch').disabled=!(p&&p.safe&&p.source==='planner');
+ if(p){
+  $('proposal-pill').textContent=p.safe?'SAFETY VERIFIED':'SAFETY VETO';
+  $('proposal-pill').style.color=p.safe?'#71dfbb':'#ffadb4';
+  $('proposal-body').innerHTML=`<div class="proposal-major ${p.safe?'':'warning'}">${escapeHtml(p.name)}</div><div class="proposal-reason">${escapeHtml(p.reason)}</div><div class="proposal-meta">PROPOSAL BY ${escapeHtml(p.source)} · ${escapeHtml(p.safety_reason)} · ACTION ${p.action}</div>`;
+ }else{
+  $('proposal-pill').textContent='NO PENDING ACTION';
+  $('proposal-body').innerHTML='<div class="empty-callout">Select <b>Plan next step</b> to generate a safety-checked action.</div>';
+ }
+ renderEvents(s.events);if(view==='mesh')renderMesh();if(view==='command')drawAll();
+}
+function renderEvents(events){
+ const target=$('event-log');if(!events.length){target.innerHTML='<div class="empty-callout">No actions recorded yet.</div>';return}
+ target.innerHTML=events.slice().reverse().slice(0,16).map(e=>`<div class="event"><time>${escapeHtml(e.at)}</time><span class="etype ${escapeHtml(e.type)}">${escapeHtml(e.type)}</span><span class="desc">${escapeHtml(e.message)} <span style="color:#7395ab">${escapeHtml(e.source||'')}</span></span></div>`).join('');
+}
+function renderMesh(){
+ const names=['Vision','Planner','Mechanism','Safety','Executor','Auditor'];
+ const defaults=['Reads simulator-generated forward field, never a physical camera.','Computes waypoint routes over known simulator occupancy.','Ranks four hypotheses against frozen Research 038 fingerprints.','Vetoes blocked moves and invalid gate interactions.','Executes a command only with a one-time human approval token.','Attributes every approved simulator action; frozen evidence stays read-only.'];
+ const active=state?.pending?.agents||[];
+ $('mesh-grid').innerHTML=names.map((name,i)=>{
+  const ag=active.find(a=>a.name===name);
+  return `<div class="mesh-card"><span class="mesh-number">0${i+1} / 06</span><span class="mesh-icon">${roleIcons[i]}</span><h3>${name} Agent</h3><p>${escapeHtml(ag?.reason||defaults[i])}</p><span class="mesh-status">${escapeHtml(ag?.state||'READY / DEMO')}</span></div>`;
+ }).join('');
+}
+// Simulator-only perspective renderer. RGB pixels are generated client-side from exact simulator geometry.
+function drawCamera(a){
+ const canvas=$('camera'),ctx=canvas.getContext('2d');if(!ctx)return;
+ const w=canvas.width,h=canvas.height;
+ const sky=ctx.createLinearGradient(0,0,0,h*.52);sky.addColorStop(0,'#183448');sky.addColorStop(1,'#456578');ctx.fillStyle=sky;ctx.fillRect(0,0,w,h*.52);
+ const floor=ctx.createLinearGradient(0,h*.48,0,h);floor.addColorStop(0,'#263c43');floor.addColorStop(1,'#0f2432');ctx.fillStyle=floor;ctx.fillRect(0,h*.5,w,h*.5);
+ ctx.fillStyle='#b4e5dd18';ctx.fillRect(0,h*.5-2,w,4);
+ for(let i=1;i<=18;i++){const f=i/18, y=h*.5+f*f*h*.5;ctx.strokeStyle=`rgba(96,162,172,${.07+.06*f})`;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke()}
+ const walls=new Set(a.walls.map(x=>x.join(','))),obstacles=new Set(a.obstacles.map(x=>x.join(',')));
+ const [px,py]=a.position;const origin=[px+.5,py+.5],face=[-Math.PI/2,0,Math.PI/2,Math.PI][a.heading];
+ const FOV=1.15;
+ for(let x=0;x<w;x+=3){
+  const theta=face+(x/w-.5)*FOV,dx=Math.cos(theta),dy=Math.sin(theta);let kind='wall',dist=16;
+  for(let d=.04;d<17;d+=.035){const tx=Math.floor(origin[0]+dx*d),ty=Math.floor(origin[1]+dy*d),key=tx+','+ty;
+   if(walls.has(key)){kind='wall';dist=d;break}
+   if(obstacles.has(key)){kind='obstacle';dist=d;break}
+   if(!a.gate_open&&tx===a.gate[0]&&ty===a.gate[1]){kind='gate';dist=d;break}
+   if(tx===a.goal[0]&&ty===a.goal[1]){kind='goal';dist=d;break}
+  }
+  const effective=Math.max(.2,dist*Math.cos(theta-face)),height=Math.min(h*.94,h/(effective*.67));
+  let tint=Math.max(.3,1-dist/18),r=50,g=94,b=113;
+  if(kind==='obstacle'){r=91;g=139;b=156}
+  if(kind==='gate'){r=222;g=165;b=69}
+  if(kind==='goal'){r=239;g=74;b=87}
+  const shade=(.40+.6*tint);
+  ctx.fillStyle=`rgb(${Math.round(r*shade)},${Math.round(g*shade)},${Math.round(b*shade)})`;
+  ctx.fillRect(x,h/2-height/2,4,height);
+  if(kind==='gate'){
+   ctx.fillStyle=`rgba(255,225,155,${Math.max(.15,.72-dist*.02)})`;
+   if(Math.floor(x/3)%7===0)ctx.fillRect(x,h/2-height/2,1,height);
+  }
+  if(kind==='goal'){
+   ctx.fillStyle='#ffb5a9';ctx.fillRect(x,h/2-height*.35,4,height*.7);
+  }
+ }
+ // Lens vignetting is a canvas effect; no source camera feed exists.
+ const vignette=ctx.createRadialGradient(w/2,h/2,h*.1,w/2,h/2,w*.7);
+ vignette.addColorStop(0,'#0000');vignette.addColorStop(1,'#030b16af');ctx.fillStyle=vignette;ctx.fillRect(0,0,w,h);
+ ctx.strokeStyle='#e3f7ee11';for(let y=0;y<h;y+=5){ctx.beginPath();ctx.moveTo(0,y+.5);ctx.lineTo(w,y+.5);ctx.stroke()}
+}
+function iso(x,y,sc,ox,oy){return [ox+(x-y)*sc,oy+(x+y)*sc*.46]}
+function polygon(ctx,pts,fill,stroke){ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke()}}
+function drawMap(a){
+ const c=$('map'),ctx=c.getContext('2d');if(!ctx)return;
+ const w=c.width,h=c.height;ctx.clearRect(0,0,w,h);
+ ctx.fillStyle='#091c2b';ctx.fillRect(0,0,w,h);
+ ctx.strokeStyle='#204356';ctx.lineWidth=.7;
+ for(let i=-h;i<w+h;i+=41){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i+h,h);ctx.stroke();ctx.beginPath();ctx.moveTo(i+h,0);ctx.lineTo(i,h);ctx.stroke()}
+ const walls=new Set(a.walls.map(v=>v.join(','))),obs=new Set(a.obstacles.map(v=>v.join(',')));
+ if(mapStyle==='top'){
+  const unit=Math.min((w-120)/a.width,(h-110)/a.height),left=(w-a.width*unit)/2,top=(h-a.height*unit)/2;
+  for(let y=0;y<a.height;y++)for(let x=0;x<a.width;x++){
+   const key=x+','+y;let fill='#1d3444';if(walls.has(key))fill='#425e70';
+   if(obs.has(key))fill='#4a7783';if(x===a.gate[0]&&y===a.gate[1])fill=a.gate_open?'#376e5a':'#b17c40';
+   ctx.fillStyle=fill;ctx.fillRect(left+x*unit+.6,top+y*unit+.6,unit-1.2,unit-1.2);
+  }
+  if(a.route.length>1){ctx.strokeStyle='#68e3db';ctx.lineWidth=2.8;ctx.beginPath();a.route.forEach(([x,y],i)=>{const xx=left+(x+.5)*unit,yy=top+(y+.5)*unit;i?ctx.lineTo(xx,yy):ctx.moveTo(xx,yy)});ctx.stroke()}
+  let px=left+(a.position[0]+.5)*unit,py=top+(a.position[1]+.5)*unit;
+  ctx.fillStyle='#5afbd6';ctx.beginPath();ctx.arc(px,py,unit*.38,0,2*Math.PI);ctx.fill();ctx.fillStyle='#f76d7b';ctx.beginPath();ctx.arc(left+(a.goal[0]+.5)*unit,top+(a.goal[1]+.5)*unit,unit*.4,0,2*Math.PI);ctx.fill();
+  return;
+ }
+ const s=Math.min(28,w/39),ox=w*.50,oy=h*.12;
+ // Ground and occupancy prisms sorted in painter's order.
+ for(let depth=0;depth<a.width+a.height-1;depth++)for(let y=0;y<a.height;y++){
+  const x=depth-y;if(x<0||x>=a.width)continue;
+  const p0=iso(x,y,s,ox,oy),p1=iso(x+1,y,s,ox,oy),p2=iso(x+1,y+1,s,ox,oy),p3=iso(x,y+1,s,ox,oy);
+  const key=x+','+y;let fill=(x+y)%2?'#1b3645':'#1c3948';
+  if(walls.has(key))fill='#2c475a';
+  if(obs.has(key))fill='#224b5e';
+  if(x===a.gate[0]&&y===a.gate[1])fill=a.gate_open?'#2a705c':'#a17b41';
+  polygon(ctx,[p0,p1,p2,p3],fill,'#396075');
+  if(walls.has(key)||obs.has(key)||(!a.gate_open&&x===a.gate[0]&&y===a.gate[1])){
+   const tall=walls.has(key)?16:obs.has(key)?12:20;
+   polygon(ctx,[p3,p2,[p2[0],p2[1]-tall],[p3[0],p3[1]-tall]],'#172d40','#3b6579');
+   polygon(ctx,[p1,p2,[p2[0],p2[1]-tall],[p1[0],p1[1]-tall]],x===a.gate[0]&&y===a.gate[1]?'#d8ab62':'#35546b','#567182');
+   polygon(ctx,[[p0[0],p0[1]-tall],[p1[0],p1[1]-tall],[p2[0],p2[1]-tall],[p3[0],p3[1]-tall]],
+     x===a.gate[0]&&y===a.gate[1]?'#e8b96f':'#4e6e81','#6c8998');
+  }
+ }
+ if(a.route.length>1){ctx.strokeStyle='#64eee1';ctx.lineWidth=3;ctx.shadowColor='#58e5d4';ctx.shadowBlur=12;ctx.beginPath();a.route.forEach(([x,y],i)=>{const [cx,cy]=iso(x+.5,y+.5,s,ox,oy);i?ctx.lineTo(cx,cy-3):ctx.moveTo(cx,cy-3)});ctx.stroke();ctx.shadowBlur=0}
+ const [gx,gy]=iso(a.goal[0]+.5,a.goal[1]+.5,s,ox,oy);
+ ctx.fillStyle='#ff677c';ctx.shadowColor='#ff566c';ctx.shadowBlur=18;ctx.beginPath();ctx.arc(gx,gy-6,9,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
+ const [ax,ay]=iso(a.position[0]+.5,a.position[1]+.5,s,ox,oy);
+ ctx.strokeStyle='#b8fff4';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(ax,ay-43);ctx.lineTo(ax,ay);ctx.stroke();
+ ctx.shadowColor='#6dffe3';ctx.shadowBlur=22;ctx.fillStyle='#65ffe1';ctx.beginPath();ctx.arc(ax,ay-7,11,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
+ ctx.strokeStyle='#e7fffa';ctx.lineWidth=2;ctx.beginPath();ctx.arc(ax,ay-7,15,0,Math.PI*2);ctx.stroke();
+ ctx.fillStyle='#b5d0db';ctx.font='bold 15px Segoe UI';ctx.fillText('CV-01',ax+18,ay-15);
+ ctx.fillStyle='#ff8d92';ctx.fillText('TARGET',gx+15,gy-13);
+}
+function drawAll(){if(!state)return;drawCamera(state.arena);drawMap(state.arena)}
+async function refreshDiagnosis(){
+ try{
+  const o=await api('/api/diagnose',{observations:observationNotes});
+  $('posterior-bars').innerHTML=o.ranked.map(r=>`<div><div class="bar-label"><b>${escapeHtml(r.mechanism.replaceAll('_',' '))}</b><span>${(r.probability*100).toFixed(1)}%</span></div><div class="bar-bg"><div class="bar-fill" style="width:${r.probability*100}%"></div></div></div>`).join('');
+  $('probe-recommend').innerHTML=`<b>Suggested information-only probe:</b> ${o.next_probe.wait} wait steps · Expected gain ${o.next_probe.expected_information_gain_bits.toFixed(3)} bits.<br><small>${escapeHtml(o.warning)}</small>`;
+  $('observations').innerHTML=observationNotes.map((x,i)=>`<div>Observation ${i+1}: waited ${x.wait} steps · gate ${x.opened?'opened':'stayed closed'}</div>`).join('');
+ }catch(e){toast(e.message,true)}
+}
+async function queryEvidence(){
+ const q=$('evidence-question').value;
+ try{const out=await api('/api/evidence/ask',{question:q});$('evidence-results').innerHTML=out.matches.map(r=>`<div class="claim"><b>${escapeHtml(r.claim)}</b><span>STATUS: ${escapeHtml(r.state)} · ${escapeHtml(r.limitations)}</span><small>FROZEN SOURCE: ${escapeHtml(r.source)}</small></div>`).join('')}
+ catch(e){toast(e.message,true)}
+}
+async function loadTraces(){
+ try{const r=await api('/api/visual/rows');const options=r.rows.filter(x=>['qwen_rgb_only','qwen_rgb_with_guard'].includes(x.controller));
+  $('trace-select').innerHTML=options.map((x,i)=>`<option value="${i}">${escapeHtml(x.env)} · ${escapeHtml(x.controller)} · ${escapeHtml(x.seed)}</option>`).join('');selectedTrace=options;
+ }catch(e){toast(e.message,true)}
+}
+async function handleQwen(){
+ const source=$('visual-source').value;
+ let b64;
+ if(source==='arena'){
+  if(!state)throw Error('Simulator not yet available');
+  b64=$('camera').toDataURL('image/png').split(',')[1];
+ }else{
+  const file=$('visual-file').files[0];if(!file)throw Error('Choose an RGB image first');if(file.size>5*1024*1024)throw Error('Image must be <= 5MB');
+  const url=await new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(Error('Cannot read image'));r.readAsDataURL(file)});
+  b64=String(url).split(',')[1];
+ }
+ $('qwen-result').textContent='Contacting your local Qwen3-VL server…';
+ const history=(state?.events||[]).filter(e=>e.type==='executed'&&Number.isInteger(e.action)&&e.action>=0&&e.action<=6).slice(-12).map(e=>({action:e.action}));
+ const response=await api('/api/qwen/propose',{mission:$('visual-mission').value,image_base64:b64,history,review_only:source==='upload'});
+ lastQwen=response;
+ const suggestion=response.qwen.suggestion;
+ $('qwen-result').innerHTML=`<b>Proposed: ${escapeHtml(response.qwen.action_name)}</b><p>${escapeHtml(suggestion.reason)}</p><small>Source: ${escapeHtml(response.qwen.model)} · ${escapeHtml(response.notice)}</small>`;
+ $('approve-qwen').disabled=!(response.proposal?.safe);
+ await fetchState();
+ if(response.proposal&&!response.proposal.safe)toast('Qwen proposal vetoed by the safety agent; cannot execute.',true);
+ else toast('Qwen suggestion received. Explicit approval is required.');
+}
+function hook(){
+ document.querySelectorAll('[data-page]').forEach(e=>e.addEventListener('click',event=>{event.preventDefault();selectPage(e.dataset.page)}));
+ $('plan').addEventListener('click',()=>operation(async()=>{const p=await api('/api/mission/plan',{mission:$('mission').value});await fetchState();toast('Six-agent pipeline proposed: '+p.name)}));
+ $('approve').addEventListener('click',()=>operation(async()=>{if(!state?.pending)return;await api('/api/mission/approve',{token:state.pending.token,confirmed:true});await fetchState();toast('Approved action executed in local simulator')}));
+ $('batch').addEventListener('click',()=>operation(async()=>{if(!state?.pending)return;if(!confirm('Authorize up to 12 SIMULATOR actions? This never controls a physical robot.'))return;
+  const out=await api('/api/mission/batch',{token:state.pending.token,max_steps:12,confirmed:true});await fetchState();toast('Executed '+out.steps_executed+' simulator steps.')}));
+ $('stop').addEventListener('click',()=>operation(async()=>{await api('/api/mission/stop',{});await fetchState();toast('Pending actions canceled. Simulator execution stopped.')}));
+ $('reset').addEventListener('click',()=>operation(async()=>{if(!confirm('Reset the local demo arena to its starting state? Research 038 remains unchanged.'))return;
+  await api('/api/mission/reset',{confirmed:true});await fetchState();toast('Arena reset; frozen evidence untouched.')}));
+ document.querySelectorAll('[data-manual]').forEach(el=>el.addEventListener('click',()=>operation(async()=>{
+  const action=Number(el.dataset.manual);
+  await api('/api/mission/manual',{action,confirmed:true});await fetchState();
+ })));
+ $('map-iso').addEventListener('click',()=>{mapStyle='iso';$('map-iso').classList.add('selected');$('map-top').classList.remove('selected');drawAll()});
+ $('map-top').addEventListener('click',()=>{mapStyle='top';$('map-top').classList.add('selected');$('map-iso').classList.remove('selected');drawAll()});
+ $('export-log').addEventListener('click',()=>{if(!state)return;download('CausaVeri040_Demo_Execution_Log.json',JSON.stringify({notice:'Product demonstration only; no new scientific trials',events:state.events,metrics:state.metrics},null,2),'application/json')});
+ $('add-observation').addEventListener('click',()=>{if(observationNotes.length>=40)return toast('Maximum 40 demonstration observations',true);observationNotes.push({wait:Number($('wait-select').value),opened:$('opened-select').value==='true'});refreshDiagnosis();toast('Observation added as a demonstration note')});
+ $('load-archive').addEventListener('click',()=>operation(async()=>{const o=await api('/api/replay',{family:$('archive-family').value,wait:Number($('archive-wait').value),index:0});
+  $('archive-result').textContent=`Archived trial seed ${o.seed}: ${o.opened?'opened':'remained closed'}. Frozen source: ${o.source}.`;
+  observationNotes.push({wait:o.wait,opened:o.opened});await refreshDiagnosis();}));
+ $('visual-source').addEventListener('change',()=>{$('upload-row').hidden=$('visual-source').value!=='upload';$('approve-qwen').disabled=true});
+ $('ask-qwen').addEventListener('click',()=>operation(handleQwen));
+ $('approve-qwen').addEventListener('click',()=>operation(async()=>{if(!lastQwen?.proposal)return;await api('/api/mission/approve',{token:lastQwen.proposal.token,confirmed:true});
+  approvals.push({action:lastQwen.proposal.action});lastQwen=null;$('approve-qwen').disabled=true;await fetchState();toast('Qwen action executed in local simulator with explicit approval')}));
+ $('read-trace').addEventListener('click',()=>operation(async()=>{
+  const row=selectedTrace?.[Number($('trace-select').value)];if(!row)throw Error('Choose a trajectory');
+  const q=new URLSearchParams({controller:row.controller,env:row.env,seed:row.seed});const t=await api('/api/visual/trace?'+q);
+  $('trace-summary').innerHTML=`<b>${escapeHtml(row.env)}</b> · Success: ${escapeHtml(row.success)} · Steps: ${escapeHtml(row.steps)}<br><small>Frozen archive: ${escapeHtml(t.source)}</small>`;
+  $('trace-list').innerHTML=t.trajectory.slice(0,22).map((step,i)=>`<div class="trace-row">#${i+1} ${escapeHtml(JSON.stringify(step).slice(0,180))}</div>`).join('');
+ }));
+ $('trace-claim').addEventListener('click',queryEvidence);
+ $('export-handoff').addEventListener('click',()=>operation(async()=>{const d=await api('/api/handoff',{observations:observationNotes,approved_actions:approvals,question:$('evidence-question').value});
+  const appendix='\n\n## Cockpit 040 local demonstration\n\n- This dashboard is a deterministic simulator; robot hardware/ROS and SLAM are not connected.\n- Recorded simulator operations: '+String(state?.metrics.executed_actions||0)+'\n- Qwen actions executed in simulator after approval: '+String(state?.metrics.qwen_executed||0)+'\n- These are NOT scientific experiments.\n';
+  download('CausaVeri_040_Application_Handoff.md',d.markdown+appendix,'text/markdown');toast('Traceable Markdown handoff exported.')}));
+}
+async function start(){
+ hook();const clock=()=>{$('clock').textContent=new Date().toLocaleTimeString('en-GB',{hour12:false})};clock();setInterval(clock,1000);
+ try{await fetchState();await Promise.all([loadTraces(),refreshDiagnosis()]);toast('Mission Cockpit ready · frozen Research 038 verified');}
+ catch(e){toast('Startup error: '+e.message,true)}
+ // Refresh connection state without replacing current browser interaction.
+ setInterval(async()=>{if(busy)return;try{await fetchState()}catch(e){}},7000);
+ window.addEventListener('resize',()=>{if(view==='command')drawAll()});
+}
+document.addEventListener('DOMContentLoaded',start);

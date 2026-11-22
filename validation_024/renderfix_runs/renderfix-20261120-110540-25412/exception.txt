@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "G:\CausaVeri-Agent\patches\Neural024RenderFix\src\causaveri_neural024_renderfix\runner.py", line 157, in execute
+    raise RuntimeError('Held-out evaluation failed; inspect evaluate_heldout_mechanism.log')
+RuntimeError: Held-out evaluation failed; inspect evaluate_heldout_mechanism.log

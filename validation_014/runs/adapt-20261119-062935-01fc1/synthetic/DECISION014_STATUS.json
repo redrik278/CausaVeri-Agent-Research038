@@ -1,0 +1,102 @@
+{
+  "babyai_transfer_completed": false,
+  "capacity_matched_models": true,
+  "common_history": {
+    "different": 803,
+    "diffuse_offline_brier": 0.222178,
+    "module_offline_brier": 0.226106,
+    "n": 11520,
+    "post_shift_different": 544,
+    "post_shift_n": 5760
+  },
+  "diffuse_parameter_count": 12,
+  "distinct_synthetic_instances": 1440,
+  "identified_scm": false,
+  "module_parameter_count": 12,
+  "paired": {
+    "independent_train_repeats": 6,
+    "method": "Training-repeat-cluster paired bootstrap, exploratory only. Avoid gate-level pseudo-replication.",
+    "per_family": {
+      "load_penalty": {
+        "cost_ci95_exploratory": [
+          -0.561111,
+          0.327778
+        ],
+        "cost_difference": -0.15,
+        "first_action_differences": 0,
+        "matched_instances": 360,
+        "online_minus_frozen_success": 0.033333,
+        "success_ci95_exploratory": [
+          -0.022222,
+          0.052778
+        ],
+        "success_difference": 0.016667
+      },
+      "long_jam": {
+        "cost_ci95_exploratory": [
+          0.111111,
+          0.722222
+        ],
+        "cost_difference": 0.394444,
+        "first_action_differences": 0,
+        "matched_instances": 360,
+        "online_minus_frozen_success": -0.022222,
+        "success_ci95_exploratory": [
+          -0.047222,
+          0.016667
+        ],
+        "success_difference": -0.016667
+      },
+      "paint_flip_only": {
+        "cost_ci95_exploratory": [
+          -0.161111,
+          0.733333
+        ],
+        "cost_difference": 0.3,
+        "first_action_differences": 0,
+        "matched_instances": 360,
+        "online_minus_frozen_success": -0.022222,
+        "success_ci95_exploratory": [
+          -0.047222,
+          0.030556
+        ],
+        "success_difference": -0.005556
+      },
+      "short_jam": {
+        "cost_ci95_exploratory": [
+          -0.605556,
+          0.416667
+        ],
+        "cost_difference": -0.077778,
+        "first_action_differences": 0,
+        "matched_instances": 360,
+        "online_minus_frozen_success": 0.008333,
+        "success_ci95_exploratory": [
+          -0.030556,
+          0.052778
+        ],
+        "success_difference": 0.011111
+      }
+    },
+    "primary": {
+      "cost_ci95_exploratory": [
+        -0.248148,
+        0.324074
+      ],
+      "cost_difference": 0.055556,
+      "first_action_differences": 0,
+      "matched_instances": 1080,
+      "online_minus_frozen_success": 0.006481,
+      "success_ci95_exploratory": [
+        -0.018519,
+        0.026852
+      ],
+      "success_difference": 0.003704
+    }
+  },
+  "patch": "014",
+  "policy_episodes": 8640,
+  "ready_for_q1_submission": false,
+  "runtime_seconds": 30.109,
+  "synthetic_completed": true
+}

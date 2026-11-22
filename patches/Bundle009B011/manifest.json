@@ -1,0 +1,59 @@
+{
+  "bundle": "009B+010+011",
+  "description": "additive combined research patch: planning repair, six roles, matched seeded benchmarks; Windows PowerShell Python -c quoting fixed",
+  "installer_sha256": "c1ae240fb14b7fc3a69f6c694c4ed17acd5ffdd681fc4a33999d33fc4b1694b9",
+  "files": [
+    {
+      "path": "payload/validation_009b/docs/README.md",
+      "sha256": "7d6c8b2d76d46c5cd9836d768dd1ad3466b51e23d4aa497580b707f91ebde518"
+    },
+    {
+      "path": "payload/validation_009b/src/causaveri_repair009b/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "payload/validation_009b/src/causaveri_repair009b/recovery.py",
+      "sha256": "8987ad3c4a6eded20eb9223c069ddeed4038485629d0fd4c60e79978f821a159"
+    },
+    {
+      "path": "payload/validation_009b/tests/test_repair009b.py",
+      "sha256": "6de19ba266bf95a7e46883c12a48ae35eb9d67b6074e96360436c7183fff4af8"
+    },
+    {
+      "path": "payload/validation_010/docs/README.md",
+      "sha256": "331df9a4dad05440fe5e6168e4832bdbbed65a313a7e6d97dcb465d295f039f9"
+    },
+    {
+      "path": "payload/validation_010/src/causaveri_integrate010/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "payload/validation_010/src/causaveri_integrate010/pipeline.py",
+      "sha256": "beeddee46a96fd9c8f26c3418e221f07d7e576eab7ad02a547cbce5ed15eca02"
+    },
+    {
+      "path": "payload/validation_010/tests/test_integration010.py",
+      "sha256": "900f29860fa0f33795ec68b3a9afff772ba3422e18d7676cbb560c279cce7eee"
+    },
+    {
+      "path": "payload/validation_011/docs/README.md",
+      "sha256": "b421fae0cfb96285b84af2a3826f46d4e139a87347aed095dd13480ee45c437d"
+    },
+    {
+      "path": "payload/validation_011/src/causaveri_bench011/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "payload/validation_011/src/causaveri_bench011/bundle.py",
+      "sha256": "0b0a62bf1eedd493b0ca2901b89afe24f278b28161acb5c36347f94fb3f3fb43"
+    },
+    {
+      "path": "payload/validation_011/src/causaveri_bench011/statistics.py",
+      "sha256": "efc7c849cfb316c37697c6c2aa898f65a76d45405ad7961add85d6a56595e2d5"
+    },
+    {
+      "path": "payload/validation_011/tests/test_benchmark011.py",
+      "sha256": "355c4b53e75c9aecd0a1a30c674f9c6d925a1355e8de47e639079a3db9741404"
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 92900001,
+    "policy": "rgb_only_vlm",
+    "success": 0,
+    "steps": 15,
+    "reward": 0.0,
+    "vlm_calls": 15,
+    "vlm_invalid": 0,
+    "vlm_transport_errors": 0,
+    "blocked_forward": 9,
+    "rescue_turns": 3,
+    "native_step_cap": 576,
+    "truncated": false,
+    "terminated": false,
+    "call_budget_exhausted": false,
+    "runtime_seconds": 13.547,
+    "observation_used_for_decision": "rendered_public_RGB + mission + own action history",
+    "symbolic_input_to_decision": false,
+    "privileged_pose_input_to_decision": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\":\"forward\",\"reason\":\"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "9e851177c6b7b06b",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        17
+      ],
+      "scoring_only_new_pos": [
+        13,
+        18
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "0e931f98ba662016",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        18
+      ],
+      "scoring_only_new_pos": [
+        13,
+        19
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "7b05d403f2b1729f",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        19
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move closer to the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move closer to the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move closer to the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move closer to the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "050af26b0a4d277e",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "050af26b0a4d277e",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "050af26b0a4d277e",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 1,
+      "action_name": "right",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "050af26b0a4d277e",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": false,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 2,
+      "action_name": "forward",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": false,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": true,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 0,
+      "action_name": "left",
+      "model_action": 2,
+      "reason": "move toward the red door",
+      "raw_response": "{\"action\": \"forward\", \"reason\": \"move toward the red door\"}",
+      "response_valid": true,
+      "parse_error": null,
+      "transport_error": null,
+      "visual_hash": "76ba212b27e92634",
+      "visual_unchanged": true,
+      "rescue_turn": true,
+      "scoring_only_old_pos": [
+        13,
+        20
+      ],
+      "scoring_only_new_pos": [
+        13,
+        20
+      ],
+      "blocked_forward": false,
+      "reward": 0.0
+    }
+  ]
+}

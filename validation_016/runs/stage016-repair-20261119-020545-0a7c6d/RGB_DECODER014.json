@@ -1,0 +1,7 @@
+{
+  "ambiguous_sprite_hashes": 0,
+  "image_resolution": "fixed per MiniGrid renderer",
+  "supervised_tiles": 83496,
+  "training_frames": 1704,
+  "unique_templates": 46
+}

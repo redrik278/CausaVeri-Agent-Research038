@@ -1,0 +1,335 @@
+{
+  "run_id": "research036-20261121-090547-5dff01",
+  "protocol": {
+    "research": "CausaVeri-Agent 036",
+    "training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+    "repeats": 5,
+    "seeds": 10,
+    "budget": 110,
+    "babyai_seeds": 3,
+    "bootstrap": 900,
+    "rgb_seeds": 2,
+    "qwen_seeds": 2,
+    "qwen_steps": 110,
+    "qwen_calls": 3,
+    "vision_train": 9,
+    "new_family_names": [
+      "alternating_latch",
+      "cross_gate_latch",
+      "epoch_reset"
+    ],
+    "native_seed_prefix": 360000000,
+    "babyai_seed_prefix": 361000000,
+    "vision_seed_prefix": 362000000,
+    "qwen_seed_prefix": 363000000,
+    "predeclared_before_outcomes": true,
+    "family_design_independent_of_developer": false,
+    "models": "robust42 vs generic42 vs neural42, cloned frozen42 and heuristic",
+    "Qwen_only_and_Qwen_plus_collision_guard_separate": true,
+    "manuscript_written": false,
+    "old_PPO_retraining": false
+  },
+  "execution_complete": true,
+  "scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+  "stages": {
+    "evidence_audit": {
+      "completed": true,
+      "source_training_sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4",
+      "source_035_status_sha256": "3dc43bf7e49e621e3ff16bf9eedef8dc7099cd24dab8c2d933bd3118d07a27a5",
+      "source_035_raw_pairs_sha256": "c38c4e27f2c2aaab2b21771dfb96c7dc16f62b7b247c50814dbb0a978ef1d0dc",
+      "previous035_run": "research035-20261121-052910-d4710c",
+      "previous035_computations_rerun": false,
+      "previous_PPO_weights_retrained": false,
+      "source_035_scientific_verdict": "NO_GO_FOR_ALL_ORIGINAL_CLAIMS",
+      "previous_ppo_observation_matched_to_known_map_planner": false,
+      "strong_published_neural_baseline_fairness_verified": false,
+      "prior_success_cannot_replace_new_independent_results": true
+    },
+    "native42": {
+      "completed": true,
+      "native_episode_rows": 750,
+      "babyai_episode_rows": 75,
+      "matched_primary_settings": 150,
+      "training_feedback_counts_by_repeat": {
+        "0": 95,
+        "1": 85,
+        "2": 93,
+        "3": 84,
+        "4": 89
+      },
+      "same_parameter_count_for_main_three_models": true,
+      "learning_hyperparameters_matched": false,
+      "structural_function_classes_matched": false,
+      "heldout_from_previous_035_family_definitions": true,
+      "externally_independent_benchmark": false,
+      "native_identity_verifier_violations": 0,
+      "mechanism_family_identity_supplied_to_model": false,
+      "identified_structural_causal_model": false,
+      "mini": {
+        "n_primary_matched_settings": 150,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic42",
+          "neural42",
+          "frozen42",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic42": {
+            "cost_delta": {
+              "mean": -0.18667,
+              "repeat_cluster_ci95": [
+                -0.36,
+                -0.02667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neural42": {
+            "cost_delta": {
+              "mean": -6.11333,
+              "repeat_cluster_ci95": [
+                -6.74,
+                -5.58
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "frozen42": {
+            "cost_delta": {
+              "mean": -101.69333,
+              "repeat_cluster_ci95": [
+                -101.97333,
+                -101.47333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.33333,
+              "repeat_cluster_ci95": [
+                0.33333,
+                0.33333
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": 1.43333,
+              "repeat_cluster_ci95": [
+                1.11333,
+                1.8
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "babyai": {
+        "n_primary_matched_settings": 15,
+        "n_repeat_clusters": 5,
+        "arms": [
+          "guarded",
+          "generic42",
+          "neural42",
+          "frozen42",
+          "heuristic"
+        ],
+        "comparisons": {
+          "generic42": {
+            "cost_delta": {
+              "mean": -0.13333,
+              "repeat_cluster_ci95": [
+                -0.33333,
+                0.26667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "neural42": {
+            "cost_delta": {
+              "mean": -8.13333,
+              "repeat_cluster_ci95": [
+                -10.33333,
+                -5.86667
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "frozen42": {
+            "cost_delta": {
+              "mean": -101.33333,
+              "repeat_cluster_ci95": [
+                -102.13333,
+                -100.33333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.33333,
+              "repeat_cluster_ci95": [
+                0.33333,
+                0.33333
+              ]
+            }
+          },
+          "heuristic": {
+            "cost_delta": {
+              "mean": 3.8,
+              "repeat_cluster_ci95": [
+                2.46667,
+                5.13333
+              ]
+            },
+            "success_delta": {
+              "mean": 0.0,
+              "repeat_cluster_ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      },
+      "policy_summaries": {
+        "guarded": {
+          "n": 150,
+          "success_rate": 1,
+          "mean_steps": 17.98
+        },
+        "generic42": {
+          "n": 150,
+          "success_rate": 1,
+          "mean_steps": 18.166666666666668
+        },
+        "neural42": {
+          "n": 150,
+          "success_rate": 1,
+          "mean_steps": 24.093333333333334
+        },
+        "frozen42": {
+          "n": 150,
+          "success_rate": 0.6666666666666666,
+          "mean_steps": 46.34
+        },
+        "heuristic": {
+          "n": 150,
+          "success_rate": 1,
+          "mean_steps": 16.546666666666667
+        }
+      }
+    },
+    "neural_fairness": {
+      "completed": true,
+      "source_evaluation_statuses": [
+        {
+          "path": "validation_024\\evalfix_runs\\evalfix-20261120-132629-22552\\NEURAL024_EVALFIX_STATUS.json",
+          "status_sha256": "1df686ed46202b2697287bf812cc30307dd4159624754e094ea938b8e1b7444b",
+          "reported_completed": true
+        }
+      ],
+      "prior_ppo_weights_modified_or_retrained": false,
+      "prior_ppo_fairness_metadata": {
+        "same_task": true,
+        "same_observations": false,
+        "same_budget": false,
+        "published_algorithm_replication": true,
+        "identical_action_interface": false,
+        "independent_seeds": true,
+        "checkpoint_provenance": true
+      },
+      "published_neural_baseline_fairly_matched": false,
+      "new_42_scalar_neural_hazard_predictor_is_not_published_ppo": true,
+      "blocker_for_scientific_comparison": "Prior PPO used partial symbolic views and different learning budget; local known-map planning has different information. Fair published neural-agent superiority requires a new observation/budget-matched implementation and external validation."
+    },
+    "external": {
+      "completed": true,
+      "state": "NOT_EVALUATED",
+      "independent_sources_verified": false,
+      "external_visual_generalization_supported": false,
+      "self_reported_sources": 0,
+      "n_images": 0,
+      "note": "No independent external annotated image dataset supplied"
+    },
+    "visual": {
+      "completed": true,
+      "qwen_requested": true,
+      "renderer_supervised_decoder": true,
+      "visual_known_route_map_and_pose": true,
+      "raw_qwen_decisions_separate_from_collision_guard": true,
+      "external_camera_generalization": false,
+      "qwen_only_successes": 0,
+      "qwen_only_calls": 348,
+      "qwen_available": true,
+      "qwen_runtime_error": null,
+      "n_native_rgb_episodes": 75,
+      "n_qwen_episodes": 8,
+      "qwen_hybrid_successes": 0,
+      "qwen_hybrid_calls": 348,
+      "qwen_hybrid_overrides": 108,
+      "qwen_gate_action_changes": 0,
+      "policy_summaries": {
+        "generic42_rgb": {
+          "n": 30,
+          "success": 30,
+          "mean_steps": 18.533333333333335,
+          "qwen_action_changes": 0
+        },
+        "mixture42_rgb": {
+          "n": 30,
+          "success": 30,
+          "mean_steps": 18.466666666666665,
+          "qwen_action_changes": 0
+        },
+        "qwen_guarded_rgb": {
+          "n": 15,
+          "success": 15,
+          "mean_steps": 20,
+          "qwen_action_changes": 0
+        }
+      },
+      "image_only_qwen_decisions": true,
+      "external_images_evaluated_here": false
+    }
+  },
+  "failures": {},
+  "scientific_flags": {
+    "stronger_than_equal_scalar_generic": true,
+    "better_than_frozen": true,
+    "fresh_native_mechanisms_executed": true,
+    "qwen_raw_autonomy_demonstrated": false,
+    "external_image_generalization_verified": false,
+    "published_neural_baseline_truly_matched": false,
+    "structural_causal_model_identified": false,
+    "all_supported": false
+  },
+  "all_scientific_objectives_achieved": false
+}

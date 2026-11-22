@@ -1,0 +1,55 @@
+{
+  "patch": "013",
+  "package": "CausaVeri-Agent-Decision013",
+  "version": "0.2.0",
+  "installer_sha256": "5e1f0ef4378b645c3d90bf4a0050232eb62a6624dda894823ec85e61c9f09474",
+  "files": [
+    {
+      "path": "payload/validation_013/docs/PREREGISTERED_DESIGN.md",
+      "sha256": "9ab94f31a3e485004b379e462f391eae3a252878d8d3cb1d01c0ac9cb769cee2",
+      "size_bytes": 3056
+    },
+    {
+      "path": "payload/validation_013/docs/README.md",
+      "sha256": "2ed80de5e4c2adfbed2f7afae24604a3fb70d3035a711b3b8fb80a710f324229",
+      "size_bytes": 2249
+    },
+    {
+      "path": "payload/validation_013/src/causaveri_decision013/__init__.py",
+      "sha256": "bf8de1801b19f5ace6875e8728ac65e25b4bfff222e94a47a9d8b133e73d7e92",
+      "size_bytes": 155
+    },
+    {
+      "path": "payload/validation_013/src/causaveri_decision013/experiment.py",
+      "sha256": "89c2a6d8ffd8734fd9eb2ed8143cb6a11306994180a557e432319c0e03cb1223",
+      "size_bytes": 19990
+    },
+    {
+      "path": "payload/validation_013/src/causaveri_decision013/mechanisms.py",
+      "sha256": "cba5aab4736bd0104583da9b19d4623d6e0c0dd854ab362f36ac0e6905de515b",
+      "size_bytes": 5752
+    },
+    {
+      "path": "payload/validation_013/src/causaveri_decision013/models.py",
+      "sha256": "d91f859add411e366da1acecd8dc1f63d841d6c515b3f103463db648a78284ce",
+      "size_bytes": 4968
+    },
+    {
+      "path": "payload/validation_013/src/causaveri_decision013/policies.py",
+      "sha256": "4a010684fbb84ffdf83d431cf218d23419e38d0d0c408b1536183e85b91ae9f6",
+      "size_bytes": 1641
+    },
+    {
+      "path": "payload/validation_013/tests/run_tests.py",
+      "sha256": "66a6c0b30228388ffeb2a961ac4ecbec4bdacfe642b2cabe1f90a2bf41b6d950",
+      "size_bytes": 254
+    },
+    {
+      "path": "payload/validation_013/tests/test_decision013.py",
+      "sha256": "e92440abd672d567c9aa105d70a36da5291d47b78bbb6a6ccf1d407a7fce7560",
+      "size_bytes": 5637
+    }
+  ],
+  "scope": "additive_validation_013_only",
+  "study": "synthetic mechanism-route pilot; no claims of SCM identification"
+}

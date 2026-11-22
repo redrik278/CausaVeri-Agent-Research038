@@ -1,0 +1,5 @@
+# Patch 010: six functional agents on a local RGB or structured observation stream
+
+The six roles are perception, spatial memory, learned predictive dynamics, constrained counterfactual-risk planning, transition verification, and coordination. An RGB-only evaluation policy consumes the **rendered public local image**, the task text, and its action history; its fixed-renderer tile decoder was trained on disjoint training seeds with symbolic supervision. No hidden simulator map, agent position, privileged carrying state, or symbolic observation is passed into the RGB policy at test time. A separate offline Qwen3-VL audit is advisory only, not a decision influence; a successful six-role execution **does not imply** that the VLM was used for planning.
+
+The intervention-trained predictive graph remains a **parent-screened dynamics model**, not an identified structural causal model. The planner uses model-weighted path cost and verified local interventions; it does not implement exact long-horizon counterfactual inference.

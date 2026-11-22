@@ -1,0 +1,13 @@
+accuracy,correct,n,reference,variant
+0.0,0,3,ball,full
+0.6666666666666666,2,3,box,full
+0.6666666666666666,2,3,door,full
+0.3333333333333333,1,3,empty,full
+0.0,0,2,key,full
+0.0,0,2,wall,full
+0.0,0,3,ball,crop
+0.3333333333333333,1,3,box,crop
+0.3333333333333333,1,3,door,crop
+1.0,3,3,empty,crop
+1.0,2,2,key,crop
+0.0,0,2,wall,crop

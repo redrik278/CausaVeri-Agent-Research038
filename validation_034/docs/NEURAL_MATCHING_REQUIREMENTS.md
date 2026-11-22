@@ -1,0 +1,7 @@
+# Published neural-agent comparison still required for a strong claim
+
+The verified three-seed upstream PPO held-out experiment earned zero mean return after 80,000 frames per training seed, but used different observations, starting map information, and training budgets from the known-map CausaVeri model. Those historical weights cannot be retrospectively turned into a strong and matched published-paper benchmark.
+
+A credible benchmark must preregister the neural implementation and exact source revision, observation interface, known initial pose, global public map availability, visible-action and reward interface, amount of teacher supervision, policy-train and test environment families, training frame budgets, checkpoint selection, number of independent seeds, and exact success/cost endpoints. Both agents must be evaluated on new matched seed blocks without access to hidden mechanism labels. For published BabyAI paper reproducibility, follow the original paper environment, demonstration budget, and training schedule, not an abbreviated substitute.
+
+This package does **not** auto-retrain an ill-matched PPO model or invent scores; `NEURAL_FAIRNESS034_STATUS.json` deliberately reports `strong_published_neural_fair_comparison_complete = false` until real evidence exists. The 20-parameter logistic predictor in native Stage 034 is a valid history-based *noncausal control*, not a strong published navigation agent.

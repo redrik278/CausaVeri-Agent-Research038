@@ -1,0 +1,292 @@
+[
+  {
+    "action": "long",
+    "gate": 0,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 8,
+      "done": false,
+      "success": 0,
+      "total_cost": 8
+    },
+    "public_observation": {
+      "index": 0,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "blue"
+      },
+      "remaining_budget": 40,
+      "remaining_gates": 8,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "blue"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 0,
+      "p": 0.7795275590551181,
+      "paint_exact_count": 121,
+      "paint_weight": 0.0,
+      "shared_parent_count": 125,
+      "supported": true
+    }
+  },
+  {
+    "action": "short",
+    "gate": 1,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 10
+    },
+    "public_observation": {
+      "index": 1,
+      "load": "low",
+      "long": {
+        "material": "steel",
+        "paint": "red"
+      },
+      "remaining_budget": 32,
+      "remaining_gates": 7,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "red"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 0,
+      "p": 0.889763779527559,
+      "paint_exact_count": 119,
+      "paint_weight": 0.0,
+      "shared_parent_count": 125,
+      "supported": true
+    }
+  },
+  {
+    "action": "long",
+    "gate": 2,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "long",
+      "budget_exceeded": false,
+      "cost": 4,
+      "done": false,
+      "success": 1,
+      "total_cost": 14
+    },
+    "public_observation": {
+      "index": 2,
+      "load": "high",
+      "long": {
+        "material": "wood",
+        "paint": "blue"
+      },
+      "remaining_budget": 30,
+      "remaining_gates": 6,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 1,
+      "p": 0.7674418604651163,
+      "paint_exact_count": 121,
+      "paint_weight": 0.0,
+      "shared_parent_count": 125,
+      "supported": true
+    }
+  },
+  {
+    "action": "short",
+    "gate": 3,
+    "hidden_mechanism_offline_only": "normal",
+    "outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 16
+    },
+    "public_observation": {
+      "index": 3,
+      "load": "low",
+      "long": {
+        "material": "glass",
+        "paint": "gray"
+      },
+      "remaining_budget": 26,
+      "remaining_gates": 5,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 0,
+      "p": 0.7049180327868853,
+      "paint_exact_count": 112,
+      "paint_weight": 0.0,
+      "shared_parent_count": 120,
+      "supported": true
+    }
+  },
+  {
+    "action": "safe",
+    "gate": 4,
+    "hidden_mechanism_offline_only": "long_jam",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 22
+    },
+    "public_observation": {
+      "index": 4,
+      "load": "high",
+      "long": {
+        "material": "glass",
+        "paint": "red"
+      },
+      "remaining_budget": 24,
+      "remaining_gates": 4,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "short",
+    "gate": 5,
+    "hidden_mechanism_offline_only": "long_jam",
+    "outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 2,
+      "done": false,
+      "success": 1,
+      "total_cost": 24
+    },
+    "public_observation": {
+      "index": 5,
+      "load": "low",
+      "long": {
+        "material": "wood",
+        "paint": "gray"
+      },
+      "remaining_budget": 18,
+      "remaining_gates": 3,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "steel",
+        "paint": "blue"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 1,
+      "p": 0.8914728682170543,
+      "paint_exact_count": 3,
+      "paint_weight": 0.0,
+      "shared_parent_count": 125,
+      "supported": true
+    }
+  },
+  {
+    "action": "safe",
+    "gate": 6,
+    "hidden_mechanism_offline_only": "long_jam",
+    "outcome": {
+      "action": "safe",
+      "budget_exceeded": false,
+      "cost": 6,
+      "done": false,
+      "success": 1,
+      "total_cost": 30
+    },
+    "public_observation": {
+      "index": 6,
+      "load": "high",
+      "long": {
+        "material": "glass",
+        "paint": "red"
+      },
+      "remaining_budget": 16,
+      "remaining_gates": 2,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "wood",
+        "paint": "gray"
+      }
+    },
+    "selected_prediction": null
+  },
+  {
+    "action": "short",
+    "gate": 7,
+    "hidden_mechanism_offline_only": "long_jam",
+    "outcome": {
+      "action": "short",
+      "budget_exceeded": false,
+      "cost": 10,
+      "done": true,
+      "success": 0,
+      "total_cost": 40
+    },
+    "public_observation": {
+      "index": 7,
+      "load": "high",
+      "long": {
+        "material": "steel",
+        "paint": "blue"
+      },
+      "remaining_budget": 10,
+      "remaining_gates": 1,
+      "safe": {
+        "known_cost": 6
+      },
+      "short": {
+        "material": "glass",
+        "paint": "red"
+      }
+    },
+    "selected_prediction": {
+      "feedback_count": 0,
+      "p": 0.5294117647058824,
+      "paint_exact_count": 2,
+      "paint_weight": 0.0,
+      "shared_parent_count": 117,
+      "supported": true
+    }
+  }
+]

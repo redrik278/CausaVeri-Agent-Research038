@@ -1,0 +1,77 @@
+{
+  "original_run_id": "prepub-20261119-074644-bf448",
+  "parameters": {
+    "maxsteps": 600,
+    "rate": 0.38,
+    "rgb_train": 16,
+    "seeds": 6,
+    "train_seeds": 7
+  },
+  "ready_for_q1_submission": false,
+  "recovery_run_id": "stage016-repair-20261119-020545-0a7c6d",
+  "scientific_claims_unchanged": true,
+  "source_018_status": {
+    "completed": true,
+    "conditions": {
+      "actual_minigrid_engine": true,
+      "babyai_continuity_completed": false,
+      "direct_babyai_transfer_of_015_model": false,
+      "independent_external_visual_generalization": false,
+      "independent_repeats_ge_5": true,
+      "independently_verified_causal_identification": false,
+      "matched_local_diffuse": true,
+      "primary_success_and_steps_gain_ci_exclude_zero": false,
+      "published_strong_baselines_reproduced": false,
+      "qwen_rgb_autonomous_policy_validated": false
+    },
+    "elapsed_seconds": 46.016,
+    "engine": "minigrid",
+    "manuscript_written": false,
+    "policy_episodes": 3840,
+    "primary": {
+      "different_first_actions": 0,
+      "local_minus_diffuse_steps": -0.811111,
+      "local_minus_diffuse_success": 0.0,
+      "local_minus_frozen_success": 0.488889,
+      "n_matched_blocks": 360,
+      "steps_ci95_exploratory": [
+        -1.030556,
+        -0.608333
+      ],
+      "success_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    },
+    "prior_evidence_review_scope": "Uploaded summary snapshots only, not reanalysis of previous raw traces.",
+    "prior_evidence_verified": 5,
+    "ready_for_q1_submission": false,
+    "research_gate": "NO_GO_FOR_CAUSAL_SUPERIORITY_CLAIM",
+    "run_id": "prepub-20261119-074644-bf448",
+    "study_cautions": [
+      "Fixed map and privileged localization for 015",
+      "014-domain adapter re-trained for 016, not direct learned-weight transfer",
+      "Published-paper baseline reproduction incomplete",
+      "Exploratory confidence intervals with finite independent training repeats",
+      "Unidentified structural causal model"
+    ],
+    "unique_settings": 480,
+    "unresolved_claim": "Intervention-conditioned mechanism modeling has not shown robust causal superiority over sufficiently matched noncausal comparators across real BabyAI shifts.",
+    "versions": {
+      "gymnasium": "1.4.0",
+      "minigrid": "2.5.0",
+      "numpy": "2.4.6",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.9",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "source_file_sha256": {
+    "015/MECHANISM015_REPORT.md": "ed3414e8a4d518d16e5f037d482f9d26f493a52382aee9400556fb6c816ca75a",
+    "016/TRANSFER016_REPORT.md": "dd76284c9a80b2ca075e32f3a0af261fab7a0851b496d8aad0845609afce8c8a",
+    "016/TRANSFER016_STATUS.json": "4b6993d31af94890ba447e4fd1cc842ca9a5b4308100d3b1a5f5622247c23893",
+    "017/BASELINES017_REPORT.md": "831ed3b726d9e711a55933eb7bde5fb95e1e2634c6c19b129617e1e48876b8b2",
+    "018/PRESUBMISSION018_REPORT.md": "b84a8d22378284ab96d149bb4a47f9d58d816c3e992c2d130cc548c6f0947e53",
+    "018/PRESUBMISSION018_STATUS.json": "03fc6ac786664104162d8d9f838fbba790f1a8b74cf18beda176df8ee1c1b788"
+  }
+}

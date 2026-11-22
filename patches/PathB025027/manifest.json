@@ -1,0 +1,49 @@
+{
+  "patch": "PathB025-027",
+  "installer_sha256": "020a99a8e5a4ccb3530673adad7a8bf8cd6d5829df166b5bcd9ba45f5f1ed3fb",
+  "files": [
+    {
+      "path": "payload/validation_pathb/docs/PROTOCOL_PATHB.md",
+      "sha256": "07979d3d9df578c1946ac69bb4cfe792d35ac77b70613334afe404331a47fc40"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/__init__.py",
+      "sha256": "2bc24b18ed04cd8d57aa5f250b87282623a3e3d92a33a113e7db35f9fb58041a"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/experiment.py",
+      "sha256": "58bbee6f530f6eecdd6c9bb9363b93a7491516198cb7e8e8449da4ffe9412f15"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/main.py",
+      "sha256": "4a33751d46b72f9e167bc39fe1cd4047da410760397f7d0246c127c2162980a3"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/mechanism.py",
+      "sha256": "52ff286bab9d0ed35cbf7524dfedd58e1deac782df5a7fe7700e74777cbafdca"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/neural.py",
+      "sha256": "cfa2653577aa01f5da2d6afbab32db96f30a09dc69ff5870154bd9211015965a"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/server.py",
+      "sha256": "93f7ca88f3f50d138d915e16455b4d8957acf0062d8edc678bcbd10e4586d53f"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/stats.py",
+      "sha256": "5419299488c3870377815b05c5d8dda9afa922545002c16ec788379e9e55aa9a"
+    },
+    {
+      "path": "payload/validation_pathb/src/causaveri_pathb/vision.py",
+      "sha256": "0dfc2dc2dbcce0a4f44b224638b50017f2b9d4d38778e1eeaf7aa29dc874f738"
+    },
+    {
+      "path": "payload/validation_pathb/tests/test_pathb.py",
+      "sha256": "f8be8cc80f18eb3a71f7f239629fe0b7655551800b14b01465eaa922ab4019e3"
+    }
+  ],
+  "scientific_gate": "NOT_AUTOMATICALLY_Q1_READY",
+  "prior_patch_files_modified": false,
+  "prepared_for": "G:\\CausaVeri-Agent and F:\\Downloads"
+}

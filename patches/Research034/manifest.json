@@ -1,0 +1,103 @@
+{
+  "patch": "Research034",
+  "installer_sha256": "e1d6b44f796b0fdc9c3798f392676715fcefaba152e44416ca8113f1321041e3",
+  "files": [
+    {
+      "path": "payload/validation_034/docs/EXTERNAL_IMAGE_DATASET_README.md",
+      "sha256": "dcbbc294fe3a1a034f4b44676466dc3950403d5b95cb9995d05f4eb178f0b5c7"
+    },
+    {
+      "path": "payload/validation_034/docs/NEURAL_MATCHING_REQUIREMENTS.md",
+      "sha256": "7a281e10923eed283fd00f3748bc81789bc9702cfa25ce2778d58ebf883a7533"
+    },
+    {
+      "path": "payload/validation_034/docs/PROTOCOL034.md",
+      "sha256": "1b5a4ab0cd39a7105061863171284b9b16dd15e90921bd4c80c2fcdbf0ad7c5d"
+    },
+    {
+      "path": "payload/validation_034/reference/COMMON_HISTORY028.csv",
+      "sha256": "c753534bfecc44b4d2d8a5ba0c90a00f9835a9a31d8d03c061430e1b40fd0248"
+    },
+    {
+      "path": "payload/validation_034/reference/MASTER_STATUS028033.json",
+      "sha256": "7d4cfffd1cbf192b24a3772d3947095144b8746b2ef07490c690e337c617bb7d"
+    },
+    {
+      "path": "payload/validation_034/reference/PAIRED028.csv",
+      "sha256": "08306d87c22288e517153aabbbe1542e703d800de575adc098cb5a12118697ce"
+    },
+    {
+      "path": "payload/validation_034/reference/PROTOCOL028.json",
+      "sha256": "836d12d0616135f1187cdc3cd85d6666f6f607a9ab45169509d2d6b428c60ec2"
+    },
+    {
+      "path": "payload/validation_034/reference/TRAINING028.csv",
+      "sha256": "729b5d78cbe1e26da8cc5cca78c04958c550154bd2e1c1a717802d4e5df2eac4"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/__init__.py",
+      "sha256": "e7fbac397199a8772a1cde82e01b546198b29e980987426edeb2765c8b266ba7"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/eval.py",
+      "sha256": "13e423baa8e7d3469133b6c5607bf06f73a6a49a8aea3a1ce2dfb01271b103e8"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/external.py",
+      "sha256": "c2d053379a112df3d1a596b54c67710f785d42d3507c51dcc354a67d218e88c0"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/intervention.py",
+      "sha256": "3b9bec8e0b74f403e01c312916b870c4c6200c6a0d7f684bdfcc7dc6b4e5e5d2"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/main.py",
+      "sha256": "20a0a38f8c795ef224a0f4f94aa5a6fd2a726ea71390a2e9bddb39298e42540b"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/model.py",
+      "sha256": "0f8b1d0f283c6b809b40996dd23495e7b15e8dc51f06863d273485c217ef8b24"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/native.py",
+      "sha256": "f8c7af2c48b95ace2aaa16603e503aec7bd90234bcafafec1e4acd154a46c834"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/rgb_integration.py",
+      "sha256": "ea189b59f1ab4a5d2115837050f3a9f7a44ce01d060e93d968eb446002217278"
+    },
+    {
+      "path": "payload/validation_034/src/causaveri034/vision.py",
+      "sha256": "e90cd9e9afff3e4ee23578ae381537981eac09372020dea9b7846a89369abf59"
+    },
+    {
+      "path": "payload/validation_034/tests/test_campaign.py",
+      "sha256": "d6b42cc33bc3db1221bfed639dacafceb406654dbb2de1fc019e0f86baf1ff8c"
+    },
+    {
+      "path": "payload/validation_034/tests/test_eval.py",
+      "sha256": "65c97279b9e677cab4b54ae1813074bfa90737ca33e39ebbd2790468998a3f12"
+    },
+    {
+      "path": "payload/validation_034/tests/test_external.py",
+      "sha256": "1a39fb7fa252dc23904343f90cce1c38c1fece9210802ba1181680272c98d4ee"
+    },
+    {
+      "path": "payload/validation_034/tests/test_model.py",
+      "sha256": "72e2e8aa4bd23cc4696e6d15682bdd5f90c185f778349da6550247f9943aeb38"
+    },
+    {
+      "path": "payload/validation_034/tests/test_native_fake.py",
+      "sha256": "ac48663787ab3afc247a22f71c77f8dec4e591771551c839321eb1d0a86b6564"
+    },
+    {
+      "path": "payload/validation_034/tests/test_vision.py",
+      "sha256": "cd8e1ce582645f2306a6d4c614aeebe13e96cb9c3501a469fc1ee8a420c792db"
+    }
+  ],
+  "scientific_superiority_guaranteed": false,
+  "prior_stages_modified": false,
+  "manuscript_created": false,
+  "native_test_runtime_validation_requires_users_windows_python": true,
+  "tested_offline_tests": 24
+}

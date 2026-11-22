@@ -1,0 +1,14 @@
+{
+  "direct": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "mean_runtime_seconds": 6.4357500000000005
+  },
+  "full": {
+    "n": 4,
+    "success_rate": 1.0,
+    "mean_steps": 16.0,
+    "mean_runtime_seconds": 8.04425
+  }
+}

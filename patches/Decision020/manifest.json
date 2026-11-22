@@ -1,0 +1,43 @@
+{
+  "patch": "020",
+  "version": "1.0.0",
+  "installation": "additive",
+  "installer_sha256": "e1d8160b36dcbf1ed00a09e849878f7847321ac5dcde6974cb9f58e9e6457644",
+  "files": [
+    {
+      "path": "payload/validation_020/docs/PROTOCOL020.md",
+      "sha256": "a3e655241c0cb375861d5370f047768ec14f4f1c51155b7a76bda5f83fefdb5e",
+      "size": 3118
+    },
+    {
+      "path": "payload/validation_020/src/causaveri_decision020/__init__.py",
+      "sha256": "4a54807160e323269382f9e1def1ff5681255d821a190f0ee275b5df0c8b6ee4",
+      "size": 115
+    },
+    {
+      "path": "payload/validation_020/src/causaveri_decision020/beliefs.py",
+      "sha256": "d7b8576e6afe859c7c47dab88efc7aa429571ef454fb2f0a7be63ae53d4be712",
+      "size": 3748
+    },
+    {
+      "path": "payload/validation_020/src/causaveri_decision020/engine.py",
+      "sha256": "b3dae417e2a9c775b5242dfca230dfe908dc4234018fa7efbf6cc53dc8a71a19",
+      "size": 5933
+    },
+    {
+      "path": "payload/validation_020/src/causaveri_decision020/experiment.py",
+      "sha256": "243e1418bff2408bebf2bf20a16caa93d63a6a72dd5416c466b71757c8edadf4",
+      "size": 25868
+    },
+    {
+      "path": "payload/validation_020/src/causaveri_decision020/planner.py",
+      "sha256": "00c3854cb68d82f3e30f9e57651c2d5a4da5bf33c8b73a21bae00136800dc4f8",
+      "size": 3041
+    },
+    {
+      "path": "payload/validation_020/tests/test_decision020.py",
+      "sha256": "be1636cf34c97f86fdf68876c627011e05baada772f670e23c5c0de003714b76",
+      "size": 6955
+    }
+  ]
+}

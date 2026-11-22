@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "G:\CausaVeri-Agent\validation_034\src\causaveri034\main.py", line 87, in step
+    result=callback()
+           ^^^^^^^^^^
+  File "G:\CausaVeri-Agent\validation_034\src\causaveri034\main.py", line 105, in <lambda>
+    step('rgb_integration',lambda:__import__('causaveri034.rgb_integration',fromlist=['run_rgb_integration']).run_rgb_integration(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\CausaVeri-Agent\validation_034\src\causaveri034\rgb_integration.py", line 20, in run_rgb_integration
+    from causaveri_nav007b.runner import fit_decoder
+  File "G:\CausaVeri-Agent\validation_007b\src\causaveri_nav007b\runner.py", line 13, in <module>
+    from causaveri_nav005.inventory import InventoryBeliefMap, InventoryPlanner
+  File "G:\CausaVeri-Agent\validation_005\src\causaveri_nav005\inventory.py", line 12, in <module>
+    from causaveri_nav.navigation import Tile, DIR, KEY, BALL, BOX, EMPTY, DOOR, UNSEEN
+ModuleNotFoundError: No module named 'causaveri_nav'

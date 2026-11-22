@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "does_not_demonstrate_qwen_rgb_policy": true,
+  "does_not_test_alt_route_in_babyai": true,
+  "door_identity_violations": 0,
+  "episodes": 48,
+  "guarded_minus_legacy_steps": -3.666667,
+  "guarded_minus_rgb_steps": 0.0,
+  "guarded_minus_rgb_success": 0.0,
+  "matched_blocks": 12,
+  "method_transfer_only": true,
+  "new_020_weights_transferred": false,
+  "training_records": 28
+}

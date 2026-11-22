@@ -1,0 +1,520 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 98003,
+    "policy": "trained_rgb_tile_planner",
+    "success": 1,
+    "steps": 50,
+    "truncated": 0,
+    "terminated": 1,
+    "deadlock": 0,
+    "blocked_forward": 0,
+    "vlm_calls": 0,
+    "runtime_seconds": 0.219,
+    "observation_used_for_decision": "rendered RGB + mission + own action history",
+    "symbolic_input_at_test": false,
+    "training_uses_public_symbolic_labels": true
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 17,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 18,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 19,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 21,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 23,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 24,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 25,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 26,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 27,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 28,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 29,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 30,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 31,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 32,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 33,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 34,
+      "action": 1,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 35,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 36,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 37,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 38,
+      "action": 2,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 39,
+      "action": 0,
+      "reason": "explore_frontier",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 40,
+      "action": 1,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 42,
+      "action": 0,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 43,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 44,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 45,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 46,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 47,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 48,
+      "action": 1,
+      "reason": "navigate_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.0
+    },
+    {
+      "step": 49,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "front_exact": true,
+      "front_matching_margin": 1.0,
+      "uncertain_tiles": 0,
+      "blocked_forward_scoring_only": false,
+      "reward": 0.921875
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "protocol": {
+    "train_seeds": [
+      11000,
+      11059
+    ],
+    "calibration_seeds": [
+      21000,
+      21021
+    ],
+    "test_seeds": [
+      31000,
+      31029
+    ],
+    "shift_seeds": [
+      41000,
+      41029
+    ],
+    "jam_probability": 0.35,
+    "train_samples": 918,
+    "calibration_samples": 355,
+    "notes": "Synthetic KeyDoor world; train-only predictive-edge screen; VLM is not involved in this state-supervised offline analysis."
+  },
+  "edges_screened": [
+    [
+      "x",
+      "x",
+      1.0071999007936505
+    ],
+    [
+      "x",
+      "has_key",
+      0.22751116071428576
+    ],
+    [
+      "x",
+      "door_open",
+      0.9022991071428571
+    ],
+    [
+      "x",
+      "action_right",
+      0.2993675595238096
+    ],
+    [
+      "y",
+      "x",
+      0.06934151785714285
+    ],
+    [
+      "y",
+      "y",
+      0.6956163194444446
+    ],
+    [
+      "y",
+      "key_y",
+      0.14078000992063497
+    ],
+    [
+      "y",
+      "has_key",
+      0.09466641865079367
+    ],
+    [
+      "y",
+      "door_open",
+      0.22004464285714287
+    ],
+    [
+      "y",
+      "key_color",
+      0.37380456349206354
+    ],
+    [
+      "y",
+      "action_up",
+      0.1310205853174603
+    ],
+    [
+      "y",
+      "action_down",
+      0.08881944444444444
+    ],
+    [
+      "y",
+      "action_right",
+      0.08413070436507934
+    ],
+    [
+      "key_x",
+      "key_x",
+      0.14037202380952407
+    ],
+    [
+      "key_x",
+      "key_y",
+      0.09840153769841267
+    ],
+    [
+      "key_x",
+      "key_color",
+      0.03308283730158728
+    ],
+    [
+      "key_y",
+      "key_y",
+      0.6250285218253973
+    ],
+    [
+      "key_y",
+      "key_color",
+      2.420939980158729
+    ],
+    [
+      "has_key",
+      "x",
+      0.028964533730158726
+    ],
+    [
+      "has_key",
+      "y",
+      0.027705853174603175
+    ],
+    [
+      "has_key",
+      "has_key",
+      0.30800967261904755
+    ],
+    [
+      "has_key",
+      "door_open",
+      0.08571428571428572
+    ],
+    [
+      "has_key",
+      "action_pickup",
+      0.05816964285714286
+    ],
+    [
+      "door_open",
+      "has_key",
+      0.037142857142857144
+    ],
+    [
+      "door_open",
+      "door_open",
+      0.33714285714285713
+    ],
+    [
+      "door_open",
+      "action_unlock",
+      0.07428571428571429
+    ],
+    [
+      "at_goal",
+      "x",
+      0.07142857142857142
+    ],
+    [
+      "at_goal",
+      "door_open",
+      0.04857142857142857
+    ],
+    [
+      "at_goal",
+      "action_right",
+      0.04857142857142857
+    ],
+    [
+      "key_color",
+      "key_y",
+      0.03428571428571429
+    ],
+    [
+      "key_color",
+      "key_color",
+      0.2764285714285714
+    ]
+  ],
+  "models": {
+    "causal_screen_masked": {
+      "iid_heldout": {
+        "transitions": 433,
+        "episodes": 30,
+        "mse": 0.006072266599350065,
+        "mae": 0.011764998630548928,
+        "brier_door_open": 0.012132185247757221,
+        "mean_ensemble_spread": 0.0027353193708192468,
+        "fail_unlock_interventions": 0,
+        "transition_joint_state_coverage": 1.0,
+        "episode_joint_state_coverage": 1.0,
+        "calibration_radius": 1.0
+      },
+      "jam_heldout": {
+        "transitions": 468,
+        "episodes": 30,
+        "mse": 0.008929348487772925,
+        "mae": 0.01589941314216429,
+        "brier_door_open": 0.03459330064342206,
+        "mean_ensemble_spread": 0.0035054600439842114,
+        "fail_unlock_interventions": 11,
+        "transition_joint_state_coverage": 1.0,
+        "episode_joint_state_coverage": 1.0,
+        "calibration_radius": 1.0
+      },
+      "calibration_q90_episode_worst_error": 1.0
+    },
+    "matched_unmasked": {
+      "iid_heldout": {
+        "transitions": 433,
+        "episodes": 30,
+        "mse": 0.0015491684308442395,
+        "mae": 0.0025861239414934566,
+        "brier_door_open": 0.0004490633820887863,
+        "mean_ensemble_spread": 0.00136233621214599,
+        "fail_unlock_interventions": 0,
+        "transition_joint_state_coverage": 1.0,
+        "episode_joint_state_coverage": 1.0,
+        "calibration_radius": 1.0
+      },
+      "jam_heldout": {
+        "transitions": 468,
+        "episodes": 30,
+        "mse": 0.0038923388532763536,
+        "mae": 0.005564458689458689,
+        "brier_door_open": 0.023786206077872744,
+        "mean_ensemble_spread": 0.002044461036132516,
+        "fail_unlock_interventions": 11,
+        "transition_joint_state_coverage": 1.0,
+        "episode_joint_state_coverage": 1.0,
+        "calibration_radius": 1.0
+      },
+      "calibration_q90_episode_worst_error": 1.0
+    }
+  },
+  "comparisons": {
+    "iid_heldout_per_episode_mse_diff": {
+      "paired_n": 30,
+      "mean_difference_A_minus_B": 0.004203653337505026,
+      "bootstrap_95pct_ci": [
+        0.0027126618562089613,
+        0.005826444836600886
+      ]
+    },
+    "jam_heldout_per_episode_mse_diff": {
+      "paired_n": 30,
+      "mean_difference_A_minus_B": 0.004780976724046375,
+      "bootstrap_95pct_ci": [
+        0.003146412969252901,
+        0.006625145795520045
+      ]
+    }
+  }
+}

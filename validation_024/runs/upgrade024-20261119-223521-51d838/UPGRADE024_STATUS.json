@@ -1,0 +1,30 @@
+{
+  "patch": "024",
+  "run_id": "upgrade024-20261119-223521-51d838",
+  "completed": false,
+  "all_requested_tracks_completed": false,
+  "mode": "all",
+  "environment": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "stages": {
+    "audit": {
+      "completed": true,
+      "result_file": "audit/AUDIT024_STATUS.json",
+      "blocked_reason": null
+    },
+    "neural": {
+      "completed": false,
+      "result_file": "neural/NEURAL024_STATUS.json",
+      "blocked_reason": "PyTorch unavailable in CausaVeri environment"
+    },
+    "vision": {
+      "completed": false,
+      "result_file": "vision/VISION024_STATUS.json",
+      "blocked_reason": "Qwen/llama.cpp endpoint unavailable: ConnectionError: HTTPConnectionPool(host='127.0.0.1', port=18888): Max retries exceeded with url: /v1/models (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=18888): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+    }
+  },
+  "scientific_claim_gate": "NO_GENERAL_CAUSAL_SUPERIORITY",
+  "manual_review_required": true
+}

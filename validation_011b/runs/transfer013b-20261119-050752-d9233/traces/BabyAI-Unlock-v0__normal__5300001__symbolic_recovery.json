@@ -1,0 +1,143 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 5300001,
+    "policy": "symbolic_recovery",
+    "success": 1,
+    "steps": 5,
+    "terminated": 1,
+    "truncated": 0,
+    "requested_cap": 600,
+    "native_cap": 576,
+    "blocked_forward": 0,
+    "runtime_seconds": 0.047,
+    "model_calls": 0,
+    "model_cache_hits": 0,
+    "model_cache_size": 0,
+    "verified_failures": 0,
+    "verified_successes": 2,
+    "visual_n": 0,
+    "visual_correct": 0,
+    "visual_front_accuracy": null,
+    "observation": "public symbolic partial observation",
+    "vlm_used_for_decision": false,
+    "identified_scm": false,
+    "roles": 6,
+    "out_of_support_counts": {},
+    "prediction_count": 0,
+    "prediction_ood": 0,
+    "model_brier_supported": null,
+    "adapted_brier_supported": null,
+    "ended_by_deadlock": 0,
+    "toggle_actions": 1,
+    "toggle_success_effects": 1,
+    "n_grid_doors_open": -1,
+    "n_verifier_doors_open": -1,
+    "n_verifier_doors": -1,
+    "n_verifier_doors_missing": -1,
+    "verifier_identity_preserved": true,
+    "initial_verifier_refs": null,
+    "post_install_verifier_refs": null,
+    "simulator_injected_toggle_attempts": null,
+    "simulator_injected_failures": null,
+    "opened_tracked_door_without_success": 0,
+    "valid_for_delayed_door_benchmark": true
+  },
+  "agent_status": {
+    "roles": [
+      "perception",
+      "spatial_memory",
+      "learned_dynamics",
+      "counterfactual_planning",
+      "verification",
+      "coordination"
+    ],
+    "perception_mode": "symbolic",
+    "dynamics": {
+      "calls": 0,
+      "cache_hits": 0,
+      "cache_size": 0,
+      "unsupported_counts": {}
+    },
+    "verification": {
+      "verified": 2,
+      "successes": 2,
+      "failures": 0,
+      "unverifiable": 3
+    },
+    "recovery_events": {
+      "successful_toggle": 1
+    },
+    "front_exact_template_fraction": null
+  },
+  "trajectory": [
+    {
+      "t": 0,
+      "action": 1,
+      "reason": "navigate_prerequisite_key",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 1,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 2,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "actual_effect_scoring_only": true,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 3,
+      "action": 0,
+      "reason": "navigate_prerequisite_door",
+      "actual_effect_scoring_only": false,
+      "reward": 0.0,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    },
+    {
+      "t": 4,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "actual_effect_scoring_only": true,
+      "reward": 0.9921875,
+      "predicted_probability": null,
+      "epistemic_sd": null,
+      "unsupported": [],
+      "adapted_probability": null,
+      "model_queried": false
+    }
+  ],
+  "prediction_diagnostics": [],
+  "intervention_diagnostic": {
+    "before": null,
+    "immediately_after_install": null,
+    "after_episode": null,
+    "note": "Offline simulator identity inspection; never an agent input"
+  }
+}

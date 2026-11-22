@@ -1,0 +1,26 @@
+[
+  {
+    "attempt": 1,
+    "estimated_cost": {
+      "detour": 11.139020537556858,
+      "short": 9.073735391121126
+    },
+    "gate": "short",
+    "observable_open_effect": 1,
+    "position": [
+      2,
+      3,
+      0
+    ],
+    "predictions": {
+      "detour": 0.8779472950899987,
+      "short": 0.24547495209913264
+    },
+    "public_context": {
+      "load": "high",
+      "material": "glass",
+      "paint": "red"
+    },
+    "step_count": 2
+  }
+]

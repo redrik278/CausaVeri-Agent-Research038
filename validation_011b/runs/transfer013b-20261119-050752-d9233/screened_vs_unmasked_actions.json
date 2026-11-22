@@ -1,0 +1,90 @@
+[
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 5300000,
+    "aligned_steps": 43,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 43,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "normal",
+    "seed": 5300001,
+    "aligned_steps": 5,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 5,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "valid_delayed_door",
+    "seed": 5300000,
+    "aligned_steps": 55,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 55,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-Unlock-v0",
+    "regime": "valid_delayed_door",
+    "seed": 5300001,
+    "aligned_steps": 7,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 7,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 5300000,
+    "aligned_steps": 22,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 22,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "normal",
+    "seed": 5300001,
+    "aligned_steps": 13,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 13,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "valid_delayed_door",
+    "seed": 5300000,
+    "aligned_steps": 24,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 24,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  },
+  {
+    "environment": "BabyAI-UnlockPickup-v0",
+    "regime": "valid_delayed_door",
+    "seed": 5300001,
+    "aligned_steps": 15,
+    "action_differences": 0,
+    "first_difference_at": null,
+    "identical_prefix": 15,
+    "traces_same_length": true,
+    "note": "Aligned-step mismatch after the first difference does not imply same-state decision disagreement."
+  }
+]

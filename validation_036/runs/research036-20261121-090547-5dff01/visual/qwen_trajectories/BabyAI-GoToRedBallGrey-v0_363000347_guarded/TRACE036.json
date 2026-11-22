@@ -1,0 +1,597 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 363000347,
+    "controller": "qwen_rgb_collision_guard",
+    "success": 0,
+    "steps": 64,
+    "qwen_calls": 64,
+    "valid_qwen_actions": 64,
+    "invalid_qwen_actions": 0,
+    "rule_based_action_overrides": 21,
+    "visual_changes": 22,
+    "terminated": 0,
+    "truncated": 1,
+    "pose_or_symbolic_decision_input": false,
+    "raw_qwen_only": false,
+    "scientific_attribution": "Hybrid successes not credited as Qwen-only"
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 17,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 18,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 19,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 20,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 21,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 22,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 23,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 24,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 25,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 26,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 27,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 28,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 29,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 30,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 31,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 32,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 33,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 34,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 35,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 36,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 37,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 38,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 39,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 40,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 41,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 42,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 43,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 44,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 45,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 46,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 47,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 48,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 49,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 50,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 51,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 52,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 53,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 54,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 55,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 56,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 57,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 58,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 59,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 60,
+      "model_action": 2,
+      "executed_action": 1,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    },
+    {
+      "step": 61,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 1,
+      "reward": 0.0
+    },
+    {
+      "step": 62,
+      "model_action": 2,
+      "executed_action": 2,
+      "action_override": 0,
+      "view_unchanged": true,
+      "estimated_consecutive_still_forwards": 2,
+      "reward": 0.0
+    },
+    {
+      "step": 63,
+      "model_action": 2,
+      "executed_action": 0,
+      "action_override": 1,
+      "view_unchanged": false,
+      "estimated_consecutive_still_forwards": 0,
+      "reward": 0.0
+    }
+  ]
+}

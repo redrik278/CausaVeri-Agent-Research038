@@ -1,0 +1,25 @@
+blocked_forward,deadlock,environment,observation_used_for_decision,policy,runtime_seconds,seed,steps,success,symbolic_input_at_test,terminated,training_uses_public_symbolic_labels,truncated,vlm_calls
+,,BabyAI-GoToRedBallGrey-v0,,symbolic_inventory_map,0.0,98000,3,1,,,,0,0
+0,0,BabyAI-GoToRedBallGrey-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.0,98000,3,1,False,1,True,0,0
+,,BabyAI-GoToRedBallGrey-v0,,symbolic_inventory_map,0.016,98001,3,1,,,,0,0
+0,0,BabyAI-GoToRedBallGrey-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.0,98001,3,1,False,1,True,0,0
+,,BabyAI-GoToRedBallGrey-v0,,symbolic_inventory_map,0.015,98002,3,1,,,,0,0
+0,0,BabyAI-GoToRedBallGrey-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.0,98002,3,1,False,1,True,0,0
+,,BabyAI-GoToRedBallGrey-v0,,symbolic_inventory_map,0.016,98003,9,1,,,,0,0
+0,0,BabyAI-GoToRedBallGrey-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.031,98003,9,1,False,1,True,0,0
+,,BabyAI-Unlock-v0,,symbolic_inventory_map,0.016,98000,12,1,,,,0,0
+0,0,BabyAI-Unlock-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.032,98000,12,1,False,1,True,0,0
+,,BabyAI-Unlock-v0,,symbolic_inventory_map,0.062,98001,28,1,,,,0,0
+0,0,BabyAI-Unlock-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.125,98001,28,1,False,1,True,0,0
+,,BabyAI-Unlock-v0,,symbolic_inventory_map,0.234,98002,61,1,,,,0,0
+0,0,BabyAI-Unlock-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.313,98002,61,1,False,1,True,0,0
+,,BabyAI-Unlock-v0,,symbolic_inventory_map,0.14,98003,50,1,,,,0,0
+0,0,BabyAI-Unlock-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.219,98003,50,1,False,1,True,0,0
+,,BabyAI-UnlockPickup-v0,,symbolic_inventory_map,0.031,98000,21,1,,,,0,0
+0,0,BabyAI-UnlockPickup-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.063,98000,21,1,False,1,True,0,0
+,,BabyAI-UnlockPickup-v0,,symbolic_inventory_map,0.031,98001,18,1,,,,0,0
+0,0,BabyAI-UnlockPickup-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.063,98001,18,1,False,1,True,0,0
+,,BabyAI-UnlockPickup-v0,,symbolic_inventory_map,0.031,98002,25,1,,,,0,0
+0,0,BabyAI-UnlockPickup-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.079,98002,25,1,False,1,True,0,0
+,,BabyAI-UnlockPickup-v0,,symbolic_inventory_map,0.031,98003,18,1,,,,0,0
+0,0,BabyAI-UnlockPickup-v0,rendered RGB + mission + own action history,trained_rgb_tile_planner,0.062,98003,18,1,False,1,True,0,0

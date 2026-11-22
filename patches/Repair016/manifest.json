@@ -1,0 +1,19 @@
+{
+  "patch": "016-recovery",
+  "reason": "Missing validation_013/src Python import path for Stage 016 BabyAI continuity",
+  "installer_sha256": "1bac8b696a250b9186e8d59fe69042a1d693fea94eb890987456ad914bf29e4d",
+  "files": [
+    {
+      "path": "payload/validation_016/recovery_src/causaveri_repair016/__init__.py",
+      "sha256": "3ef0b7640745cc9fcffe293fa700b7221de1a03b2956f461a8a35eb85799ccbc"
+    },
+    {
+      "path": "payload/validation_016/recovery_src/causaveri_repair016/recover.py",
+      "sha256": "3e8949a3ada224b86d4d95b7d4e917bc3673ff70203177df0c78c5476b88de52"
+    },
+    {
+      "path": "payload/validation_016/recovery_tests/test_recovery016.py",
+      "sha256": "d3920f2fc71c118d770781851a815dab6bb50e279152598a682fc13a28d96746"
+    }
+  ]
+}

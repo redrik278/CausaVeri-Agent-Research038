@@ -1,0 +1,13 @@
+controller,env,seed,success,steps,qwen_action_calls,valid_qwen_actions,invalid_qwen_actions,transport_errors,safety_overrides,rgb_view_changes,model_action_required_for_every_step,raw_qwen_only,symbolic_or_pose_policy_input,official_farama_task
+qwen_rgb_only,BabyAI-GoToRedBallGrey-v0,383000000,0,64,64,64,0,0,0,1,True,True,False,True
+qwen_rgb_with_guard,BabyAI-GoToRedBallGrey-v0,383000000,0,64,64,64,0,0,18,28,True,False,False,True
+qwen_rgb_only,BabyAI-GoToRedBallGrey-v0,383000337,0,64,64,64,0,0,0,4,True,True,False,True
+qwen_rgb_with_guard,BabyAI-GoToRedBallGrey-v0,383000337,0,64,64,64,0,0,19,24,True,False,False,True
+qwen_rgb_only,BabyAI-Unlock-v0,383010000,1,31,31,31,0,0,0,12,True,True,False,True
+qwen_rgb_with_guard,BabyAI-Unlock-v0,383010000,1,27,27,27,0,0,4,14,True,False,False,True
+qwen_rgb_only,BabyAI-Unlock-v0,383010337,0,110,110,110,0,0,0,14,True,True,False,True
+qwen_rgb_with_guard,BabyAI-Unlock-v0,383010337,0,110,110,110,0,0,31,47,True,False,False,True
+qwen_rgb_only,BabyAI-GoToDoor-v0,383020000,0,110,110,110,0,0,0,83,True,True,False,True
+qwen_rgb_with_guard,BabyAI-GoToDoor-v0,383020000,0,110,110,110,0,0,33,41,True,False,False,True
+qwen_rgb_only,BabyAI-GoToDoor-v0,383020337,0,110,110,110,0,0,0,0,True,True,False,True
+qwen_rgb_with_guard,BabyAI-GoToDoor-v0,383020337,0,110,110,110,0,0,34,41,True,False,False,True

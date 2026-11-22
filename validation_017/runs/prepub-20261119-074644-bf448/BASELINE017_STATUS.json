@@ -1,0 +1,25 @@
+{
+  "algorithm_family_references_implemented": true,
+  "comparators": [
+    "local",
+    "diffuse",
+    "local_frozen",
+    "model_based_reference",
+    "ucb_style",
+    "thompson_style",
+    "shortest",
+    "oracle"
+  ],
+  "completed": true,
+  "matched_capacity_primary_only": [
+    "local",
+    "diffuse"
+  ],
+  "named_baseline_papers_faithfully_reproduced": false,
+  "references": {
+    "Auer_UCB1_2002": "https://doi.org/10.1023/A:1013689704352",
+    "Russo_Thompson_Tutorial_2018": "https://mlanthology.org/ftml/2018/russo2018ftml-tutorial/",
+    "Sutton_Dyna_1990": "https://mlanthology.org/icml/1990/sutton1990icml-integrated/"
+  },
+  "strong_published_babyai_baselines_reproduced": false
+}

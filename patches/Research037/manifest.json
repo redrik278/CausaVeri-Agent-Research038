@@ -1,0 +1,54 @@
+{
+  "patch": "Research037",
+  "installer_sha256": "2181941743923200ee01d5b23410e49d15806b3bd2cf4abb5d21e1fa2f758fbf",
+  "files": [
+    {
+      "path": "payload/validation_037/docs/INDEPENDENT_EVIDENCE_CHECKLIST.md",
+      "sha256": "2ff6ac8dd9e4810eb8560081145a9fb3086e3236362f13d5f032594381c21dc1"
+    },
+    {
+      "path": "payload/validation_037/docs/PROTOCOL037.md",
+      "sha256": "3a5aeb48e348247940781d3b71974b1370ddb36d63cd1f866aff7794a97eefb3"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/__init__.py",
+      "sha256": "31602cea753c96cb848c536978c3ab53a1464d573513dc5508bcf253385038ac"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/fairness.py",
+      "sha256": "8842f2c86856650bcbf5c6f00e74cccf8f5af82776b63b1c05e4fa307b706ab3"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/gates.py",
+      "sha256": "3d9dab77a2c371d58ae919944920e12d1526f72ab606bba4b5370d40213bc44d"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/interventions.py",
+      "sha256": "4a79d40156addeb8d2f55bd2b1038692022ebeee9c6ff271e3f0f2c5833b6b0a"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/main.py",
+      "sha256": "ed017bf2a6fdbfd20479b72a1d76653a795046bc048db46d4e4919a6409cda85"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/native.py",
+      "sha256": "cf89b4a37f9b7854eaa4364d3591b5b218483af7b643aa7f192019a989ff2030"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/physics.py",
+      "sha256": "5843b8da78974ba23a97cf770249c9079d538d443ec99bb9df834acf1dd73d55"
+    },
+    {
+      "path": "payload/validation_037/src/causaveri037/visual.py",
+      "sha256": "f857143d520313adb55adfe342fb652810cfe25b2890b20490485b5e941ac5aa"
+    },
+    {
+      "path": "payload/validation_037/tests/test_core037.py",
+      "sha256": "18ed3ddba41ea6c364a70c1e1a4a45b04477f8527d10b4bfe75c359a1128d9bb"
+    }
+  ],
+  "additive": true,
+  "scientific_success_guaranteed": false,
+  "manuscript_written": false,
+  "prior_PPO_retrained": false
+}

@@ -1,0 +1,26 @@
+{
+  "bootstraps": 800,
+  "claim_gate": "no causal superiority or Q1 submission without robust independent studies and actual transfer.",
+  "fairness": "Equal shared route/material/load counts; unmasked uses shrinkage to these counts for rare paint cells. Same feedback and public observations. Parameter count differs.",
+  "n_evaluation_seeds_per_family_repeat": 60,
+  "n_training_repeats": 6,
+  "negative_control": "paint_flip_only",
+  "normalization": "Support status defined ONLY on shared parent counts for both arms.",
+  "null_or_negative_allowed": true,
+  "patch": "013B",
+  "primary_endpoint": "screened_fair minus unmasked_fair success pooled over short_jam,long_jam,load_penalty",
+  "primary_families": [
+    "short_jam",
+    "long_jam",
+    "load_penalty"
+  ],
+  "secondary": "paired total cost, per-family effects, first/common-context action differences, feedback ablation",
+  "seed_ranges": {
+    "eval_base": 83000000,
+    "train_base": 13013000
+  },
+  "shrinkage_strength": 28.0,
+  "study": "support-matched follow-up to 013 (exploratory) WITHOUT publication claims",
+  "training_rows": 1500,
+  "transfer": "Separate BabyAI 011B diagnostic uses 011B models; NOT 013B model transfer."
+}

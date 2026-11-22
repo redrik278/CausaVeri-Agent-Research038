@@ -1,0 +1,16 @@
+{
+  "external_camera_images": false,
+  "known_map_policy_input": false,
+  "max_steps": 110,
+  "official_farama_babyai_tasks": [
+    "BabyAI-GoToRedBallGrey-v0",
+    "BabyAI-Unlock-v0",
+    "BabyAI-GoToDoor-v0"
+  ],
+  "official_tasks_external_authored": true,
+  "per_task_seeds": 2,
+  "qwen_only_action_authority": true,
+  "qwen_raw_and_guard_are_separate": true,
+  "same_seed_two_controllers": true,
+  "seed_prefix": 383000000
+}

@@ -1,0 +1,16 @@
+﻿{
+    "patch":  "024N-WIN",
+    "run_id":  "neural024-winfix-20261120-084102-690ea8",
+    "completed":  false,
+    "only_neural_rerun":  true,
+    "original_audit_preserved":  true,
+    "original_vision_preserved":  true,
+    "qwen_rerun":  false,
+    "bootstrap_rerun":  false,
+    "vendor_compatibility_json":  "G:\\CausaVeri-Agent\\validation_024\\neural_windows_recovery\\runs\\neural024-winfix-20261120-084102-690ea8\\TORCHAC024_WINDOWS_COMPAT.json",
+    "preflight_json":  "G:\\CausaVeri-Agent\\validation_024\\neural_windows_recovery\\runs\\neural024-winfix-20261120-084102-690ea8\\PREFLIGHT024N.json",
+    "upstream_neural_run":  null,
+    "original_status_path":  null,
+    "blocker":  "[024N/STOP] Neural preflight import failed; inspect PREFLIGHT024N.json",
+    "scientific_gate":  "NO_GENERAL_CAUSAL_SUPERIORITY"
+}

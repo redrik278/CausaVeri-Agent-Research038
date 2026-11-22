@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "env": "BabyAI-GoToRedBallGrey-v0",
+    "seed": 92900002,
+    "variant": "lighting_shift",
+    "policy": "renderer_template_rgb",
+    "success": 1,
+    "steps": 3,
+    "deadlock": 0,
+    "uncertain_frames": 0,
+    "vlm_calls": 0,
+    "test_time_symbolic_input": false,
+    "test_time_pose_input": false,
+    "trained_with_public_symbolic_tile_labels": true
+  },
+  "sample_trace": [
+    {
+      "step": 0,
+      "action": 1,
+      "confidence_exact": 0.0
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "confidence_exact": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "confidence_exact": 0.0
+    }
+  ]
+}

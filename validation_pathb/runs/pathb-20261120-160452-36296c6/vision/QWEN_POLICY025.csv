@@ -1,0 +1,9 @@
+env,seed,variant,policy,success,steps,invalid_actions,vlm_calls,transport_errors
+BabyAI-GoToRedBallGrey-v0,92900000,original,qwen_raw_rgb,0,25,0,25,0
+BabyAI-GoToRedBallGrey-v0,92900001,original,qwen_raw_rgb,0,25,0,25,0
+BabyAI-Unlock-v0,92900000,original,qwen_raw_rgb,0,25,0,25,0
+BabyAI-Unlock-v0,92900001,original,qwen_raw_rgb,0,25,0,25,0
+BabyAI-GoToRedBallGrey-v0,92900000,lighting_shift,qwen_raw_rgb,0,25,0,25,0
+BabyAI-GoToRedBallGrey-v0,92900001,lighting_shift,qwen_raw_rgb,0,25,0,25,0
+BabyAI-Unlock-v0,92900000,lighting_shift,qwen_raw_rgb,0,25,0,25,0
+BabyAI-Unlock-v0,92900001,lighting_shift,qwen_raw_rgb,0,25,0,25,0

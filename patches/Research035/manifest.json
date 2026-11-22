@@ -1,0 +1,73 @@
+{
+  "patch": "Research035",
+  "installer_sha256": "606d895cdb198d2a72a3adbb88277581bb33ee48d0e51bb49916b2ab27560280",
+  "files": [
+    {
+      "path": "payload/validation_035/docs/PROTOCOL035.md",
+      "sha256": "668199bd8c43faad745a9ddd3510f7ccf56370e05b9e391651e3d6aa426bdaea"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/__init__.py",
+      "sha256": "6197a0b2bf2bc653d66b46490fc84c53a6f7722b16491742e1ca85c1563d9f7c"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/eval.py",
+      "sha256": "689cd755275e03f57dc6e19f0063678e17bb73adad799e459464d2309f0fafbc"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/experiment.py",
+      "sha256": "63aee438ef0ba05104ded48ab71b36a36a468f8752fd0456480eed2b4ddf7977"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/interventions.py",
+      "sha256": "22ce44ee5572ccf5a568189e68e58c57d199c46693c88de5b2ec5e1334273c99"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/main.py",
+      "sha256": "25aefd08395978044eda3aaba790bc6a2f57efd3d00144309c9ba1a42ba53057"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/mechanisms.py",
+      "sha256": "06592744655bfdd3090ba1281668e6efef00f537ec6b6ad86627cd4f09e8020f"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/models.py",
+      "sha256": "1d911693fa4160b0fc56ce2fd4a0bf38dda37b1e07532415c124edf2d5d6b549"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/science.py",
+      "sha256": "22ebd7469e94dbd9642e0c225254856312da23f3b2bd979ca9ee9a2742951685"
+    },
+    {
+      "path": "payload/validation_035/src/causaveri035/vision.py",
+      "sha256": "83a50298b390bf69800824cfa6ed18402f6635be34ac8cf735a7bda89be4027a"
+    },
+    {
+      "path": "payload/validation_035/tests/test_campaign.py",
+      "sha256": "f3f02572caffda49f3e3d8f9a66e68948f1599cecd4a2dc468fb72b0f7d07f81"
+    },
+    {
+      "path": "payload/validation_035/tests/test_mechanisms.py",
+      "sha256": "bdaeee3a3cbbf963bb44b78cda9c61ed9d5ac9c4f171617d28bc789ab178a835"
+    },
+    {
+      "path": "payload/validation_035/tests/test_models.py",
+      "sha256": "0db5e90591333fd6b58e6dfca03b014438d8c053dc0ff6cf5eff45c0bae43ef1"
+    },
+    {
+      "path": "payload/validation_035/tests/test_native_end_to_end.py",
+      "sha256": "2bf8b00261a8a89cc676f36619651efeb918fd2e52f4586ab46952a674ada626"
+    },
+    {
+      "path": "payload/validation_035/tests/test_science.py",
+      "sha256": "dac3d286f511adb48136d0951afe4c88e8752297dee85662dae1168a02eee0a0"
+    },
+    {
+      "path": "payload/validation_035/tests/test_vision_schedule.py",
+      "sha256": "99955ad6f6f617586cde76fb16cc27c1a6afff6b0e68f27fca4df8b77cc145cc"
+    }
+  ],
+  "prior_source_files_changed": false,
+  "manuscript_files_added": false,
+  "scientific_claim": "None until verified native and independent evidence"
+}

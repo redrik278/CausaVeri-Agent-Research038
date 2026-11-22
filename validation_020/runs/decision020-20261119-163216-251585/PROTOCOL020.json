@@ -1,0 +1,47 @@
+{
+  "babyai_run": true,
+  "bootstrap": 600,
+  "budget": 80,
+  "control": "same six active scalars, public context and matched offline histories; not equal expressiveness",
+  "engine": "minigrid",
+  "eval_seed_formula": "20200000 + repeat*100000 + seed_index*17",
+  "eval_seeds_per_repeat": 20,
+  "hard_limitations": [
+    "Fixed privileged route map and agent location",
+    "Mechanism hypothesis library predefined",
+    "No SCM identification",
+    "No Qwen autonomy",
+    "No faithful published-BabyAI baseline reproduction"
+  ],
+  "negative_control": "paired paint_control versus paint_negative",
+  "outcome": "MiniGrid native episode success and steps; no artificial success reward",
+  "patch": "020",
+  "policies": [
+    "structured",
+    "generic",
+    "structured_frozen",
+    "generic_frozen",
+    "retry_heuristic",
+    "oracle"
+  ],
+  "primary_regimes": [
+    "attempt_short",
+    "clock_short",
+    "attempt_detour",
+    "load_switch",
+    "mixed_unseen"
+  ],
+  "prior_calibration": "fixed preregistered priors; no train-set examples used",
+  "rate": 0.55,
+  "regimes": [
+    "attempt_short",
+    "clock_short",
+    "attempt_detour",
+    "load_switch",
+    "paint_control",
+    "paint_negative",
+    "mixed_unseen"
+  ],
+  "repeats": 5,
+  "seed_blocks_independent": true
+}

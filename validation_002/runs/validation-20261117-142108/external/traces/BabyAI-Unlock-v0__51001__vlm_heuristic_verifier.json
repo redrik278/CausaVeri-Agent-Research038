@@ -1,0 +1,333 @@
+{
+  "summary": {
+    "env_id": "BabyAI-Unlock-v0",
+    "seed": 51001,
+    "policy": "vlm_heuristic_verifier",
+    "success": 0,
+    "steps": 35,
+    "total_reward": 0.0,
+    "vlm_calls": 35,
+    "invalid_model_actions": 0,
+    "repeated_observations": 30,
+    "runtime_seconds": 8.859,
+    "perception": "genuine_RGBImgPartialObsWrapper local view; LLM gets no global map",
+    "causal_planner_transferred": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.203
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.234
+    },
+    {
+      "step": 2,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.219
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.218
+    },
+    {
+      "step": 4,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.219
+    },
+    {
+      "step": 5,
+      "action": 6,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 6}",
+      "model_latency_seconds": 0.219
+    },
+    {
+      "step": 6,
+      "action": 0,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 6}",
+      "model_latency_seconds": 0.266
+    },
+    {
+      "step": 7,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.281
+    },
+    {
+      "step": 8,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.312
+    },
+    {
+      "step": 9,
+      "action": 1,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.297
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": false,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.297
+    },
+    {
+      "step": 11,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.313
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.281
+    },
+    {
+      "step": 13,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.266
+    },
+    {
+      "step": 14,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.313
+    },
+    {
+      "step": 15,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.296
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.297
+    },
+    {
+      "step": 17,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.266
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.234
+    },
+    {
+      "step": 19,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.235
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.25
+    },
+    {
+      "step": 21,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.235
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.203
+    },
+    {
+      "step": 23,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.265
+    },
+    {
+      "step": 24,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.25
+    },
+    {
+      "step": 25,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.25
+    },
+    {
+      "step": 26,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.281
+    },
+    {
+      "step": 27,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.235
+    },
+    {
+      "step": 28,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.235
+    },
+    {
+      "step": 29,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.218
+    },
+    {
+      "step": 30,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.219
+    },
+    {
+      "step": 31,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.219
+    },
+    {
+      "step": 32,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.203
+    },
+    {
+      "step": 33,
+      "action": 5,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 5}",
+      "model_latency_seconds": 0.218
+    },
+    {
+      "step": 34,
+      "action": 2,
+      "reward": 0.0,
+      "stuck": true,
+      "model_action_valid": true,
+      "model_response_excerpt": "{\"action\": 2}",
+      "model_latency_seconds": 0.219
+    }
+  ]
+}

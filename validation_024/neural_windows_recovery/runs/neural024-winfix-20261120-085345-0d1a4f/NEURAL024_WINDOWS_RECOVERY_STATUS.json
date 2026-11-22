@@ -1,0 +1,16 @@
+﻿{
+    "patch":  "024N-WIN",
+    "run_id":  "neural024-winfix-20261120-085345-0d1a4f",
+    "completed":  false,
+    "only_neural_rerun":  true,
+    "original_audit_preserved":  true,
+    "original_vision_preserved":  true,
+    "qwen_rerun":  false,
+    "bootstrap_rerun":  false,
+    "vendor_compatibility_json":  "G:\\CausaVeri-Agent\\validation_024\\neural_windows_recovery\\runs\\neural024-winfix-20261120-085345-0d1a4f\\TORCHAC024_WINDOWS_COMPAT.json",
+    "preflight_json":  "G:\\CausaVeri-Agent\\validation_024\\neural_windows_recovery\\runs\\neural024-winfix-20261120-085345-0d1a4f\\PREFLIGHT024N.json",
+    "upstream_neural_run":  "upgrade024-20261120-085359-cb2fe6",
+    "original_status_path":  "G:\\CausaVeri-Agent\\validation_024\\runs\\upgrade024-20261120-085359-cb2fe6\\neural\\NEURAL024_STATUS.json",
+    "blocker":  "One or more upstream PPO train/eval commands failed; inspect exact logs; no simulated scores",
+    "scientific_gate":  "NO_GENERAL_CAUSAL_SUPERIORITY"
+}

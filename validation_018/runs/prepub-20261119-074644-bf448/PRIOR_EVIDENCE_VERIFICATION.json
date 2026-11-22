@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "PATCH012_STATUS.json",
+    "prior_reported_submission_ready": false,
+    "sha256": "ea83d34afb0ca3df200977b3180db664883c80e06f32a7cc1b8287b0eaf98c44",
+    "verified_summary_only": true
+  },
+  {
+    "filename": "DECISION013_STATUS.json",
+    "prior_reported_submission_ready": false,
+    "sha256": "0b2a2d366e059d3304784d9a1cfde0f87f9b12e7795cd062fe4b3f553e699acf",
+    "verified_summary_only": true
+  },
+  {
+    "filename": "DECISION013B_STATUS.json",
+    "prior_reported_submission_ready": false,
+    "sha256": "679925f085acfb066c078b636a277068e18b59a30bb9c16197a470c68e5fa8ff",
+    "verified_summary_only": true
+  },
+  {
+    "filename": "PATCH014_STATUS.json",
+    "prior_reported_submission_ready": false,
+    "sha256": "90463939f9fae64e991561c9115b397a1d3ae8ebd1847db1eebd636103340597",
+    "verified_summary_only": true
+  },
+  {
+    "filename": "BENCHMARK011B_STATUS.json",
+    "prior_reported_submission_ready": false,
+    "sha256": "d23c8d43f093dd4ec141e01b41e85d43700e13a931ee5791ac6ef0d7b92e02b0",
+    "verified_summary_only": true
+  }
+]

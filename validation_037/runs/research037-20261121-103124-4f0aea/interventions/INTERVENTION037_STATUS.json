@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "native_intervention_pairs": 80,
+  "positive_control_mean_effect": 1,
+  "negative_control_mean_effect": 0,
+  "positive_control_effect_detected": true,
+  "negative_control_unchanged": true,
+  "true_randomized_treatment_assignment": false,
+  "matched_seed_clone_comparison": true,
+  "mechanism_engineered_by_developer": true,
+  "independent_scm_identification": false,
+  "treatment": "wait N native steps after initial failed toggle, then retry"
+}

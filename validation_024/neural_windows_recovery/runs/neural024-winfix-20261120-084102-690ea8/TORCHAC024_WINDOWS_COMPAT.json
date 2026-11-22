@@ -1,0 +1,13 @@
+{
+  "patch": "024N_WINDOWS_TORCHAC_COMPAT",
+  "outcome": "patched",
+  "project_root": "G:\\CausaVeri-Agent",
+  "patched_file": "G:\\CausaVeri-Agent\\validation_024\\vendor_site\\torch_ac\\utils\\penv.py",
+  "backup_file": "G:\\CausaVeri-Agent\\validation_024\\vendor_site\\torch_ac\\utils\\penv.py.pre_cv024_win.bak",
+  "original_sha256": "f6b8e402fa45bf12316d345076fc1fd8cfb94263cce9b23aba711eaa8f211b80",
+  "patched_sha256": "4df9c5b812666adcb4dbf649bef51d7ea65d9152768469346cbdab7c41e1ba0b",
+  "backup_matches_exact_original": true,
+  "exact_change": "multiprocessing.set_start_method(\"fork\") -> multiprocessing.set_start_method(\"spawn\", force=True)",
+  "modifies_ppo_algorithm": false,
+  "limitations": "Windows-only, vendor process-start compatibility; no neural PPO training success is implied"
+}

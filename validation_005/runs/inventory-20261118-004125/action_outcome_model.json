@@ -1,0 +1,119 @@
+{
+  "method": "Intervention-conditioned empirical forward dynamics with semantic Beta priors; not identified SCM",
+  "n_training_episodes": 100,
+  "n_forward_interventions": 2664,
+  "contexts": [
+    {
+      "object_type": 1,
+      "door_state": -1,
+      "carrying_key": 0,
+      "successes": 1054,
+      "trials": 1054
+    },
+    {
+      "object_type": 1,
+      "door_state": -1,
+      "carrying_key": 1,
+      "successes": 363,
+      "trials": 363
+    },
+    {
+      "object_type": 2,
+      "door_state": -1,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 818
+    },
+    {
+      "object_type": 2,
+      "door_state": -1,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 264
+    },
+    {
+      "object_type": 4,
+      "door_state": 0,
+      "carrying_key": 0,
+      "successes": 4,
+      "trials": 4
+    },
+    {
+      "object_type": 4,
+      "door_state": 0,
+      "carrying_key": 1,
+      "successes": 3,
+      "trials": 3
+    },
+    {
+      "object_type": 4,
+      "door_state": 1,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 7
+    },
+    {
+      "object_type": 4,
+      "door_state": 1,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 8
+    },
+    {
+      "object_type": 4,
+      "door_state": 2,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 11
+    },
+    {
+      "object_type": 4,
+      "door_state": 2,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 2
+    },
+    {
+      "object_type": 5,
+      "door_state": -1,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 14
+    },
+    {
+      "object_type": 5,
+      "door_state": -1,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 12
+    },
+    {
+      "object_type": 6,
+      "door_state": -1,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 50
+    },
+    {
+      "object_type": 6,
+      "door_state": -1,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 3
+    },
+    {
+      "object_type": 7,
+      "door_state": -1,
+      "carrying_key": 0,
+      "successes": 0,
+      "trials": 39
+    },
+    {
+      "object_type": 7,
+      "door_state": -1,
+      "carrying_key": 1,
+      "successes": 0,
+      "trials": 12
+    }
+  ]
+}

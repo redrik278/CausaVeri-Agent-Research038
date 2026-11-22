@@ -1,0 +1,404 @@
+{
+  "comparisons": {
+    "generic42": {
+      "by_family": {
+        "cooldown_hazard": -3.32,
+        "cross_probe": -1.2,
+        "pulse_hold": 0.6,
+        "two_cause": -1.2
+      },
+      "leave_one_family_out": {
+        "cooldown_hazard": {
+          "mean_delta": -0.6,
+          "repeat_cluster_ci95": [
+            -0.793333,
+            -0.44
+          ]
+        },
+        "cross_probe": {
+          "mean_delta": -1.306667,
+          "repeat_cluster_ci95": [
+            -2.233333,
+            -0.64
+          ]
+        },
+        "pulse_hold": {
+          "mean_delta": -1.906667,
+          "repeat_cluster_ci95": [
+            -2.666667,
+            -1.146667
+          ]
+        },
+        "two_cause": {
+          "mean_delta": -1.306667,
+          "repeat_cluster_ci95": [
+            -2.213333,
+            -0.653333
+          ]
+        }
+      },
+      "penalty_sweep": {
+        "0": {
+          "mean_delta": -1.28,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -1.915,
+            -0.75
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -1.28,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -0.625,
+              -1.05,
+              -2.475,
+              -1.525,
+              -0.725
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "1": {
+          "mean_delta": -1.28,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -1.915,
+            -0.75
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -1.28,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -0.625,
+              -1.05,
+              -2.475,
+              -1.525,
+              -0.725
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "2": {
+          "mean_delta": -1.28,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -1.915,
+            -0.75
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -1.28,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -0.625,
+              -1.05,
+              -2.475,
+              -1.525,
+              -0.725
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "4": {
+          "mean_delta": -1.28,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -1.915,
+            -0.77
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -1.28,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -0.625,
+              -1.05,
+              -2.475,
+              -1.525,
+              -0.725
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        }
+      }
+    },
+    "heuristic": {
+      "by_family": {
+        "cooldown_hazard": -291.88,
+        "cross_probe": 5.58,
+        "pulse_hold": -2.4,
+        "two_cause": 5.58
+      },
+      "leave_one_family_out": {
+        "cooldown_hazard": {
+          "mean_delta": 2.92,
+          "repeat_cluster_ci95": [
+            2.393333,
+            3.446667
+          ]
+        },
+        "cross_probe": {
+          "mean_delta": -96.233333,
+          "repeat_cluster_ci95": [
+            -97.066667,
+            -95.26
+          ]
+        },
+        "pulse_hold": {
+          "mean_delta": -93.573333,
+          "repeat_cluster_ci95": [
+            -94.566667,
+            -92.58
+          ]
+        },
+        "two_cause": {
+          "mean_delta": -96.233333,
+          "repeat_cluster_ci95": [
+            -96.96,
+            -95.506667
+          ]
+        }
+      },
+      "penalty_sweep": {
+        "0": {
+          "mean_delta": -15.78,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -16.435,
+            -15.125
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -15.78,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -14.975,
+              -16.975,
+              -15.775,
+              -16.225,
+              -14.95
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "1": {
+          "mean_delta": -43.28,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -43.935,
+            -42.625
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -43.28,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -42.475,
+              -44.475,
+              -43.275,
+              -43.725,
+              -42.45
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "2": {
+          "mean_delta": -70.78,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -71.435,
+            -70.125
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -70.78,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -69.975,
+              -71.975,
+              -70.775,
+              -71.225,
+              -69.95
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "4": {
+          "mean_delta": -125.78,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -126.435,
+            -125.125
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -125.78,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -124.975,
+              -126.975,
+              -125.775,
+              -126.225,
+              -124.95
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        }
+      }
+    },
+    "neural42": {
+      "by_family": {
+        "cooldown_hazard": -162.64,
+        "cross_probe": -18.18,
+        "pulse_hold": 1.32,
+        "two_cause": -18.62
+      },
+      "leave_one_family_out": {
+        "cooldown_hazard": {
+          "mean_delta": -11.826667,
+          "repeat_cluster_ci95": [
+            -12.726667,
+            -10.52
+          ]
+        },
+        "cross_probe": {
+          "mean_delta": -59.98,
+          "repeat_cluster_ci95": [
+            -70.513333,
+            -49.24
+          ]
+        },
+        "pulse_hold": {
+          "mean_delta": -66.48,
+          "repeat_cluster_ci95": [
+            -77.033333,
+            -55.673333
+          ]
+        },
+        "two_cause": {
+          "mean_delta": -59.833333,
+          "repeat_cluster_ci95": [
+            -70.82,
+            -48.846667
+          ]
+        }
+      },
+      "penalty_sweep": {
+        "0": {
+          "mean_delta": -23.13,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -23.945,
+            -21.96
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -23.13,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -24.0,
+              -23.65,
+              -24.075,
+              -23.025,
+              -20.9
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "1": {
+          "mean_delta": -36.33,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -40.46,
+            -32.145
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -36.33,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -40.5,
+              -34.65,
+              -43.325,
+              -28.525,
+              -34.65
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "2": {
+          "mean_delta": -49.53,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -57.51,
+            -40.945
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -49.53,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -57.0,
+              -45.65,
+              -62.575,
+              -34.025,
+              -48.4
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        },
+        "4": {
+          "mean_delta": -75.93,
+          "n_paired_settings": 200,
+          "repeat_cluster_ci95": [
+            -92.175,
+            -58.6
+          ],
+          "signflip": {
+            "caveat": "Exploratory exact repeat-sign randomization; exchangeable symmetric cluster effects assumed",
+            "n_repeat_clusters": 5,
+            "observed_mean": -75.93,
+            "one_sided_p": 0.03125,
+            "repeat_means": [
+              -90.0,
+              -67.65,
+              -101.075,
+              -45.025,
+              -75.9
+            ],
+            "smallest_possible_one_sided_p": 0.03125
+          }
+        }
+      }
+    }
+  },
+  "completed": true,
+  "holm_adjusted_p_three_comparators": {
+    "generic42": 0.09375,
+    "heuristic": 0.09375,
+    "neural42": 0.09375
+  },
+  "method": "repeat-cluster bootstrap and exact repeat-sign test",
+  "multiple_comparisons_exploratory": true,
+  "n_episode_rows": 1000,
+  "note": "All tests on developer-authored rules; confirmatory inference and independent validation not established",
+  "penalty_multipliers": [
+    0,
+    1,
+    2,
+    4
+  ]
+}

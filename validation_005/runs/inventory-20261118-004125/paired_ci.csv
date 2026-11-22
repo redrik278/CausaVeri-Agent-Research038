@@ -1,0 +1,9 @@
+environment,comparison,n,success_difference,ci95_low,ci95_high,note
+BabyAI-GoToRedBallGrey-v0,inventory_map - prerequisite_map,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-GoToRedBallNoDists-v0,inventory_map - prerequisite_map,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-Unlock-v0,inventory_map - prerequisite_map,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-UnlockPickup-v0,inventory_map - prerequisite_map,12,1.0,1.0,1.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-GoToRedBallGrey-v0,inventory_intervention - prerequisite_intervention,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-GoToRedBallNoDists-v0,inventory_intervention - prerequisite_intervention,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-Unlock-v0,inventory_intervention - prerequisite_intervention,12,0.0,0.0,0.0,Exploratory paired bootstrap; not definitive with small n
+BabyAI-UnlockPickup-v0,inventory_intervention - prerequisite_intervention,12,1.0,1.0,1.0,Exploratory paired bootstrap; not definitive with small n

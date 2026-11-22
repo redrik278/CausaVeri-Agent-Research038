@@ -1,0 +1,274 @@
+{
+  "summary": {
+    "environment": "BabyAI-GoToRedBallNoDists-v0",
+    "seed": 91011,
+    "policy": "prerequisite_intervention",
+    "success": 1,
+    "steps": 13,
+    "decisions": 13,
+    "blocked_forward": 0,
+    "unchanged_views": 0,
+    "turns": 5,
+    "interactions": 0,
+    "deadlock": 0,
+    "terminated": 1,
+    "truncated": 0,
+    "native_step_cap": 64,
+    "requested_step_cap": 140,
+    "real_model_calls": 0,
+    "source": "MiniGrid standard partial symbolic observation",
+    "uses_hidden_state_for_actions": false,
+    "uses_ensemble_causal_world_model": false,
+    "intervention_conditioned_forward_cost": 1,
+    "runtime_seconds": 0.016
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        1
+      ],
+      "oracle_pos_after": [
+        5,
+        1
+      ],
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 1,
+      "action": 0,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        1
+      ],
+      "oracle_pos_after": [
+        5,
+        1
+      ],
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "action": 1,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        1
+      ],
+      "oracle_pos_after": [
+        5,
+        1
+      ],
+      "belief_pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "step": 3,
+      "action": 2,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        1
+      ],
+      "oracle_pos_after": [
+        5,
+        2
+      ],
+      "belief_pos": [
+        0,
+        1
+      ]
+    },
+    {
+      "step": 4,
+      "action": 2,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        2
+      ],
+      "oracle_pos_after": [
+        5,
+        3
+      ],
+      "belief_pos": [
+        0,
+        2
+      ]
+    },
+    {
+      "step": 5,
+      "action": 2,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        3
+      ],
+      "oracle_pos_after": [
+        5,
+        4
+      ],
+      "belief_pos": [
+        0,
+        3
+      ]
+    },
+    {
+      "step": 6,
+      "action": 2,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        4
+      ],
+      "oracle_pos_after": [
+        5,
+        5
+      ],
+      "belief_pos": [
+        0,
+        4
+      ]
+    },
+    {
+      "step": 7,
+      "action": 1,
+      "reason": "explore_frontier",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        5
+      ],
+      "oracle_pos_after": [
+        5,
+        5
+      ],
+      "belief_pos": [
+        0,
+        4
+      ]
+    },
+    {
+      "step": 8,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        5,
+        5
+      ],
+      "oracle_pos_after": [
+        4,
+        5
+      ],
+      "belief_pos": [
+        -1,
+        4
+      ]
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        4,
+        5
+      ],
+      "oracle_pos_after": [
+        3,
+        5
+      ],
+      "belief_pos": [
+        -2,
+        4
+      ]
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        3,
+        5
+      ],
+      "oracle_pos_after": [
+        2,
+        5
+      ],
+      "belief_pos": [
+        -3,
+        4
+      ]
+    },
+    {
+      "step": 11,
+      "action": 2,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.0,
+      "oracle_pos_before": [
+        2,
+        5
+      ],
+      "oracle_pos_after": [
+        1,
+        5
+      ],
+      "belief_pos": [
+        -4,
+        4
+      ]
+    },
+    {
+      "step": 12,
+      "action": 0,
+      "reason": "navigate_mission_target",
+      "blocked_forward": false,
+      "reward": 0.8171875,
+      "oracle_pos_before": [
+        1,
+        5
+      ],
+      "oracle_pos_after": [
+        1,
+        5
+      ],
+      "belief_pos": [
+        -4,
+        4
+      ]
+    }
+  ]
+}

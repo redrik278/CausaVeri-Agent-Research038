@@ -1,0 +1,107 @@
+{
+  "babyai_episodes": 525,
+  "babyai_primary_metrics": {
+    "cost_delta_dyna": {
+      "mean": 1.56,
+      "repeat_ci95_exploratory": [
+        0.37333,
+        3.01333
+      ]
+    },
+    "cost_delta_generic": {
+      "mean": 2.92,
+      "repeat_ci95_exploratory": [
+        1.18667,
+        4.65333
+      ]
+    },
+    "cost_delta_heuristic": {
+      "mean": -15.493333333333334,
+      "repeat_ci95_exploratory": [
+        -29.56,
+        -2.24
+      ]
+    },
+    "success_delta_generic": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "causal_superiority_proven": false,
+  "completed_021": true,
+  "completed_022": true,
+  "completed_023": true,
+  "evidence_gate": "NO_GO_FOR_BROAD_CAUSAL_SUPERIORITY_CLAIM",
+  "exploratory_cross_domain_efficiency_signal": false,
+  "general_vlm_autonomy": false,
+  "minigrid_episodes": 2940,
+  "minigrid_primary_metrics": {
+    "cost_delta_dyna": {
+      "mean": 1.68,
+      "repeat_ci95_exploratory": [
+        -0.46,
+        3.98333
+      ]
+    },
+    "cost_delta_frozen": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    },
+    "cost_delta_generic": {
+      "mean": 3.66667,
+      "repeat_ci95_exploratory": [
+        2.31667,
+        5.10667
+      ]
+    },
+    "cost_delta_heuristic": {
+      "mean": -11.25,
+      "repeat_ci95_exploratory": [
+        -19.29,
+        -6.11667
+      ]
+    },
+    "cost_delta_q": {
+      "mean": 3.77,
+      "repeat_ci95_exploratory": [
+        0.79333,
+        5.78
+      ]
+    },
+    "first_gate_differences": 90,
+    "prequential_brier_generic": 0.180191,
+    "prequential_brier_structured": 0.272232,
+    "prequential_common_observations": 1077,
+    "primary_n": 300,
+    "steps_delta_generic": {
+      "mean": 3.66667,
+      "repeat_ci95_exploratory": [
+        2.31667,
+        5.10667
+      ]
+    },
+    "success_delta_generic": {
+      "mean": 0.0,
+      "repeat_ci95_exploratory": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "modeled_six_scalar_parameters_matched": true,
+  "native_physics": true,
+  "negative_control_matched_pairs": 420,
+  "oracle_is_privileged": true,
+  "paint_invariance": true,
+  "primary_paired_settings": 300,
+  "published_babyai_neural_paper_baselines_reproduced": false,
+  "ready_for_q1_submission": false,
+  "repeat_clusters": 5,
+  "scm_identification": false
+}

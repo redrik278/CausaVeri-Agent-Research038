@@ -1,0 +1,24 @@
+{
+  "babyai_policy_episodes": 96,
+  "causal_superiority_proven": false,
+  "completed": true,
+  "direct_015_weights_transferred": false,
+  "identity_violations": 0,
+  "n_policy_difference_blocks": 11,
+  "original_report_sha256": {
+    "015/MECHANISM015_REPORT.md": "ed3414e8a4d518d16e5f037d482f9d26f493a52382aee9400556fb6c816ca75a",
+    "016/TRANSFER016_REPORT.md": "dd76284c9a80b2ca075e32f3a0af261fab7a0851b496d8aad0845609afce8c8a",
+    "016/TRANSFER016_STATUS.json": "4b6993d31af94890ba447e4fd1cc842ca9a5b4308100d3b1a5f5622247c23893",
+    "017/BASELINES017_REPORT.md": "831ed3b726d9e711a55933eb7bde5fb95e1e2634c6c19b129617e1e48876b8b2",
+    "018/PRESUBMISSION018_REPORT.md": "b84a8d22378284ab96d149bb4a47f9d58d816c3e992c2d130cc548c6f0947e53",
+    "018/PRESUBMISSION018_STATUS.json": "03fc6ac786664104162d8d9f838fbba790f1a8b74cf18beda176df8ee1c1b788"
+  },
+  "original_reports_unchanged": true,
+  "original_run_id": "prepub-20261119-074644-bf448",
+  "patch": "016-recovery",
+  "prior_stages_reexecuted": false,
+  "qwen_policy_tested": false,
+  "ready_for_q1_submission": false,
+  "recovery_run_id": "stage016-repair-20261119-020545-0a7c6d",
+  "unique_task_regime_seed_settings": 24
+}

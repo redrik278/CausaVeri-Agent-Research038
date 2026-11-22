@@ -1,0 +1,15 @@
+{
+  "patch": "024-recovery",
+  "diagnosed_original_run": "upgrade024-20261119-223521-51d838",
+  "files": [
+    {
+      "path": "Torch024_Preflight.py",
+      "sha256": "bf5119292db3043f41d8d40253d8b6d846780e88c303891f92786a07ed4cf815"
+    },
+    {
+      "path": "README.md",
+      "sha256": "da490a74e42d1a32db139a1294cf9460daa69cc936829f5c10773797bd1291ee"
+    }
+  ],
+  "installer_sha256": "1e34c5d342cb7e647b07be13b288eab6771a82ca5918e3199be2b9284dc0e44b"
+}

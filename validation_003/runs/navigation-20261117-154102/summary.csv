@@ -1,0 +1,13 @@
+environment,policy,n,successes,success_rate,avg_steps,avg_blocked_forward,avg_repeated_observations
+BabyAI-GoToRedBallGrey-v0,intervention_model,12,12,1.0,6.583333333333333,0.0,0.0
+BabyAI-GoToRedBallGrey-v0,random,12,5,0.4166666666666667,49.916666666666664,2.0833333333333335,29.416666666666668
+BabyAI-GoToRedBallGrey-v0,stateful_map,12,12,1.0,6.583333333333333,0.0,0.0
+BabyAI-GoToRedBallNoDists-v0,intervention_model,12,12,1.0,6.5,0.0,0.0
+BabyAI-GoToRedBallNoDists-v0,random,12,4,0.3333333333333333,53.666666666666664,1.9166666666666667,32.5
+BabyAI-GoToRedBallNoDists-v0,stateful_map,12,12,1.0,6.5,0.0,0.0
+BabyAI-Unlock-v0,intervention_model,12,8,0.6666666666666666,92.75,0.0,9.5
+BabyAI-Unlock-v0,random,12,0,0.0,140.0,5.333333333333333,85.91666666666667
+BabyAI-Unlock-v0,stateful_map,12,8,0.6666666666666666,95.33333333333333,0.0,9.5
+BabyAI-UnlockPickup-v0,intervention_model,12,0,0.0,72.0,0.0,0.0
+BabyAI-UnlockPickup-v0,random,12,0,0.0,72.0,3.8333333333333335,44.75
+BabyAI-UnlockPickup-v0,stateful_map,12,0,0.0,72.0,0.0,0.0

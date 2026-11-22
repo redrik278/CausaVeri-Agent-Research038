@@ -1,0 +1,148 @@
+{
+  "run_id": "pathb-20261120-160452-36296c6",
+  "completed": true,
+  "protocol": {
+    "project": "CausaVeri-Agent Path B consolidated campaign",
+    "execution_engine": "minigrid",
+    "mode": "all",
+    "mechanism_repeats": 5,
+    "mechanism_seeds_per_family_per_repeat": 12,
+    "mechanism_training_episodes_per_repeat": 35,
+    "vision_training_episodes_per_environment": 9,
+    "vision_heldout_seeds_per_environment": 3,
+    "qwen_action_seeds_per_environment_per_variant": 2,
+    "neural_training_seeds": 3,
+    "neural_frames_per_seed": 80000,
+    "neural_eval_episodes_per_seed": 40,
+    "predeclared_no_go": "General causal superiority unless robust matched effects including frozen; Qwen performance and matched published neural comparisons separately required.",
+    "registered_before_execution": true,
+    "no_external_data_or_vision_claim_from_renderer_simulation": true,
+    "no_automatic_scientific_superiority_from_successful_code_execution": true,
+    "fixed_public_map_is_privileged_for_planning": true
+  },
+  "stages": {
+    "historical_audit": {
+      "completed": true,
+      "fixed020_mean": -1.9,
+      "heldout021_mean": 3.666667,
+      "reproduced_original_ci": true,
+      "status_file": "audit/AUDIT024_STATUS.json"
+    },
+    "mechanisms": {
+      "completed": true,
+      "n_minigrid": 1680,
+      "n_babyai": 60,
+      "mini": {
+        "cost_delta_generic": {
+          "mean": 25.07667,
+          "repeat_ci95": [
+            16.89,
+            33.26333
+          ]
+        },
+        "cost_delta_frozen": {
+          "mean": -6.67,
+          "repeat_ci95": [
+            -9.82333,
+            -3.39667
+          ]
+        },
+        "cost_delta_heuristic": {
+          "mean": 4.17,
+          "repeat_ci95": [
+            -12.84,
+            17.6
+          ]
+        },
+        "success_delta_generic": {
+          "mean": -0.08,
+          "repeat_ci95": [
+            -0.10667,
+            -0.05333
+          ]
+        },
+        "success_delta_frozen": {
+          "mean": 0.02333,
+          "repeat_ci95": [
+            0.01333,
+            0.03333
+          ]
+        }
+      },
+      "babyai": {
+        "cost_delta_generic": {
+          "mean": 21.4,
+          "repeat_ci95": [
+            0.46667,
+            60.46667
+          ]
+        },
+        "cost_delta_frozen": {
+          "mean": -19.13333,
+          "repeat_ci95": [
+            -60.53333,
+            2.06667
+          ]
+        },
+        "cost_delta_heuristic": {
+          "mean": -42.53333,
+          "repeat_ci95": [
+            -106.8,
+            40.46667
+          ]
+        },
+        "success_delta_generic": {
+          "mean": -0.06667,
+          "repeat_ci95": [
+            -0.2,
+            0.0
+          ]
+        },
+        "success_delta_frozen": {
+          "mean": 0.06667,
+          "repeat_ci95": [
+            0.0,
+            0.2
+          ]
+        }
+      },
+      "paint_control_passed": true,
+      "status_file": "mechanisms/MECHANISM025_STATUS.json"
+    },
+    "neural": {
+      "completed": true,
+      "training_seeds_finished": 3,
+      "evaluation_seeds_finished": 3,
+      "blocker": null,
+      "status_file": "neural/NEURAL025_STATUS.json",
+      "matched_observation_access": false
+    },
+    "vision": {
+      "completed": true,
+      "qwen_completed": true,
+      "template_completed": true,
+      "qwen_model": "G:\\CausaVeri-Agent\\models\\Qwen3-VL-4B-Q4\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+      "n_template_policy_episodes": 18,
+      "template_successes": 11,
+      "n_qwen_policy_episodes": 8,
+      "qwen_policy_successes": 0,
+      "n_qwen_grounding_calls": 54,
+      "qwen_server_error": null,
+      "blocked_reason": null,
+      "status_file": "vision/VISION025_STATUS.json"
+    }
+  },
+  "failures": {},
+  "publication_gate": "NO_GO_FOR_GENERAL_CAUSAL_MULTIMODAL_SUPERIORITY",
+  "scientific_flags": {
+    "heldout_better_than_generic": false,
+    "online_better_than_frozen": true,
+    "negative_control_passed": true,
+    "qwen_rgb_autonomous_success_observed": false,
+    "qwen_rgb_autonomy_generalizes": false,
+    "upstream_ppo_multiseed_executed": true,
+    "observation_and_training_budget_fully_matched": false,
+    "published_babyai_1_1_score_replication": false,
+    "identified_structural_causal_model": false
+  }
+}

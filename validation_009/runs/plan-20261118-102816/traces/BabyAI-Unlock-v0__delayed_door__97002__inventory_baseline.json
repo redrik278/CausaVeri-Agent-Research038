@@ -1,0 +1,1429 @@
+{
+  "summary": {
+    "environment": "BabyAI-Unlock-v0",
+    "seed": 97002,
+    "policy": "inventory_baseline",
+    "regime": "delayed_door",
+    "success": 0,
+    "steps": 140,
+    "terminated": 0,
+    "truncated": 0,
+    "native_cap": 576,
+    "requested_cap": 140,
+    "blocked_forward": 0,
+    "deliberate_deviations": 0,
+    "scans": 0,
+    "deadlock": 0,
+    "episode_reward": 0.0,
+    "runtime_seconds": 0.359,
+    "predictions": 0,
+    "model_brier": null,
+    "ood_count": 0,
+    "ood_flags": "",
+    "observation": "public MiniGrid symbolic partial observations",
+    "vlm_used": false,
+    "identified_scm": false
+  },
+  "trajectory": [
+    {
+      "step": 0,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 1,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 2,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 3,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 4,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 5,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 6,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 7,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 8,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 9,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 10,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 12,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 13,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 14,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 15,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 16,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 17,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 18,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 19,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 20,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 21,
+      "action": 1,
+      "reason": "navigate_goal_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 22,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 23,
+      "action": 2,
+      "reason": "navigate_goal_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 24,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 25,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 26,
+      "action": 5,
+      "reason": "toggle_goal_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 27,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 28,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 29,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 30,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 31,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 32,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 33,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 34,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 35,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 36,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 37,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 38,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 39,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 40,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 42,
+      "action": 2,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 43,
+      "action": 0,
+      "reason": "navigate_prerequisite_key",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 44,
+      "action": 3,
+      "reason": "pickup_prerequisite_key",
+      "nominal_action": 3,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 45,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 46,
+      "action": 2,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 47,
+      "action": 1,
+      "reason": "navigate_prerequisite_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 48,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 49,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 50,
+      "action": 5,
+      "reason": "toggle_prerequisite_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 51,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 52,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 53,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 54,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 55,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 56,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 57,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 58,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 59,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 60,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 61,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 62,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 63,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 64,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 65,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 66,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 67,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 68,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 69,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 70,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 71,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 72,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 73,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 74,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 75,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 76,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 77,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 78,
+      "action": 0,
+      "reason": "explore_frontier",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 79,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 80,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 81,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 82,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 83,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 84,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 85,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 86,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 87,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 88,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 89,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 90,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 91,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 92,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 93,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 94,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 95,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 96,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 97,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 98,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 99,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 100,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 101,
+      "action": 1,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 102,
+      "action": 2,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 103,
+      "action": 0,
+      "reason": "navigate_exploration_door",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 104,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 105,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 106,
+      "action": 5,
+      "reason": "toggle_exploration_door",
+      "nominal_action": 5,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 107,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 108,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 109,
+      "action": 0,
+      "reason": "explore_frontier",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 110,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 111,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 112,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 113,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 114,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 115,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 116,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 117,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 118,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 119,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 120,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 121,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 122,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 123,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 124,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 125,
+      "action": 0,
+      "reason": "explore_frontier",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 126,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 127,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 128,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 129,
+      "action": 0,
+      "reason": "explore_frontier",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 130,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 131,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 132,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 133,
+      "action": 0,
+      "reason": "explore_frontier",
+      "nominal_action": 0,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 134,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 135,
+      "action": 1,
+      "reason": "explore_frontier",
+      "nominal_action": 1,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": false,
+      "reward": 0.0
+    },
+    {
+      "step": 136,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 137,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 138,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    },
+    {
+      "step": 139,
+      "action": 2,
+      "reason": "explore_frontier",
+      "nominal_action": 2,
+      "deviated": false,
+      "macro": "nominal",
+      "effect_observed": true,
+      "reward": 0.0
+    }
+  ]
+}
