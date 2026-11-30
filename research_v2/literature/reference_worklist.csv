@@ -1,0 +1,41 @@
+citation_key,main_tex_lines,prior_status,current_scope,current_note,source,full_text_certified
+javanmard2025,50;64;97,PASS,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://doi.org/10.1093/jrsssb/qkae117,no
+wong2026moe,50;64;97,PASS,INDEXED_PUBLISHER_ABSTRACT,Mixture calibration under distribution shift; no transfer of guarantees,https://proceedings.mlr.press/v306/wong26a.html,no
+akbari2025experiment,50;70;99,PASS,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://jmlr.org/beta/papers/v26/22-1516.html,no
+jeong2025reflect,66;98,PASS,PUBLISHER_ABSTRACT,Offline model-based planning with updated beliefs over dynamics; direct PDF unavailable,https://proceedings.mlr.press/v267/jeong25a.html,no
+zhao2025targets,66,PASS,PUBLISHER_ABSTRACT,Learned feasibility evaluator rejects infeasible proposed targets; direct PDF unavailable,https://proceedings.mlr.press/v267/zhao25t.html,no
+olko2025limitations,70,PASS,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v267/olko25a.html,no
+cohen2025safety,80;101,PASS,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v286/cohen25a.html,no
+planu2025,78;100,PASS,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.neurips.cc/paper_files/paper/2025/hash/d1ebc73cd4c88866b97a6851ece739d1-Abstract-Conference.html,no
+trupomdp2025,78;100,PASS,INDEXED_PUBLISHER_ABSTRACT,LLM belief generation plus POMDP planning; direct page unavailable,https://proceedings.nips.cc/paper_files/paper/2025/hash/4fb6b4482e4e24a33a3de5b01a011eb0-Abstract-Conference.html,no
+navharness,84,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://arxiv.org/abs/2609.39915,no
+qwenreport,84,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://arxiv.org/abs/2511.21631,no
+react2023,76;100,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://collaborate.princeton.edu/en/publications/react-synergizing-reasoning-and-acting-in-language-models/,no
+innermonologue2023,76,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v205/huang23c.html,no
+saycan2023,76,PARTIAL,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v205/ichter23a.html,no
+sayplan2023,76,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v229/rana23a.html,no
+minigrid2023,84;238,TOPIC_ONLY,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.neurips.cc/paper_files/paper/2023/hash/e8916198466e8ef218a2185a491b49fa-Abstract.html,no
+naviagent,84,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://arxiv.org/abs/2609.20388,no
+causalgame,72,CONTEXT_CHECKED,INDEXED_PUBLISHER_ABSTRACT,"Interactive game causal reasoning; different benchmark, no numerical ranking",https://proceedings.mlr.press/v306/chen26l.html,no
+moerland2023,50;66,TOPIC_ONLY,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://doi.org/10.1561/2200000086,no
+hansen2024tdmpc2,66,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html,no
+hafner2025dreamer,66,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://www.nature.com/articles/s41586-025-08744-2,no
+zhang2023multifidelity,70,TOPIC_ONLY,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://papers.nips.cc/paper_files/paper/2023/hash/c9d9659d1d960b53e8121469ef1f2df5-Abstract-Conference.html,no
+zhang2023optimal,70,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://www.nature.com/articles/s42256-023-00719-0,no
+zhou2024bayesian,70,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.neurips.cc/paper_files/paper/2024/hash/113e6f1d94af5df4f306fbcb3f82339f-Abstract-Conference.html,no
+yan2024finite,70,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v235/yan24g.html,no
+ailer2024indirect,70,TOPIC_ONLY,BODY_SECTION_CHECKED,"PDF pp. 1–2 inspected; valid instruments, bounds and targeted queries; replace prior proceedings catalogue with official proceedings link",https://proceedings.neurips.cc/paper_files/paper/2024/hash/dcc337bb2a4d25afefd9ab800721debb-Abstract-Conference.html,no
+huang2024decisionbed,70,TOPIC_ONLY,ABSTRACT_CONTEXT,Publisher indexed abstract supports decision-oriented experimental design; PDF request timed out,https://proceedings.neurips.cc/paper_files/paper/2024/hash/c59f05d7ab3638b138cc61f32e1a7cd1-Abstract-Conference.html,no
+shinn2023reflexion,76,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.neurips.cc/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html,no
+hao2023rap,76,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://aclanthology.org/2023.emnlp-main.507/,no
+wachi2024constraints,80;101,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://www.ijcai.org/proceedings/2024/913,no
+goetting2025vlmnav,84,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v288/goetting25a.html,no
+chang2026search,66;98,TOPIC_ONLY,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/chang26a.html,no
+sharma2026uncertainty,66;98,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v337/sharma26a.html,no
+chen2026intervention,50;72;99,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/chen26t.html,no
+turkoglu2026scout,72;99,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/turkoglu26a.html,no
+ni2026bayes,66,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/ni26a.html,no
+schur2026causal,72,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/schur26a.html,no
+sun2026explore,66,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.mlr.press/v306/sun26n.html,no
+sombrl2025,66,CONTEXT_CHECKED,PRIOR_AUDIT_ONLY,Not independently reread in this phase,https://proceedings.neurips.cc/paper_files/paper/2025/hash/d17477a5ff8b7ddb49e53f9c04305da5-Abstract-Conference.html,no
+cure2025,78,CONTEXT_CHECKED,INDEXED_PUBLISHER_ABSTRACT,Distinguishes epistemic and intrinsic uncertainty in robot planning,https://proceedings.neurips.cc/paper_files/paper/2025/hash/6fcbfb3721c1781728b10c6685cc2f6c-Abstract-Conference.html,no

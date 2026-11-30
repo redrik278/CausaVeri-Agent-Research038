@@ -1,0 +1,43 @@
+stage,condition,arm,n,brier,scope
+native_reliability,clean,reliability,1670,0.16115625998742203,policy-dependent observed trajectory
+native_reliability,clean,fixed,1640,0.16547955198475933,policy-dependent observed trajectory
+native_reliability,clean,adaptive,1640,0.165478506198539,policy-dependent observed trajectory
+native_reliability,clean,hedge,1639,0.16554512643328617,policy-dependent observed trajectory
+native_reliability,clean,fixed_share,1671,0.16248579614759479,policy-dependent observed trajectory
+native_reliability,persistent,reliability,1915,0.15229911060026446,policy-dependent observed trajectory
+native_reliability,persistent,fixed,2439,0.1212479199304229,policy-dependent observed trajectory
+native_reliability,persistent,adaptive,2439,0.12124203861105345,policy-dependent observed trajectory
+native_reliability,persistent,hedge,1615,0.17309889202015527,policy-dependent observed trajectory
+native_reliability,persistent,fixed_share,2717,0.1175577404196612,policy-dependent observed trajectory
+native_reliability,switch,reliability,9964,0.4183292514945485,policy-dependent observed trajectory
+native_reliability,switch,fixed,9358,0.40098978149141834,policy-dependent observed trajectory
+native_reliability,switch,adaptive,9358,0.4012106304268133,policy-dependent observed trajectory
+native_reliability,switch,hedge,9779,0.40695429417554135,policy-dependent observed trajectory
+native_reliability,switch,fixed_share,9964,0.34780327095695857,policy-dependent observed trajectory
+native_visual,clean,joint_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,clean,rgb_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,clean,joint_template,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,clean,symbolic,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,noise,joint_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,noise,rgb_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,noise,joint_template,584,0.176702563485254,policy-dependent observed trajectory
+native_visual,noise,symbolic,653,0.17927661397056632,policy-dependent observed trajectory
+native_visual,occlusion,joint_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,occlusion,rgb_learned,536,0.1718184367934694,policy-dependent observed trajectory
+native_visual,occlusion,joint_template,561,0.17816775276742905,policy-dependent observed trajectory
+native_visual,occlusion,symbolic,653,0.17927661397056632,policy-dependent observed trajectory
+archive_replay,clean,reliability,4978,0.16265547398064012,common-feedback retrospective; controlled perturbation
+archive_replay,clean,fixed,4978,0.16540624943018653,common-feedback retrospective; controlled perturbation
+archive_replay,clean,adaptive,4978,0.16540502162636084,common-feedback retrospective; controlled perturbation
+archive_replay,clean,hedge,4978,0.1653655536401548,common-feedback retrospective; controlled perturbation
+archive_replay,clean,fixed_share,4978,0.16417280089612113,common-feedback retrospective; controlled perturbation
+archive_replay,persistent,reliability,4978,0.1762722808303827,common-feedback retrospective; controlled perturbation
+archive_replay,persistent,fixed,4978,0.17562320114844157,common-feedback retrospective; controlled perturbation
+archive_replay,persistent,adaptive,4978,0.1756362784786542,common-feedback retrospective; controlled perturbation
+archive_replay,persistent,hedge,4978,0.17161105939252985,common-feedback retrospective; controlled perturbation
+archive_replay,persistent,fixed_share,4978,0.18401255106645287,common-feedback retrospective; controlled perturbation
+archive_replay,switch,reliability,4978,0.24302850879740304,common-feedback retrospective; controlled perturbation
+archive_replay,switch,fixed,4978,0.2735698050137041,common-feedback retrospective; controlled perturbation
+archive_replay,switch,adaptive,4978,0.2735579828335829,common-feedback retrospective; controlled perturbation
+archive_replay,switch,hedge,4978,0.2662404872000324,common-feedback retrospective; controlled perturbation
+archive_replay,switch,fixed_share,4978,0.2565022316089705,common-feedback retrospective; controlled perturbation

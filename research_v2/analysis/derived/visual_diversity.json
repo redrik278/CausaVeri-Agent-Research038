@@ -1,0 +1,12 @@
+{
+  "training_frame_count": 400,
+  "unique_full_frame_hashes": 12,
+  "unique_clean_input_tiles": 2,
+  "unique_clean_tiles_by_label": {
+    "0": 1,
+    "1": 1
+  },
+  "external_unique_full_frame_hashes": 37,
+  "external_full_frame_exact_overlap_rows": 0,
+  "external_tile_overlap": "not verifiable: external RGB pixels not archived, full-frame hash does not prove crop novelty"
+}

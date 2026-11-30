@@ -1,0 +1,49 @@
+{
+  "episodes": 7760,
+  "prediction_rows": 167354,
+  "archive_replay_rows": 74670,
+  "stage_counts": [
+    {
+      "stage": "native_existing",
+      "episodes": 2000,
+      "prediction_rows": 48821
+    },
+    {
+      "stage": "native_new_rules",
+      "episodes": 1500,
+      "prediction_rows": 32577
+    },
+    {
+      "stage": "rgb_symbolic",
+      "episodes": 540,
+      "prediction_rows": 8255
+    },
+    {
+      "stage": "native_reliability",
+      "episodes": 1800,
+      "prediction_rows": 67808
+    },
+    {
+      "stage": "native_visual",
+      "episodes": 480,
+      "prediction_rows": 6739
+    },
+    {
+      "stage": "external_doorkey",
+      "episodes": 1440,
+      "prediction_rows": 3154
+    }
+  ],
+  "code_hashes_verified": 7,
+  "training_hashes_verified": 400,
+  "unique_training_images": 12,
+  "unique_clean_input_tiles": 2,
+  "checkpoints_checked": 280,
+  "scope": "archive-only reanalysis; no new simulator executions; matched seed intervals conditional on existing pretraining strata",
+  "limitations": [
+    "No physical validation",
+    "No matched contemporary end-to-end SOTA",
+    "No observed learned-channel conflicts",
+    "Full-text citation verification incomplete"
+  ]
+}
