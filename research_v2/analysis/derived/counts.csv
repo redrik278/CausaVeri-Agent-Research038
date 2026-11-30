@@ -1,0 +1,7 @@
+stage,episodes,prediction_rows
+native_existing,2000,48821
+native_new_rules,1500,32577
+rgb_symbolic,540,8255
+native_reliability,1800,67808
+native_visual,480,6739
+external_doorkey,1440,3154

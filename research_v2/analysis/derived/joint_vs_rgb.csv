@@ -1,0 +1,7 @@
+stage,condition,n,joint_success_advantage,joint_total_accepted,rgb_total_accepted,joint_total_steps,rgb_total_steps
+native_visual,clean,40,0,536,536,1079,1079
+native_visual,noise,40,0,536,536,1079,1079
+native_visual,occlusion,40,0,536,536,1079,1079
+external_doorkey,clean,120,0,240,240,2957,2957
+external_doorkey,noise,120,0,240,240,2957,2957
+external_doorkey,occlusion,120,0,240,240,2957,2957
