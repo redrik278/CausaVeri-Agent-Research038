@@ -1,0 +1,189 @@
+{
+  "archive_sha256": "4658f7bd1481f4ec0a4dad357c8337a3cf1f636ce13f7f28cf4d607f4540be2f",
+  "signature": {
+    "PROTOCOL.md": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "README.md": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "RUN_V3.py": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "RUN_V3_MAC.sh": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "campaign.py": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "inputs/frozen_campaign.zip": {
+      "launch_matches": true,
+      "export_matches": null
+    },
+    "inputs/prior_strengthening.zip": {
+      "launch_matches": true,
+      "export_matches": null
+    },
+    "replay_inputs/history_projection.txt": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "replay_inputs/training_projection.txt": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "replay_predictor_components.py": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "strength.py": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "tests/test_v3.py": {
+      "launch_matches": true,
+      "export_matches": true
+    },
+    "v3.py": {
+      "launch_matches": true,
+      "export_matches": true
+    }
+  },
+  "tracks": {
+    "native": {
+      "episode_count": 7680,
+      "trace_count": 355462,
+      "checkpoint_csv_match": true,
+      "comparison_effects_verified": 56,
+      "primary_comparisons": [
+        {
+          "condition": "switch",
+          "comparator": "reliability",
+          "delta": -171.99166666666667,
+          "ci_reported": [
+            -183.86666666666667,
+            -160.41645833333334
+          ],
+          "p_holm_reported": 0.00014999250037498125,
+          "wins_ties_losses": [
+            72,
+            46,
+            2
+          ],
+          "exact_sign_test_p": 2.939204326972422e-19
+        },
+        {
+          "condition": "switch",
+          "comparator": "adaptive",
+          "delta": -159.33333333333334,
+          "ci_reported": [
+            -174.20833333333331,
+            -143.57208333333335
+          ],
+          "p_holm_reported": 0.00014999250037498125,
+          "wins_ties_losses": [
+            72,
+            46,
+            2
+          ],
+          "exact_sign_test_p": 2.939204326972422e-19
+        },
+        {
+          "condition": "switch",
+          "comparator": "fixed",
+          "delta": -159.33333333333334,
+          "ci_reported": [
+            -174.20833333333331,
+            -143.57208333333335
+          ],
+          "p_holm_reported": 0.00014999250037498125,
+          "wins_ties_losses": [
+            72,
+            46,
+            2
+          ],
+          "exact_sign_test_p": 2.939204326972422e-19
+        }
+      ],
+      "resampling_recalculation": {
+        "ci_mismatches": [],
+        "raw_p_mismatches": [],
+        "holm_mismatches": []
+      }
+    },
+    "external": {
+      "episode_count": 3840,
+      "trace_count": 244240,
+      "checkpoint_csv_match": true,
+      "comparison_effects_verified": 40,
+      "primary_comparisons": [
+        {
+          "condition": "complementary",
+          "comparator": "rgb",
+          "delta": -0.5125,
+          "ci_reported": [
+            -0.5875,
+            -0.4375
+          ],
+          "p_holm_reported": 9.99950002499875e-05,
+          "wins_ties_losses": [
+            41,
+            39,
+            0
+          ],
+          "exact_sign_test_p": 9.094947017729282e-13
+        },
+        {
+          "condition": "complementary",
+          "comparator": "symbolic",
+          "delta": -0.4875,
+          "ci_reported": [
+            -0.575,
+            -0.4
+          ],
+          "p_holm_reported": 9.99950002499875e-05,
+          "wins_ties_losses": [
+            39,
+            41,
+            0
+          ],
+          "exact_sign_test_p": 3.637978807091713e-12
+        }
+      ],
+      "resampling_recalculation": {
+        "ci_mismatches": [],
+        "raw_p_mismatches": [],
+        "holm_mismatches": []
+      }
+    }
+  },
+  "visual": {
+    "train_frames": 50000,
+    "validation_frames": 2000,
+    "unique_train_frames": 1654,
+    "unique_validation_frames": 551,
+    "unique_overlap_train_validation": 539,
+    "unique_overlap_train_external": 348,
+    "validation_frame_fraction_seen_in_train": 0.9925,
+    "unique_train_features": 18,
+    "unique_clean_door_features": 13,
+    "train_validation_seed_overlap": 0,
+    "validation_accuracies": [
+      0.988,
+      0.988,
+      0.988,
+      0.988,
+      0.988
+    ]
+  },
+  "context_seed_split": {
+    "train": 95,
+    "validation": 25,
+    "overlap": 0
+  }
+}
