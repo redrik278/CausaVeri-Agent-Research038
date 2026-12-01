@@ -1,0 +1,9 @@
+# CausaVeri-Agent 3.0.0 — reproducibility extension
+
+The archive contains 11,520 author-executed simulator episodes, 355,462 native forecast/probe records and 244,240 official observation/action records. These are distinct from the 7,760 earlier matched episodes in release `v2.0-research-reproducibility` (DOI 10.5281/zenodo.24698910). Separate Research 038 and retrospective scores are not included in the combined 19,280 episode count.
+
+`V3_FULL_RESULTS.zip`: immutable executed results and source snapshot; `V3_ONE_RUN_CAMPAIGN.zip`: exact launch package with training inputs; `V3_ARCHIVE_AUDIT.zip` and `analysis/`: independent record-level reconciliation and statistics (not simulator replication). `PROTOCOL.md`: prospectively fixed follow-up, not preregistration. Run `shasum -a 256 -c SHA256SUMS` from this directory before examining data. `python3 plot_v3.py` regenerates figures from recomputed means (pandas, matplotlib). Run `python3 analysis/audit.py` then `python3 analysis/recompute_statistics.py` (pandas, NumPy, SciPy) to regenerate checks into `audit_rerun/` without changing archived records. The original audit ZIP retains its original paths.
+
+Primary contextual fusion switching cost 79.517 versus fixed/adaptive 238.850; no-reset ablation 67.008. Joint confidence and equal fusion tie at 75% under complementary masking; RGB 23.75%, symbolic 26.25%. All KeyCorridor trials fail. Validation frame-content overlap is 99.25%; no claim of novel-appearance generalization or matched contemporary end-to-end SOTA superiority.
+
+Rights: review all nested files and author/institutional permissions before publication. No blanket license is asserted by this package; original rights and third-party terms apply. Preserve prior tags and the V2 archive. No manuscript or editorial correspondence included.
